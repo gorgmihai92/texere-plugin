@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.10"
-date: "Version 0.5.10 · 27 November 2026"
+version: "0.5.11"
+date: "Version 0.5.11 · 3 December 2026"
 ---
 
 ## 1. Start
@@ -26,7 +26,7 @@ The Texere plugin installs with the same steps on Windows and on Mac:
 3. From the command palette (**Ctrl/Cmd + P**) choose **BRAT: Add a beta plugin**, paste `gorgmihai92/texere-plugin` and click **Add plugin**.
 4. Texere prepares everything by itself. In an existing vault it only adds what it needs to work properly, without moving anything you have.
 
-During the setup you choose your language and click **Next** until the end. Texere prepares the folders, the bibliography and citation styles, the map of philosophy, the templates, the writing guides and PDF++, the plugin for annotations. You can run the setup again at any time from **Settings → Texere → General**.
+During the setup you choose your language and click **Next** until the end. Texere prepares the folders, the bibliography and citation styles, the discipline maps you choose, the templates, the writing guides and PDF++, the plugin for annotations. You can run the setup again at any time from **Settings → Texere → General**.
 
 ### 1.2 The home page
 
@@ -88,6 +88,8 @@ How it works:
 
 A Zotero reference already in your vault only gets what it is missing, so nothing is doubled, and Better BibTeX is not needed. Zotero has to be open, but with a Zotero key, added in **Settings → Texere → References → Zotero**, importing works with Zotero closed too. That is also where you turn on the Zotero browser button, so that an article saved with Zotero Connector goes straight into your vault. If a catalog says you've reached its daily limit, add a free key in **Settings → Texere → References → Catalogs**.
 
+As in Word, you can bring into your vault what you corrected in Zotero (the title, authors, year, journal, pages, DOI and the other details of a reference). On the reading note, in the bottom bar, click **Update from Zotero**, or, for all references, **Ctrl/Cmd + P** and **Texere: Update references from Zotero**. Texere shows you what changed, with the old value struck through and the new one next to it, and you tick what you want to take. The rest of the note and what you wrote in it stay untouched.
+
 ### 2.2 Reading and annotating
 
 You read and annotate PDFs right in Obsidian. Each colour has a tag, and the passage you highlight goes into the reading note by itself, with the page, the citation and a link back to the exact place in the PDF.
@@ -118,19 +120,23 @@ Each colour also has a shortcut, from **Alt+1** to **Alt+8** (**Option** on a Ma
 
 The first time you highlight in a PDF, Texere asks which note the passages go into: the reading note or another note the PDF is attached to, such as a seminar note or an essay. You can also choose **Nowhere**, and then the highlights stay only in the PDF. Texere saves each passage in that note in the background, without opening it, and if the note is open, you see the passage appear. You change the choice from the PDF's bottom bar, where **Annotations →** shows the current note, or with a right-click on the PDF, **Texere** and **Where new annotations go…**. The highlights you left in the PDF you add later to any of its notes, from the same bar with **Import annotations into a note…**, or from the note itself, with a right-click, **Texere** and **Import annotations from PDF**.
 
-If you only want to read, the **pointer** in the PDF's toolbar (or the **H** key) lets you select text to follow the line, without it being copied into the note. You delete a highlight either from the note or from the PDF, and it disappears from both. Annotations made in another app, such as Zotero, Preview or Acrobat, come into the note too, and the ones made later you bring in with a right-click on the note, **Texere** and **Import annotations from PDF**.
+If you only want to read, the **pointer** in the PDF's toolbar (or the **H** key) lets you select text to follow the line, without it being copied into the note. You delete a highlight either from the note or from the PDF, and it disappears from both. In the PDF you click it and delete it from the window that appears, even with a colour chosen, without switching to the pointer. Annotations made in another app, such as Zotero, Preview or Acrobat, come into the note too, and the ones made later you bring in with a right-click on the note, **Texere** and **Import annotations from PDF**.
 
 ## 3. Writing
 
-### 3.1 The map of philosophy
+### 3.1 The discipline maps
 
-Texere comes with a map of philosophy, with a note for each branch, theory, concept, movement, period and author, starting from the *Philosophy* note. The notes have English names and Romanian aliases, so typing `[[Etică` gives you *Ethics*.
+Texere comes with maps of disciplines, with a note for each branch, theory, concept, movement, period and author. For now there are two: **philosophy**, which starts from the *Philosophy* note, and **theology**, which starts from the *Theology* note. The notes have English names and Romanian aliases, so typing `[[Etică` gives you *Ethics*, and typing `[[Hristologie` gives you *Christology*.
+
+During the setup you choose the maps you need: one, both or none. If you set up Texere before a new map came out, the home page offers it with **Add the map** or **Not now**, and Texere never adds it by itself. You can add it at any time from **Settings → Texere → General → Folders → Discipline map**.
+
+The map of theology follows the four classical branches of theology (biblical, historical, systematic and practical) and the disciplines taught at the faculties of Orthodox theology in Bucharest and Cluj, with their doctrines, traditions, periods and authors. Notes that the map of philosophy also has, such as *Thomas Aquinas*, exist once and belong to both maps.
 
 ![](https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/img/en/harta.png)
 
 How it works: each reference and each note gets a few properties (*discipline*, *branch*, concepts, authors) that point to notes in the map. A reading marked *branch: Epistemology* shows up on the Epistemology page, next to the other readings in the same branch.
 
-In the Obsidian graph, which you open with **Ctrl/Cmd + G**, each dot is a note and the lines are the links between them. Branches, subfields, concepts, theories, movements, periods and authors each have their own colour. The colours come with Texere, and in an older vault the home page offers them with the **Add** button. You can also add them at any time with **Ctrl/Cmd + P** and **Texere: Colours in the graph for the discipline map**.
+In the Obsidian graph, which you open with **Ctrl/Cmd + G**, each dot is a note and the lines are the links between them. Branches, subfields, concepts, theories, movements, periods and authors each have their own colour, in every map. The colours come with Texere, and in an older vault the home page offers them with the **Add** button. You can also add them at any time with **Ctrl/Cmd + P** and **Texere: Colours in the graph for the discipline map**.
 
 ![](https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/img/en/graf.png)
 
@@ -260,6 +266,11 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.11** · 3 December 2026
+- **The map of theology.** A new map, like the one for philosophy, with the four branches of theology, the disciplines, doctrines, traditions, periods and authors. During the setup you choose the maps you need, and if you have already set up Texere, the home page offers it without adding it by itself.
+- **Update from Zotero**, as in Word: what you corrected in a reference in Zotero reaches the reading note too, after you see and tick the changes.
+- **Delete a highlight without switching to the pointer.** With a colour chosen, clicking a highlight and then deleting it used to make it again.
 
 **0.5.10** · 27 November 2026
 - **Searching Zotero with `@` is instant.** Texere reads your Zotero library once, in the background, as soon as Obsidian opens, and searches it as you type, instead of asking Zotero at every key. After that it only asks Zotero what changed, so a reference you have just added in Zotero shows up at once.

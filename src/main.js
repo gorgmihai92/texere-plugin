@@ -92,7 +92,11 @@ const FOLDERS = ["02. Notes/Essays", "02. Notes/Personal", "02. Notes/Imported",
 const MAPS = [
   { id: "philosophy", folder: "Philosophy", ro: "Filosofie", en: "Philosophy", of: { ro: "filosofiei", en: "philosophy" }, load: () => require("../assets/philosophy.json"),
     desc: { ro: "O notă „Philosophy”, din care pornesc ramurile (Etică, Epistemologie, Metafizică…), apoi subdomeniile, conceptele, teoriile, curentele, perioadele și autorii, toate legate între ele. Numele sunt în engleză, cu aliasuri în română, ca să le găsești în ambele limbi.",
-            en: "A “Philosophy” note, from which the branches start (Ethics, Epistemology, Metaphysics…), then the subfields, concepts, theories, movements, periods and authors, all linked together. Names in English, with Romanian aliases, so you find them in both languages." } },
+            en: "A “Philosophy” note, from which the branches start (Ethics, Epistemology, Metaphysics…), then the subfields, concepts, theories, movements, periods and authors, all linked together. Names in English, with Romanian aliases, so you find them in both languages." },
+    legacy: true },   // de dinainte de alegerea hărților: seifurile vechi o primeau fără să fie întrebate
+  { id: "theology", folder: "Theology", ro: "Teologie", en: "Theology", of: { ro: "teologiei", en: "theology" }, load: () => require("../assets/theology.json"),
+    desc: { ro: "O notă „Theology”, din care pornesc cele patru ramuri (teologia biblică, istorică, sistematică și practică), apoi disciplinele (Hristologie, Patrologie, Liturgică…), conceptele, doctrinele, tradițiile, perioadele și autorii, toate legate între ele. Numele sunt în engleză, cu aliasuri în română.",
+            en: "A “Theology” note, from which the four branches start (biblical, historical, systematic and practical theology), then the disciplines (Christology, Patrology, Liturgics…), concepts, doctrines, traditions, periods and authors, all linked together. Names in English, with Romanian aliases." } },
 ];
 
 module.exports = class Texere extends Plugin {
@@ -332,8 +336,12 @@ module.exports = class Texere extends Plugin {
   // ——— harta domeniilor ———
   maps() { return MAPS; }
   // o hartă e dorită dacă n-ai fost încă întrebat (vault-urile de dinainte) sau ai ales-o la configurare; altfel Texere nu ți-o mai propune
-  mapWanted(m) { const f = this.settings.fields; return !f?.asked || (f.chosen || []).includes(m.id); }
-  async chooseField(id, on = true) { const f = (this.settings.fields = this.settings.fields || {}); f.asked = true; const c = new Set(f.chosen || []); if (on) c.add(id); else c.delete(id); f.chosen = [...c];
+  // (o hartă nouă, ca Teologia, nu e niciodată „dorită” de la sine: ți-o propune pagina de pornire, o adaugi doar dacă vrei)
+  mapWanted(m) { const f = this.settings.fields; return (f?.chosen || []).includes(m.id) || (!f?.asked && !!m.legacy); }
+  async chooseField(id, on = true) { const f = (this.settings.fields = this.settings.fields || {});
+    // prima alegere într-un seif vechi: hărțile pe care le ai deja rămân ale tale
+    if (!f.asked) { const c0 = new Set(f.chosen || []); for (const m of MAPS) { try { if ((await this.mapStatus(m)).have) c0.add(m.id); } catch (e) {} } f.chosen = [...c0]; }
+    f.asked = true; const c = new Set(f.chosen || []); if (on) c.add(id); else c.delete(id); f.chosen = [...c];
     const d = new Set(f.declined || []); if (on) d.delete(id); else d.add(id); f.declined = [...d]; await this.save();   // „declined”: ai spus nu; nu le mai adaugăm singuri
     // câmpurile hărții în șablonul notei de lectură: intră cu harta, ies dacă n-o alegi (doar cele neschimbate și nefolosite)
     try { const S = this.sourcesApi(); if (S) await (on ? S.addMapFields?.(id) : S.dropMapFields?.(id)); } catch (e) { console.warn("Texere: câmpurile hărții", e); }
@@ -349,8 +357,10 @@ module.exports = class Texere extends Plugin {
   }
   // unde e harta acum: folderul în care stă „Philosophy/Philosophy.md” (oriunde l-ai mutat); altfel, una nouă: „Fields”, lângă notele tale (în „02. Notes”, dacă îl ai)
   mapRoot(m) {
-    const tail = `${m.folder}/${m.folder}.md`, hit = (this.app.vault.getMarkdownFiles?.() || []).find(f => f.path === tail || f.path.endsWith("/" + tail));
-    if (hit) return hit.path === tail ? "" : hit.path.slice(0, -(tail.length + 1));
+    const files = this.app.vault.getMarkdownFiles?.() || [], at = x => { const tail = `${x.folder}/${x.folder}.md`, hit = files.find(f => f.path === tail || f.path.endsWith("/" + tail)); return hit ? (hit.path === tail ? "" : hit.path.slice(0, -(tail.length + 1))) : null; };
+    const own = at(m); if (own != null) return own;
+    // o hartă nouă: lângă cealaltă (ex. Teologia lângă Filosofie, în Disciplines)
+    for (const x of MAPS) { if (x === m) continue; const r = at(x); if (r != null) return r; }
     // ca în vault-ul Texere: „2. Notes/Disciplines”; cu structura Texere aleasă, chiar dacă „2. Notes” nu e încă creat
     const base = "Disciplines", notes = P_.existing(this.app, "02. Notes") || (this.settings.structure === "recommended" ? P_.placeFor(this.app, "02. Notes") : null);
     return notes && !base.includes("/") ? `${notes}/${base}` : base;
@@ -358,16 +368,25 @@ module.exports = class Texere extends Plugin {
   async mapData(m) { if (!this._maps) this._maps = {}; if (!this._maps[m.id]) this._maps[m.id] = m.load(); return this._maps[m.id]; }
   async mapStatus(m) {
     const d = await this.mapData(m), root = this.mapRoot(m), files = Object.keys(d.files).filter(p => p.startsWith(m.folder + "/"));
-    const names = new Set((this.app.vault.getMarkdownFiles?.() || []).map(f => f.name));
-    const have = files.filter(p => this.app.vault.getAbstractFileByPath(normalizePath(`${root}/${p}`)) || names.has(p.split("/").pop())).length;
-    return { total: files.length, have, folder: root ? `${root}/${m.folder}` : m.folder };
+    const names = new Set((this.app.vault.getMarkdownFiles?.() || []).map(f => f.name)), shared = await this.mapShared(m);
+    const has = p => this.app.vault.getAbstractFileByPath(normalizePath(`${root}/${p}`)) || names.has(p.split("/").pop());
+    // notele comune cu altă hartă (ex. „Thomas Aquinas”) nu spun că harta e în seif: le numărăm doar dacă e și restul ei
+    const own = files.filter(p => !shared.has(p.split("/").pop()) && has(p)).length, common = files.filter(p => shared.has(p.split("/").pop()) && has(p)).length;
+    return { total: files.length, have: own ? own + common : 0, folder: root ? `${root}/${m.folder}` : m.folder };
+  }
+  // numele de note pe care harta le are în comun cu celelalte hărți
+  async mapShared(m) {
+    const name = p => p.split("/").pop(), mine = new Set(Object.keys((await this.mapData(m)).files).map(name)), out = new Set();
+    for (const x of MAPS) if (x !== m) { try { for (const p of Object.keys((await this.mapData(x)).files)) if (mine.has(name(p))) out.add(name(p)); } catch (e) {} }
+    return out;
   }
   // creează notele care lipsesc (nu atinge ce ai deja)
   async createMap(m) {
     const d = await this.mapData(m), root = this.mapRoot(m), names = new Set((this.app.vault.getMarkdownFiles?.() || []).map(f => f.name)); let made = 0;
     for (const [rel, text] of Object.entries(d.files)) {
       if (!rel.startsWith(m.folder + "/")) continue;
-      const path = normalizePath(root ? `${root}/${rel}` : rel); if (this.app.vault.getAbstractFileByPath(path) || names.has(rel.split("/").pop())) continue;   // mutată sau redenumită de tine: n-o mai facem o dată
+      const path = normalizePath(root ? `${root}/${rel}` : rel); if (this.app.vault.getAbstractFileByPath(path)) continue;
+      if (names.has(rel.split("/").pop())) { await this.mapJoin(m, rel); continue; }   // mutată de tine sau din altă hartă: n-o mai facem o dată
       const dir = path.slice(0, path.lastIndexOf("/")); let cur = "";
       for (const part of dir.split("/")) { cur = cur ? `${cur}/${part}` : part; if (!this.app.vault.getAbstractFileByPath(cur)) { try { await this.app.vault.createFolder(cur); } catch (e) {} } }
       try { await this.app.vault.create(path, text); made++; } catch (e) { console.warn("Texere: harta", path, e); }
@@ -376,6 +395,13 @@ module.exports = class Texere extends Plugin {
     // culorile hărții în graficul Obsidian: le pune odată cu harta (doar grupurile care lipsesc; ale tale rămân)
     try { await require("./core/graphcolors").apply(this); } catch (e) { console.warn("Texere: culorile hărții în grafic", e); }
     return made;
+  }
+  // o notă pe care o are și altă hartă (ex. „Thomas Aquinas”, în Filosofie): primește și disciplina acestei hărți (doar adăugată)
+  async mapJoin(m, rel) {
+    const base = rel.split("/").pop(), others = MAPS.filter(x => x !== m).map(x => `/${x.folder}/`);
+    const f = (this.app.vault.getMarkdownFiles?.() || []).find(x => x.name === base && others.some(o => ("/" + x.path).includes(o))); if (!f) return;
+    const link = `[[${m.folder}]]`, d = this.app.metadataCache.getFileCache(f)?.frontmatter?.discipline; if (!Array.isArray(d) || d.includes(link)) return;
+    try { await this.app.fileManager.processFrontMatter(f, fm => { if (Array.isArray(fm.discipline) && !fm.discipline.includes(link)) fm.discipline.push(link); }); } catch (e) { console.warn("Texere: harta", f.path, e); }
   }
   // ce mai e de făcut: pluginurile lipsă sau oprite, harta
   async todo() {

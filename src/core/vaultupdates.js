@@ -34,7 +34,20 @@ const STEPS = [
     text: { ro: "Culori în grafic pentru harta filosofiei: ramuri, subdomenii, concepte, teorii, curente, perioade și autori, fiecare cu culoarea lui (Graph view → Groups). Grupurile tale rămân cum sunt.", en: "Colours in the graph for the map of philosophy: branches, subfields, concepts, theories, movements, periods and authors, each with its own colour (Graph view → Groups). Your own groups stay as they are." },
     yes: { ro: "Adaugă", en: "Add" },
     run: async P => { const n = await require("./graphcolors").apply(P); return n ? P.T(`Am adăugat ${n} culori în grafic.`, `Added ${n} colours to the graph.`) : P.T("Culorile erau deja în grafic.", "The colours were already in the graph."); } },
+  // 0.5.11: harta teologiei. Doar propusă, celor care au configurat deja Texere (cei noi o aleg la configurare); „Nu acum” o lasă în setări
+  mapOffer("theology", "map-theology-1"),
 ];
+// o hartă nouă a unei discipline: propusă în pagina de pornire, niciodată adăugată singură
+function mapOffer(id, stepId) {
+  const map = P => (P.maps?.() || []).find(m => m.id === id), f = P => P.settings.fields || {};
+  return { id: stepId, kind: "fn",
+    ready: async P => { if (!map(P)) return false; if (P.settings.onboarded || f(P).asked) return true; for (const m of P.maps()) { try { if ((await P.mapStatus(m)).have) return true; } catch (e) {} } return false; },
+    need: async P => { const m = map(P); if (!m || (f(P).chosen || []).includes(id) || (f(P).declined || []).includes(id)) return false; try { return !(await P.mapStatus(m)).have; } catch (e) { return false; } },
+    text: { ro: "Hartă nouă: Teologia. O notă „Theology”, cu cele patru ramuri (teologia biblică, istorică, sistematică și practică), disciplinele (Hristologie, Patrologie, Liturgică…), conceptele, doctrinele, tradițiile, perioadele și autorii, ca harta filosofiei. O adaugi doar dacă îți trebuie.",
+            en: "New map: Theology. A “Theology” note, with the four branches (biblical, historical, systematic and practical theology), the disciplines (Christology, Patrology, Liturgics…), concepts, doctrines, traditions, periods and authors, like the map of philosophy. Add it only if you need it." },
+    yes: { ro: "Adaugă harta", en: "Add the map" },
+    run: async P => { const m = map(P); await P.chooseField(id); const n = await P.createMap(m); const st = await P.mapStatus(m).catch(() => null); return P.T(`Am creat ${n} note în ${st?.folder || m.folder}.`, `Created ${n} notes in ${st?.folder || m.folder}.`); } };
+}
 
 // același text, oricum l-ar fi salvat Obsidian (rânduri Windows, spații la capăt de rând, rânduri goale la final)
 const norm = t => String(t ?? "").replace(/\r\n?/g, "\n").replace(/[ \t]+$/gm, "").replace(/\n+$/, "").trim();

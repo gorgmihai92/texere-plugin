@@ -656,6 +656,15 @@ class Highlights {
       const d = down; down = null; if (!d || Math.hypot(e.clientX - d.x, e.clientY - d.y) < 4) return;
       try { const pv = pageOf(d.t); if (pv && pageOf(e.target) === pv) G.fixSelection(pv, d, { x: e.clientX, y: e.clientY }); } catch (err) { console.warn("Texere: selecția din PDF", err); }
     }, true);
+    // ștergerea unei evidențieri fără să treci pe pointer: cu o culoare aleasă, PDF++ face o evidențiere din textul selectat la fiecare
+    // ridicare a mouse-ului în PDF, și la clicul pe o evidențiere sau pe butoanele ei (ștergere, editare). Textul rămas selectat de sub
+    // ea devenea astfel o evidențiere nouă chiar când apăsai pe ștergere. Un clic pe o evidențiere sau în fereastra ei golește selecția
+    // înainte să ajungă la PDF++ (care ascultă mai târziu, în pagină); tragerea peste text pentru o evidențiere nouă rămâne neatinsă.
+    const ANN = ".pdf-viewer .annotationLayer section, .pdf-viewer .popupAnnotation, .pdf-viewer .popupWrapper, .pdf-viewer .popup";
+    const clear = t => { try { const s = (t?.ownerDocument || document).getSelection?.(); if (s && !s.isCollapsed) s.removeAllRanges(); } catch (err) {} };
+    let annDown = null;
+    this.S.host.registerDomEvent(window, "pointerdown", e => { const hit = e.button === 0 && e.target?.closest?.(ANN); annDown = hit ? { x: e.clientX, y: e.clientY } : null; if (hit && e.target.closest(".popupAnnotation, .popupWrapper, .popup")) clear(e.target); }, true);
+    this.S.host.registerDomEvent(window, "pointerup", e => { const d = annDown; annDown = null; if (d && Math.hypot(e.clientX - d.x, e.clientY - d.y) < 4) clear(e.target); }, true);
   }
   // un mesaj pe care îl înțelegi, în locul celui din PDF++
   writeError(file, e, why) {

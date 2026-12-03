@@ -51,6 +51,8 @@ Cum funcționează:
 
 - **Alte variante**: poți lipi o citare, un BibTeX sau un DOI, poți completa metadatele de mână sau poți salva o referință din browser prin Zotero Connector.
 
+Ca în Word, **Actualizează din Zotero** (în bara de jos a notei de lectură, sau **Texere: Actualizează referințele din Zotero** pentru toate) aduce ce ai corectat în Zotero: vezi fiecare schimbare, cu valoarea veche tăiată, și bifezi ce preiei.
+
 **Avantaje**: referința, PDF-ul și notițele tale stau împreună, în fișiere Markdown, pe calculatorul tău.
 
 ## 3. Lectura și adnotările
@@ -81,17 +83,21 @@ Cum funcționează:
 
 Fiecare culoare are și o scurtătură, de la **Alt+1** la **Alt+8** (**Option** pe Mac), în ordinea din tabel. Cu text selectat, îl evidențiază în culoarea aceea, iar fără selecție alege culoarea pentru următoarea evidențiere. Dacă preferi să subliniezi în loc să evidențiezi, apasă butonul cu marker de imediat după culori sau **Alt+U**. Culorile trag atunci o linie sub text, cu aceleași etichete, iar același buton te întoarce la evidențiere.
 
-Dacă vrei doar să citești, **pointerul** din bara PDF-ului (sau tasta **H**) îți permite să selectezi textul ca să urmărești rândul, fără ca acesta să fie copiat în notă.
+Dacă vrei doar să citești, **pointerul** din bara PDF-ului (sau tasta **H**) îți permite să selectezi textul ca să urmărești rândul, fără ca acesta să fie copiat în notă. Ca să ștergi o evidențiere din PDF, dai clic pe ea și o ștergi din fereastra care apare, chiar dacă ai o culoare aleasă.
 
-## 4. Harta filosofiei
+## 4. Hărțile disciplinelor
 
-Texere vine cu o hartă a filosofiei, cu câte o notă pentru fiecare ramură, teorie, concept, curent, perioadă și autor, pornind de la nota *Philosophy*. Notele au nume în engleză și în română, așa că dacă scrii `[[Etică` primești *Ethics*.
+Texere vine cu hărți ale disciplinelor, cu câte o notă pentru fiecare ramură, teorie, concept, curent, perioadă și autor. Deocamdată sunt două: **filosofia**, care pornește de la nota *Philosophy*, și **teologia**, care pornește de la nota *Theology*. Notele au nume în engleză și în română, așa că dacă scrii `[[Etică` primești *Ethics*, iar `[[Hristologie` îți dă *Christology*.
+
+La configurare alegi hărțile de care ai nevoie: una, amândouă sau niciuna. Dacă ai configurat Texere înainte să apară o hartă nouă, pagina de pornire ți-o propune cu **Adaugă harta** sau **Nu acum**, iar Texere nu o adaugă singur.
+
+Harta teologiei urmează cele patru ramuri clasice ale teologiei (biblică, istorică, sistematică și practică) și disciplinele predate la facultățile de teologie ortodoxă din București și Cluj, cu doctrinele, tradițiile, perioadele și autorii lor. Notele pe care le au ambele hărți, de exemplu *Thomas Aquinas*, există o singură dată și aparțin amândurora.
 
 ![](docs/img/harta.png)
 
 Cum funcționează: fiecare referință și fiecare notă primește câteva proprietăți (*discipline*, *branch*, concepte, autori) care trimit spre notele din hartă. O lectură marcată cu *branch: Epistemology* apare pe pagina Epistemologiei, alături de celelalte lecturi din aceeași ramură.
 
-În graficul Obsidian, pe care îl deschizi cu **Ctrl/Cmd + G**, fiecare punct este o notă, iar liniile sunt legăturile dintre ele. Ramurile, subdomeniile, conceptele, teoriile, curentele, perioadele și autorii au fiecare culoarea lor. Culorile vin odată cu Texere, iar într-un seif mai vechi pagina de pornire ți le propune cu butonul **Adaugă**.
+În graficul Obsidian, pe care îl deschizi cu **Ctrl/Cmd + G**, fiecare punct este o notă, iar liniile sunt legăturile dintre ele. Ramurile, subdomeniile, conceptele, teoriile, curentele, perioadele și autorii au fiecare culoarea lor, în fiecare hartă. Culorile vin odată cu Texere, iar într-un seif mai vechi pagina de pornire ți le propune cu butonul **Adaugă**.
 
 ![](docs/img/graf.png)
 
@@ -177,7 +183,7 @@ Pe lângă harta dezbaterii, Insights te mai ajută în trei feluri:
 
 ## Mai multe detalii
 
-- **Configurarea**: alegi limba și apeși **Înainte** până la final. Texere pregătește folderele, bibliografia și stilurile de citare, harta filosofiei, șabloanele, ghidurile de scris și PDF++, pluginul pentru adnotări. O poți rula oricând din nou, din **Settings → Texere → General**.
+- **Configurarea**: alegi limba și apeși **Înainte** până la final. Texere pregătește folderele, bibliografia și stilurile de citare, hărțile disciplinelor pe care le alegi, șabloanele, ghidurile de scris și PDF++, pluginul pentru adnotări. O poți rula oricând din nou, din **Settings → Texere → General**.
 - **Cataloagele**: dacă un catalog îți spune că ai atins limita pe zi, adaugi o cheie gratuită în **Settings → Texere → Referințe → Cataloage**. Un PDF pe care îl ai deja devine referință cu **Ctrl/Cmd + P** și **Texere: Adaugă acest PDF ca referință**.
 - **Zotero**: o referință care e deja în seif primește doar ce îi lipsește, așa că nimic nu se dublează, iar Better BibTeX nu este necesar. Cu o cheie Zotero, adăugată în **Settings → Texere → Referințe → Zotero**, importul merge și cu Zotero închis. Tot acolo pornești butonul Zotero din browser.
 - **Unde intră evidențierile**: prima dată când evidențiezi într-un PDF, Texere te întreabă în ce notă intră pasajele: nota de lectură sau altă notă la care e atașat PDF-ul, cum ar fi o notă de seminar sau un eseu. Poți alege și **Nicăieri**, iar atunci evidențierile rămân doar în PDF. Texere salvează fiecare pasaj în nota aceea în fundal, fără s-o deschidă, iar dacă nota e deschisă, vezi pasajul apărând în ea. Alegerea o schimbi din bara de jos a PDF-ului, unde **Adnotări →** arată nota de acum, sau cu clic dreapta pe PDF, **Texere** și **Unde intră adnotările noi…**. Evidențierile lăsate în PDF le adaugi mai târziu în oricare dintre notele lui, din aceeași bară, cu **Importă adnotările într-o notă…**, sau din notă, cu clic dreapta, **Texere** și **Importă adnotările din PDF**.
@@ -201,4 +207,4 @@ Texere caută singur versiunile noi și ți le arată pe pagina de pornire, de u
 
 ## Licență și autor
 
-Texere e făcut de [George Mihai](https://www.georgemihai.com/?utm_source=texere&utm_medium=github_plugin&utm_campaign=texere) ([hi@georgemihai.com](mailto:hi@georgemihai.com)). Codul e sub licența MIT, iar ghidurile și harta filosofiei sub CC BY 4.0 (vezi [LICENSE](LICENSE)). Ce conectează Texere la internet și ce citește de pe calculatorul tău e descris, în engleză, în [README](README.md#privacy).
+Texere e făcut de [George Mihai](https://www.georgemihai.com/?utm_source=texere&utm_medium=github_plugin&utm_campaign=texere) ([hi@georgemihai.com](mailto:hi@georgemihai.com)). Codul e sub licența MIT, iar ghidurile și hărțile disciplinelor sub CC BY 4.0 (vezi [LICENSE](LICENSE)). Ce conectează Texere la internet și ce citește de pe calculatorul tău e descris, în engleză, în [README](README.md#privacy).

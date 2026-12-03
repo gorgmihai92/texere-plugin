@@ -336,8 +336,10 @@ class Sources {
   }
   // n-ai ales harta: câmpurile ei ies din șablon, doar cele neschimbate (încă „[]”) și pe care nicio notă de lectură nu le folosește
   async dropMapFields(id) {
-    const names = this.T_.MAP_FIELDS[id]; if (!names) return 0;
+    let names = this.T_.MAP_FIELDS[id]; if (!names) return 0;
     const t = this.template(); if (!t.maps.includes(id)) return 0;
+    const keep = new Set(t.maps.filter(x => x !== id).flatMap(x => this.T_.MAP_FIELDS[x] || []));   // câmpurile altei hărți alese rămân
+    names = names.filter(n => !keep.has(n));
     const mc = this.app.metadataCache, notes = (this.app.vault.getMarkdownFiles?.() || []).filter(f => f.path.startsWith(this.litDir()));
     const used = name => notes.some(f => { const v = mc?.getFileCache?.(f)?.frontmatter?.[name]; return Array.isArray(v) ? v.length : v != null && v !== ""; });
     const before = t.fields.length;
@@ -1185,6 +1187,7 @@ class Sources {
       const kind = p => p.extension === "pdf" ? "PDF" : p.extension.toUpperCase();
       const items = files.map(p => [files.length === 1 ? T(`Vezi ${kind(p)}-ul`, `View ${kind(p)}`) : p.name, "paperclip", ev => open(p, ev)]);
       if (this.highlights?.importManual && files.some(p => p.extension === "pdf")) items.push(null, [T("Importă adnotările din PDF", "Import annotations from PDF"), "highlighter", () => this.highlights.importManual(f)]);
+      if (this.zotero) { if (items.length) items.push(null); items.push([T("Actualizează din Zotero", "Update from Zotero"), "refresh-cw", () => require("./zrefresh").run(this, f)]); }
       return { items };
     };
     const st = status(this.host.core);
@@ -1641,6 +1644,8 @@ class Sources {
       // nota o scrie Texere, cu șablonul și folderele tale
       const dir = this.notesDir(csl, key); await this.ensureFolder(dir);
       const file = await this.app.vault.create(this.freePath(dir, base, "md"), text);
+      // sursa vine din Zotero: îi ținem minte cheia de acolo, ca „Actualizează din Zotero” s-o găsească sigur și după ce schimbi titlul
+      if (x?.zotero?.key) { try { const c = this.conf(); (c.zoteroKeys = c.zoteroKeys || {})[key] = x.zotero.key; await this.save(); } catch (e) {} }
       // în bibliografie intră aceleași date ca în notă („Refă bibliografia din note” o reface la fel)
       { const { tags, ...entry } = fm; await this.lib.add({ ...entry, obsidianPath: file.path }); }
       if (opts.pdfFile && !opts.silent) { if (!opts.after) { try { await (this.highlights?.showNote(file, opts.pdfFile) ?? this.app.workspace.getLeaf("tab").openFile(file)); } catch (e) {} } }   // lângă PDF, nu în locul lui

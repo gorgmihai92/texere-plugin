@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.10"
-date: "Versiunea 0.5.10 · 27 noiembrie 2026"
+version: "0.5.11"
+date: "Versiunea 0.5.11 · 3 decembrie 2026"
 ---
 
 ## 1. Început
@@ -26,7 +26,7 @@ Pluginul Texere se instalează urmând aceiași pași pe Windows și pe Mac:
 3. Din lista de comenzi (**Ctrl/Cmd + P**) alegi **BRAT: Add a beta plugin**, lipești `gorgmihai92/texere-plugin` și apeși **Add plugin**.
 4. Texere pregătește totul automat. Într-un seif existent adaugă doar ce are nevoie pentru a funcționa corect, fără să mute nimic din ce ai.
 
-La configurare alegi limba și apeși **Înainte** până la final. Texere pregătește folderele, bibliografia și stilurile de citare, harta filosofiei, șabloanele, ghidurile de scris și PDF++, pluginul pentru adnotări. Configurarea o poți rula oricând din nou, din **Settings → Texere → General**.
+La configurare alegi limba și apeși **Înainte** până la final. Texere pregătește folderele, bibliografia și stilurile de citare, hărțile disciplinelor pe care le alegi, șabloanele, ghidurile de scris și PDF++, pluginul pentru adnotări. Configurarea o poți rula oricând din nou, din **Settings → Texere → General**.
 
 ### 1.2 Pagina de pornire
 
@@ -88,6 +88,8 @@ Cum funcționează:
 
 O referință din Zotero care e deja în seif primește doar ce îi lipsește, așa că nimic nu se dublează, iar Better BibTeX nu este necesar. Zotero trebuie să fie deschis, dar cu o cheie Zotero, adăugată în **Settings → Texere → Referințe → Zotero**, importul merge și cu Zotero închis. Tot acolo pornești butonul Zotero din browser, prin care un articol salvat cu Zotero Connector ajunge direct în seif. Dacă un catalog îți spune că ai atins limita pe zi, adaugi o cheie gratuită în **Settings → Texere → Referințe → Cataloage**.
 
+Ca în Word, poți aduce în seif ce ai corectat în Zotero (titlul, autorii, anul, revista, paginile, DOI-ul și celelalte date ale unei referințe). Pe nota de lectură, în bara de jos, apeși **Actualizează din Zotero**, sau, pentru toate referințele, **Ctrl/Cmd + P** și **Texere: Actualizează referințele din Zotero**. Texere îți arată ce s-a schimbat, cu valoarea veche tăiată și cea nouă alături, iar tu bifezi ce vrei să preiei. Restul notei și ce ai scris în ea rămân neatinse.
+
 ### 2.2 Lectura și adnotările
 
 PDF-urile se citesc și se adnotează direct în Obsidian. Fiecare culoare are o etichetă, iar pasajul pe care îl subliniezi ajunge automat în nota de lectură, cu pagina, citarea și un link înapoi la locul exact din PDF.
@@ -118,19 +120,23 @@ Fiecare culoare are și o scurtătură, de la **Alt+1** la **Alt+8** (**Option**
 
 Prima dată când evidențiezi într-un PDF, Texere te întreabă în ce notă intră pasajele: nota de lectură sau altă notă la care e atașat PDF-ul, cum ar fi o notă de seminar sau un eseu. Poți alege și **Nicăieri**, iar atunci evidențierile rămân doar în PDF. Texere salvează fiecare pasaj în nota aceea în fundal, fără s-o deschidă, iar dacă nota e deschisă, vezi pasajul apărând în ea. Alegerea o schimbi din bara de jos a PDF-ului, unde **Adnotări →** arată nota de acum, sau cu clic dreapta pe PDF, **Texere** și **Unde intră adnotările noi…**. Evidențierile lăsate în PDF le adaugi mai târziu în oricare dintre notele lui, din aceeași bară, cu **Importă adnotările într-o notă…**, sau din notă, cu clic dreapta, **Texere** și **Importă adnotările din PDF**.
 
-Dacă vrei doar să citești, **pointerul** din bara PDF-ului (sau tasta **H**) îți permite să selectezi textul ca să urmărești rândul, fără ca acesta să fie copiat în notă. O evidențiere o ștergi fie din notă, fie din PDF, iar ea dispare din ambele locuri. Adnotările făcute în altă aplicație, cum ar fi Zotero, Preview sau Acrobat, intră și ele în notă, iar pe cele făcute mai târziu le aduci cu clic dreapta pe notă, **Texere** și **Importă adnotările din PDF**.
+Dacă vrei doar să citești, **pointerul** din bara PDF-ului (sau tasta **H**) îți permite să selectezi textul ca să urmărești rândul, fără ca acesta să fie copiat în notă. O evidențiere o ștergi fie din notă, fie din PDF, iar ea dispare din ambele locuri. În PDF dai clic pe ea și o ștergi din fereastra care apare, chiar dacă ai o culoare aleasă, fără să treci pe pointer. Adnotările făcute în altă aplicație, cum ar fi Zotero, Preview sau Acrobat, intră și ele în notă, iar pe cele făcute mai târziu le aduci cu clic dreapta pe notă, **Texere** și **Importă adnotările din PDF**.
 
 ## 3. Scrisul
 
-### 3.1 Harta filosofiei
+### 3.1 Harta disciplinei
 
-Texere vine cu o hartă a filosofiei, cu câte o notă pentru fiecare ramură, teorie, concept, curent, perioadă și autor, pornind de la nota *Philosophy*. Notele au nume în engleză și în română, așa că dacă scrii `[[Etică` primești *Ethics*.
+Texere vine cu hărți ale disciplinelor, cu câte o notă pentru fiecare ramură, teorie, concept, curent, perioadă și autor. Deocamdată sunt două: **filosofia**, care pornește de la nota *Philosophy*, și **teologia**, care pornește de la nota *Theology*. Notele au nume în engleză și în română, așa că dacă scrii `[[Etică` primești *Ethics*, iar dacă scrii `[[Hristologie` primești *Christology*.
+
+La configurare alegi hărțile de care ai nevoie: una, amândouă sau niciuna. Dacă ai configurat Texere înainte să apară o hartă nouă, pagina de pornire ți-o propune cu **Adaugă harta** sau **Nu acum**, iar Texere nu o adaugă singur. O poți adăuga oricând din **Settings → Texere → General → Foldere → Harta disciplinei**.
+
+Harta teologiei urmează cele patru ramuri clasice ale teologiei (biblică, istorică, sistematică și practică) și disciplinele predate la facultățile de teologie ortodoxă din București și Cluj, cu doctrinele, tradițiile, perioadele și autorii lor. Notele pe care le are și harta filosofiei, de exemplu *Thomas Aquinas*, există o singură dată și aparțin ambelor hărți.
 
 ![](https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/img/harta.png)
 
 Cum funcționează: fiecare referință și fiecare notă primește câteva proprietăți (*discipline*, *branch*, concepte, autori) care trimit spre notele din hartă. O lectură marcată cu *branch: Epistemology* apare pe pagina Epistemologiei, alături de celelalte lecturi din aceeași ramură.
 
-În graficul Obsidian, pe care îl deschizi cu **Ctrl/Cmd + G**, fiecare punct este o notă, iar liniile sunt legăturile dintre ele. Ramurile, subdomeniile, conceptele, teoriile, curentele, perioadele și autorii au fiecare culoarea lor. Culorile vin odată cu Texere, iar într-un seif mai vechi pagina de pornire ți le propune cu butonul **Adaugă**. Le poți adăuga oricând și cu **Ctrl/Cmd + P** și **Texere: Culori în grafic pentru harta disciplinei**.
+În graficul Obsidian, pe care îl deschizi cu **Ctrl/Cmd + G**, fiecare punct este o notă, iar liniile sunt legăturile dintre ele. Ramurile, subdomeniile, conceptele, teoriile, curentele, perioadele și autorii au fiecare culoarea lor, în fiecare hartă. Culorile vin odată cu Texere, iar într-un seif mai vechi pagina de pornire ți le propune cu butonul **Adaugă**. Le poți adăuga oricând și cu **Ctrl/Cmd + P** și **Texere: Culori în grafic pentru harta disciplinei**.
 
 ![](https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/img/graf.png)
 
@@ -260,6 +266,11 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.11** · 3 decembrie 2026
+- **Harta teologiei.** O hartă nouă, ca a filosofiei, cu cele patru ramuri ale teologiei, disciplinele, doctrinele, tradițiile, perioadele și autorii. La configurare alegi hărțile de care ai nevoie, iar dacă ai configurat deja Texere, pagina de pornire ți-o propune, fără să o adauge singură.
+- **Actualizează din Zotero**, ca în Word: ce ai corectat într-o referință în Zotero ajunge și în nota de lectură, după ce vezi și bifezi schimbările.
+- **Ștergi o evidențiere fără să treci pe pointer.** Când o culoare era aleasă, un clic pe evidențiere urmat de ștergere o făcea la loc.
 
 **0.5.10** · 27 noiembrie 2026
 - **Căutarea în Zotero cu `@` e pe loc.** Texere citește biblioteca ta Zotero o dată, în fundal, imediat ce se deschide Obsidian, și caută în ea pe măsură ce scrii, în loc să întrebe Zotero la fiecare tastă. După aceea, îl întreabă doar ce s-a schimbat, așa că o referință pe care tocmai ai adăugat-o în Zotero apare imediat.

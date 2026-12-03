@@ -22,7 +22,7 @@ async function vaultItems(P) {
     run: async () => { const made = await P.createFolders(); P.settings.foldersDone = true; await P.save(); return { ...none(), ok: [M(`Am creat ${made} foldere.`, `Created ${made} folders.`)] }; } });
   // harta: doar dacă ai ales-o (pasul „Domeniul tău”, la prima configurare) și îi lipsesc note; altfel n-o mai propunem aici
   let mapOk = true; try { mapOk = !(P.settings.fields?.chosen || []).length || await S.fieldsMap.check(P); } catch (e) {}
-  if (!mapOk) out.push({ key: "map", label: M("Harta disciplinei", "Discipline map"), desc: M("Notele care lipsesc din harta pe care ai ales-o. Cele pe care le ai rămân cum sunt.", "The notes missing from the map you chose. The ones you have stay as they are."), hint: (() => { try { const m = P.maps?.()[0], r = m && P.mapRoot(m); return m ? (r ? `${r}/${m.folder}` : m.folder) : "Disciplines/Philosophy"; } catch (e) { return "Disciplines/Philosophy"; } })(), run: () => S.fieldsMap.run(P) });
+  if (!mapOk) out.push({ key: "map", label: M("Harta disciplinei", "Discipline map"), desc: M("Notele care lipsesc din harta pe care ai ales-o. Cele pe care le ai rămân cum sunt.", "The notes missing from the map you chose. The ones you have stay as they are."), hint: (() => { try { const ms = (P.maps?.() || []).filter(m => P.mapWanted(m)); return ms.map(m => { const r = P.mapRoot(m); return r ? `${r}/${m.folder}` : m.folder; }).join(" · ") || "Disciplines/Philosophy"; } catch (e) { return "Disciplines/Philosophy"; } })(), run: () => S.fieldsMap.run(P) });
   const nn = P.noteStatus().filter(n => !n.file).length;
   if (nn) out.push({ key: "notes", label: M(`Șabloanele și ghidurile de scris (${nn})`, `Templates and writing guides (${nn})`), hint: "Support",
     desc: M("Șabloane pentru un articol și pentru lucrarea de licență sau de disertație, plus ghidurile de scris.", "Templates for an article and for a BA or MA thesis, plus the writing guides."),
@@ -182,9 +182,9 @@ function buildSteps(P, first) {
     steps.push({ id: "notes", icon: "layout-template", title: M("Șabloanele și ghidurile de scris", "Templates and writing guides"), auto: AUTO.notes,
       explain: M("Pentru un eseu, un autor, o licență sau o disertație.", "For an essay, an author, a BA or MA thesis.") });
   }
-  if (first && !P.settings.fields?.asked && (P.maps?.() || []).length) steps.push({ id: "fields", icon: "network", title: M("Harta disciplinei tale", "Your discipline's map"),
-    explain: M("Note legate pentru ramurile, conceptele și autorii domeniului. Cu ele etichetezi referințele (de exemplu ramura: Etică).",
-      "Linked notes for the field's branches, concepts and authors. You use them to tag your references (for example branch: Ethics)."), fields: true,
+  if (first && !P.settings.fields?.asked && (P.maps?.() || []).length) steps.push({ id: "fields", icon: "network", title: M("Hărțile disciplinelor tale", "Your disciplines' maps"),
+    explain: M("Note legate pentru ramurile, conceptele și autorii unui domeniu. Cu ele etichetezi referințele (de exemplu ramura: Etică). Alege domeniile tale: unul, mai multe sau niciunul.",
+      "Linked notes for a field's branches, concepts and authors. You use them to tag your references (for example branch: Ethics). Choose your fields: one, several or none."), fields: true,
     check: async () => { for (const m of P.maps?.() || []) { try { const st = await P.mapStatus(m); if (st.have < st.total) return false; } catch (e) { return false; } } return true; } });   // toate hărțile deja în vault: nimic de ales, „Înainte”
   const ppFresh = () => { try { const s = P.app.plugins.plugins["pdf-plus"]?.settings; return !!s && PRE.isFresh(s); } catch (e) { return false; } };
   if (first && (!S.pdfplus.check(P) || ppFresh())) steps.push({ id: "pdfplus", icon: "highlighter", title: M("PDF++", "PDF++"), auto: AUTO.pdfplus,
@@ -463,8 +463,8 @@ class WizardModal extends Modal {
   // domeniile: câte un card (ce conține, câte note, unde ajung); ce e deja în vault nu se atinge; se adaugă doar notele care lipsesc
   drawFields(body, row, list) {
     const T = m => this.T(m), P = this.P, cards = body.createDiv("txw-fields");
-    // ce n-e încă în vault vine bifat (azi: Filosofia); debifezi ce nu vrei; „Înainte” adaugă ce a rămas bifat
-    if (!this.fieldsPicked) this.fieldsPicked = new Set((list || []).filter(({ st }) => !(st && st.have >= st.total)).map(({ m }) => m.id));
+    // nimic bifat dinainte: bifezi domeniile tale (unul, mai multe sau niciunul); „Înainte” le adaugă pe cele bifate
+    if (!this.fieldsPicked) this.fieldsPicked = new Set();
     const picked = this.fieldsPicked;
     for (const { m, st } of list || []) {
       const full = st && st.have >= st.total, part = st && st.have > 0 && !full;
@@ -478,8 +478,9 @@ class WizardModal extends Modal {
         : part ? M(`${st.have} din ${st.total} note există; import doar restul`, `${st.have} of ${st.total} notes exist; I'll import the rest`)
         : M(`${st.total} de note · ${st.folder}`, `${st.total} notes · ${st.folder}`)) : null;
       if (meta) t.createDiv({ cls: "txw-field-meta", text: T(meta) });
+      if (m.desc) t.createDiv({ cls: "txw-field-meta", text: this.T(M(m.desc.ro, m.desc.en)) });
     }
-    body.createEl("p", { cls: "txw-muted", text: T(M("O poți importa și mai târziu, din setări.", "You can also import it later, in Settings.")) });
+    body.createEl("p", { cls: "txw-muted", text: T(M("Fără nicio bifă nu import nicio hartă. Le poți importa și mai târziu, din setări (Foldere → Harta disciplinei).", "With nothing ticked I import no map. You can also import them later, in Settings (Folders → Discipline map).")) });
     this.stepRun = async () => {
       const ok = []; let bad = false;
       for (const { m } of list || []) if (picked.has(m.id)) {

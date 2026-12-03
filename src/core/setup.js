@@ -128,8 +128,8 @@ const waitForPdfPlus = async (plugin, ms = 120000, alive = () => true) => {
 const mapItems = async plugin => { try { return typeof plugin.todo === "function" ? (await plugin.todo()).filter(x => x.kind === "map") : []; } catch (e) { return []; } };
 const fieldsMap = {
   id: "map", icon: "network", label: M("Harta disciplinei", "Discipline map"), title: M("Creez harta disciplinei", "Creating the discipline map"),
-  explain: M("Notele din Disciplines/Philosophy (ramuri, subdomenii, concepte, teorii, curente, perioade, autori) sunt valorile pentru metadatele referințelor tale. Le creez doar pe cele care lipsesc; nu ating ce ai deja.",
-    "The notes in Disciplines/Philosophy (branches, subfields, concepts, theories, movements, periods, authors) are the values for your references' metadata. I only create the missing ones; I don't touch what you already have."),
+  explain: M("Notele din Disciplines (ramuri, subdomenii, concepte, teorii, curente, perioade, autori), pentru hărțile pe care le-ai ales, sunt valorile pentru metadatele referințelor tale. Le creez doar pe cele care lipsesc; nu ating ce ai deja.",
+    "The notes in Disciplines (branches, subfields, concepts, theories, movements, periods, authors), for the maps you chose, are the values for your references' metadata. I only create the missing ones; I don't touch what you already have."),
   check: async plugin => !(await mapItems(plugin)).length,
   async run(plugin) {
     const out = empty(), items = await mapItems(plugin);

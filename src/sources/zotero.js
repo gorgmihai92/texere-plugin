@@ -1338,6 +1338,8 @@ module.exports = {
     const Z = new Zotero(S); S.zotero = Z; S.ZoteroPane = ZoteroPane;   // fila „Zotero” din „Adaugă o sursă”
     const h = S.host;
     h.addCommand({ id: "sources-zotero-import", name: S.T("Importă din Zotero", "Import from Zotero"), callback: () => Z.openImport() });
+    // ca „Refresh” din Word: corecturile făcute în Zotero ajung în referințele din seif (îți arată ce se schimbă înainte)
+    h.addCommand({ id: "sources-zotero-refresh", name: S.T("Actualizează referințele din Zotero", "Update references from Zotero"), callback: () => require("./zrefresh").run(S) });
     // butonul din browser și starea lui Zotero: verificate la câteva secunde (doar cât timp butonul e pornit)
     S.app.workspace.onLayoutReady?.(() => later(() => Z.tick().catch(() => {}).finally(() => Z.schedule()), 2000));
     // biblioteca Zotero pentru căutarea din „@”: citită în fundal la scurt timp după ce se deschide Obsidian, ca prima căutare să fie deja pe loc

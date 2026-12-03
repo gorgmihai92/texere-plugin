@@ -51,6 +51,8 @@ How it works:
 
 - **Other ways**: you can paste a citation, a BibTeX entry or a DOI, fill in the metadata by hand, or save a reference from your browser with Zotero Connector.
 
+As in Word, **Update from Zotero** (in the reading note's bottom bar, or **Texere: Update references from Zotero** for all of them) brings in what you corrected in Zotero: you see each change, the old value struck through, and tick what to take.
+
 **Why it helps**: the reference, the PDF and your notes stay together, in Markdown files, on your computer.
 
 ## 3. Reading and annotating
@@ -81,17 +83,21 @@ How it works:
 
 Each colour also has a shortcut, from **Alt+1** to **Alt+8** (**Option** on a Mac), in the order of the table. With text selected, it highlights it in that colour. Without a selection, it picks the colour for the next highlight. If you'd rather underline than highlight, click the highlighter button right after the colours, or press **Alt+U**. The colours then draw a line under the text, with the same tags, and the same button takes you back to highlighting.
 
-If you only want to read, the **pointer** in the PDF's toolbar (or the **H** key) lets you select text to follow the line, without it being copied into the note.
+If you only want to read, the **pointer** in the PDF's toolbar (or the **H** key) lets you select text to follow the line, without it being copied into the note. To delete a highlight in the PDF, click it and delete it from the window that appears, even with a colour chosen.
 
-## 4. The map of philosophy
+## 4. The discipline maps
 
-Texere comes with a map of philosophy, with a note for each branch, theory, concept, movement, period and author, starting from the *Philosophy* note. The notes have English names and Romanian aliases, so typing `[[Etică` gives you *Ethics*.
+Texere comes with maps of disciplines, with a note for each branch, theory, concept, movement, period and author. For now there are two: **philosophy**, starting from the *Philosophy* note, and **theology**, starting from the *Theology* note. The notes have English names and Romanian aliases, so typing `[[Etică` gives you *Ethics*, and `[[Hristologie` gives you *Christology*.
+
+During the setup you choose the maps you need: one, both or none. If you set up Texere before a new map came out, the home page offers it with **Add the map** or **Not now**, and Texere never adds it by itself.
+
+The map of theology follows the four classical branches of theology (biblical, historical, systematic and practical) and the disciplines taught at the faculties of Orthodox theology in Bucharest and Cluj, with their doctrines, traditions, periods and authors. Notes that both maps have, such as *Thomas Aquinas*, exist once and belong to both.
 
 ![](docs/img/en/harta.png)
 
 How it works: each reference and each note gets a few properties (*discipline*, *branch*, concepts, authors) that point to notes in the map. A reading marked *branch: Epistemology* shows up on the Epistemology page, next to the other readings in the same branch.
 
-In the Obsidian graph, which you open with **Ctrl/Cmd + G**, each dot is a note and the lines are the links between them. Branches, subfields, concepts, theories, movements, periods and authors each have their own colour. The colours come with Texere, and in an older vault the home page offers them with the **Add** button.
+In the Obsidian graph, which you open with **Ctrl/Cmd + G**, each dot is a note and the lines are the links between them. Branches, subfields, concepts, theories, movements, periods and authors each have their own colour, in every map. The colours come with Texere, and in an older vault the home page offers them with the **Add** button.
 
 ![](docs/img/en/graf.png)
 
@@ -177,7 +183,7 @@ Besides the debate map, Insights helps you in three more ways:
 
 ## More details
 
-- **The setup**: choose your language and click **Next** until the end. Texere prepares the folders, the bibliography and citation styles, the map of philosophy, the templates, the writing guides and PDF++, the plugin for annotations. You can run it again at any time from **Settings → Texere → General**.
+- **The setup**: choose your language and click **Next** until the end. Texere prepares the folders, the bibliography and citation styles, the discipline maps you choose, the templates, the writing guides and PDF++, the plugin for annotations. You can run it again at any time from **Settings → Texere → General**.
 - **Catalogs**: if a catalog says you've reached its daily limit, add a free key in **Settings → Texere → References → Catalogs**. A PDF you already have becomes a reference with **Ctrl/Cmd + P** and **Texere: Add this PDF as a reference**.
 - **Zotero**: a reference already in your vault only gets what it is missing, so nothing is doubled, and Better BibTeX is not needed. With a Zotero key, added in **Settings → Texere → References → Zotero**, importing works with Zotero closed too. That is also where you turn on the Zotero browser button.
 - **Where highlights go**: the first time you highlight in a PDF, Texere asks which note the passages go into: the reading note or another note the PDF is attached to, such as a seminar note or an essay. You can also choose **Nowhere**, and then the highlights stay only in the PDF. Texere saves each passage in that note in the background, without opening it, and if the note is open, you see the passage appear. You change the choice from the PDF's bottom bar, where **Annotations →** shows the current note, or with a right-click on the PDF, **Texere** and **Where new annotations go…**. The highlights you left in the PDF you add later to any of its notes, from the same bar with **Import annotations into a note…**, or from the note itself, with a right-click, **Texere** and **Import annotations from PDF**.
@@ -288,8 +294,8 @@ Texere bundles these libraries and data in its `main.js`; each keeps its own lic
 - Annotations in PDFs: [PDF++](https://github.com/RyotaUshio/obsidian-pdf-plus) by Ryota Ushio, a separate plugin you install yourself.
 - Edit mode: based on [Wordplay](https://github.com/ungatedlife/wordplay) by Rob Hardy (MIT), after Jason Fried's Write_On.
 - Journal ratings: from OpenAlex, which collects the Norwegian Register, the Finnish Publication Forum (JUFO), ERIH PLUS and DOAJ.
-- The guide (`assets/help`), the templates and guides (`assets/notes`) and the Philosophy map: by George Mihai, CC BY 4.0.
+- The guide (`assets/help`), the templates and guides (`assets/notes`) and the Philosophy and Theology maps: by George Mihai, CC BY 4.0.
 
 ## License and author
 
-Texere is made by [George Mihai](https://www.georgemihai.com/?utm_source=texere&utm_medium=github_plugin&utm_campaign=texere) ([hi@georgemihai.com](mailto:hi@georgemihai.com)). The code is under MIT, and the guides and the Philosophy map are under CC BY 4.0 (see [LICENSE](LICENSE)).
+Texere is made by [George Mihai](https://www.georgemihai.com/?utm_source=texere&utm_medium=github_plugin&utm_campaign=texere) ([hi@georgemihai.com](mailto:hi@georgemihai.com)). The code is under MIT, and the guides and the Philosophy and Theology maps are under CC BY 4.0 (see [LICENSE](LICENSE)).
