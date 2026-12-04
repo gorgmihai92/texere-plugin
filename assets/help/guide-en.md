@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.12"
-date: "Version 0.5.12 · 4 December 2026"
+version: "0.5.13"
+date: "Version 0.5.13 · 4 December 2026"
 ---
 
 ## 1. Start
@@ -130,9 +130,7 @@ Texere comes with maps of disciplines, with a note for each branch, theory, conc
 
 During the setup you choose the maps you need: one, several or none. If you set up Texere before a new map came out, the home page offers it with **Add the map** or **Not now**, and Texere never adds it by itself. You can add it at any time from **Settings → Texere → General → Folders → Discipline map**.
 
-The map of theology follows the four classical branches of theology (biblical, historical, systematic and practical) and the disciplines of every programme of the faculties of Orthodox theology in Bucharest and Cluj (pastoral, teaching, social work, sacred art and the master's programmes), with their doctrines, traditions, periods and authors. Notes that the map of philosophy also has, such as *Thomas Aquinas*, exist once and belong to both maps.
-
-The map of art follows the programmes of the National University of Arts in Bucharest and the art history taught at the University of Bucharest, with Tate's glossary for the terms. Artists, architects and art historians are in *Authors*. The map of anthropology follows the branches of the discipline (social and cultural, biological, archaeology, linguistic and applied) and the programmes in Cluj and Bucharest, with the Open Encyclopedia of Anthropology for definitions.
+Each map covers its field in general, after the field's reference works: theology after the St Andrews Encyclopaedia of Theology, for all Christian traditions, art after Tate's glossary and the Metropolitan Museum's timeline, with the non-European traditions, and anthropology after the Open Encyclopedia of Anthropology, with all its branches. The disciplines taught at the University of Bucharest (and in Cluj) are all in the maps, with their Romanian names. Only the major figures of each field are among the authors. Notes that several maps have, such as *Thomas Aquinas*, exist once and belong to all of them.
 
 ![](https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/img/en/harta.png)
 
@@ -268,6 +266,11 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.13** · 4 December 2026
+- **General maps.** Theology (665 notes), art (677) and anthropology (651) now cover each whole field, after its reference works, and include every discipline taught at the University of Bucharest.
+- **A progress bar** in the notices at the top right while you look for a PDF, add a reference or a map, bring something from Zotero or import.
+- New maps no longer show up as added when you have a note with the same name (for example “Leonardo da Vinci”). Only the home page offers them.
 
 **0.5.12** · 4 December 2026
 - **The maps of art and anthropology**, built like the map of philosophy, with Romanian aliases for every note. Choose them during setup, and if you have already set up Texere, the home page offers them without adding them by itself.

@@ -91,9 +91,7 @@ Texere vine cu hărți ale disciplinelor, cu câte o notă pentru fiecare ramur�
 
 La configurare alegi hărțile de care ai nevoie: una, mai multe sau niciuna. Dacă ai configurat Texere înainte să apară o hartă nouă, pagina de pornire ți-o propune cu **Adaugă harta** sau **Nu acum**, iar Texere nu o adaugă singur.
 
-Harta teologiei urmează cele patru ramuri clasice ale teologiei (biblică, istorică, sistematică și practică) și disciplinele tuturor programelor facultăților de teologie ortodoxă din București și Cluj (pastorală, didactică, asistență socială, artă sacră și masterate), cu doctrinele, tradițiile, perioadele și autorii lor. Notele pe care le au ambele hărți, de exemplu *Thomas Aquinas*, există o singură dată și aparțin amândurora.
-
-Harta artei urmează programele de studiu ale Universității Naționale de Arte din București și istoria artei predată la Universitatea din București, cu glosarul Tate pentru termeni. Artiștii, arhitecții și istoricii artei stau în *Authors*. Harta antropologiei urmează ramurile disciplinei (socială și culturală, biologică, arheologia, lingvistică și aplicată) și programele de la Cluj și București, cu Open Encyclopedia of Anthropology pentru definiții.
+Fiecare hartă acoperă domeniul în general, după enciclopediile lui: teologia după St Andrews Encyclopaedia of Theology, pentru toate tradițiile creștine, arta după glosarul Tate și cronologia Muzeului Metropolitan, cu tradițiile non-europene, iar antropologia după Open Encyclopedia of Anthropology, cu toate ramurile ei. Disciplinele predate la Universitatea din București (și la Cluj) sunt toate în hărți, cu numele lor în română. La autori sunt doar figurile importante ale fiecărui domeniu. Notele pe care le au mai multe hărți, de exemplu *Thomas Aquinas*, există o singură dată și aparțin tuturor.
 
 ![](docs/img/harta.png)
 

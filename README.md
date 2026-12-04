@@ -91,9 +91,7 @@ Texere comes with maps of disciplines, with a note for each branch, theory, conc
 
 During the setup you choose the maps you need: one, several or none. If you set up Texere before a new map came out, the home page offers it with **Add the map** or **Not now**, and Texere never adds it by itself.
 
-The map of theology follows the four classical branches of theology (biblical, historical, systematic and practical) and the disciplines of every programme of the faculties of Orthodox theology in Bucharest and Cluj (pastoral, teaching, social work, sacred art and the master's programmes), with their doctrines, traditions, periods and authors. Notes that both maps have, such as *Thomas Aquinas*, exist once and belong to both.
-
-The map of art follows the programmes of the National University of Arts in Bucharest and the art history taught at the University of Bucharest, with Tate's glossary for the terms. Artists, architects and art historians are in *Authors*. The map of anthropology follows the branches of the discipline (social and cultural, biological, archaeology, linguistic and applied) and the programmes in Cluj and Bucharest, with the Open Encyclopedia of Anthropology for definitions.
+Each map covers its field in general, after the field's reference works: theology after the St Andrews Encyclopaedia of Theology, for all Christian traditions, art after Tate's glossary and the Metropolitan Museum's timeline, with the non-European traditions, and anthropology after the Open Encyclopedia of Anthropology, with all its branches. The disciplines taught at the University of Bucharest (and in Cluj) are all in the maps, with their Romanian names. Only the major figures of each field are among the authors. Notes that several maps have, such as *Thomas Aquinas*, exist once and belong to all of them.
 
 ![](docs/img/en/harta.png)
 
