@@ -81,7 +81,7 @@ def main():
     sh("npm run build", quiet=True); print("✓ build")
     sh("node tests/run.js"); sh("python3 tools/check.py")
     commit(PLUGIN, msg)
-    if "--no-vault" not in flags: vault(v, f"Texere {v}: {msg}")
+    if "--no-vault" not in flags: vault(v, msg if msg.startswith(v) else f"Texere {v}: {msg}")
     drafts()
 
 if __name__ == "__main__": main()
