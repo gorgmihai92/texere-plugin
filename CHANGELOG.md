@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.14 (4 December 2026)
+
+- **New maps take one line on the home page.** The offers for new discipline maps are grouped into one row (“New maps: Theology, Art, Anthropology”) with **View** and **Not now**; **View** opens a list with each map's description and its own **Add the map** / **Not now** (`vaultupdates.js → MapsModal`; offers can now carry `group` and `short`).
+
 ## 0.5.13 (4 December 2026)
 
 - **General maps.** The maps of theology, art and anthropology are no longer built on one faculty's curriculum: each covers the whole field, checked against its reference works, and still includes every University of Bucharest discipline with its Romanian name. Theology, 665 notes: all Christian traditions, checked against all 188 Christianity articles of the St Andrews Encyclopaedia of Theology, plus Jewish and Islamic theology, contextual theologies, biblical-critical methods, and positions on atonement, eschatology, sacraments and polity. Art, 677 notes: Tate Art Terms, the Met's Heilbrunn Timeline (all regional chronologies) and MoMA's glossary; non-European traditions as periods, global modernisms, techniques, methods of art history; curriculum programmes that are not general fields became subfields. Anthropology, 651 notes: the Open Encyclopedia of Anthropology A–Z (about 110 of its 129 entries are notes with a link), regional anthropologies, biological, linguistic and archaeological subfields, methods; periods after Eriksen and Nielsen, *A History of Anthropology*. Names with a different meaning in another map get a qualifier.

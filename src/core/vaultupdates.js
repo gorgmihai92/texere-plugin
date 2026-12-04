@@ -23,7 +23,7 @@
 //       alt plugin are nevoie de o versiune mai nouă: te trimite la el (Obsidian îl actualizează, nu Texere).
 //
 // Un hash pentru „was”: node tools/notehash.js <fișier> (textul cu rândurile normalizate).
-const { TFile, Notice, normalizePath } = require("obsidian");
+const { TFile, Notice, normalizePath, Modal } = require("obsidian");
 
 // ——— pașii, în ordinea versiunilor ———
 const STEPS = [
@@ -46,6 +46,7 @@ function mapOffer(id, stepId) {
   return { id: stepId, kind: "fn",
     ready: async P => { if (!map(P)) return false; if (P.settings.onboarded || f(P).asked) return true; for (const m of P.maps()) { try { if ((await P.mapStatus(m)).have) return true; } catch (e) {} } return false; },
     need: async P => { const m = map(P); if (!m || (f(P).chosen || []).includes(id) || (f(P).declined || []).includes(id)) return false; try { return !(await P.mapStatus(m)).have; } catch (e) { return false; } },
+    group: "maps", short: P => { const m = map(P); return { ro: m.ro, en: m.en }; },
     text: P => { const m = map(P); return { ro: `Hartă nouă: ${m.ro}. ${m.desc.ro} O adaugi doar dacă îți trebuie.`, en: `New map: ${m.en}. ${m.desc.en} Add it only if you need it.` }; },
     yes: { ro: "Adaugă harta", en: "Add the map" },
     run: async P => { const m = map(P); await P.chooseField(id); const n = await P.createMap(m); const st = await P.mapStatus(m).catch(() => null); return P.T(`Am creat ${n} note în ${st?.folder || m.folder}.`, `Created ${n} notes in ${st?.folder || m.folder}.`); } };
@@ -171,7 +172,7 @@ class VaultUpdates {
       }
       return { id, text: T(`Câmp nou pentru notele de lectură: ${s.name}${why}`, `New field for reading notes: ${s.name}${why}`), yes: T("Adaugă", "Add"), run: () => this.addFieldToTemplate(s) };
     }
-    if (s.kind === "fn") return { id, text: this.name(typeof s.text === "function" ? s.text(this.P) : s.text), yes: this.name(s.yes) || T("Adaugă", "Add"), run: () => s.run(this.P, this) };
+    if (s.kind === "fn") return { id, text: this.name(typeof s.text === "function" ? s.text(this.P) : s.text), short: s.short ? this.name(s.short(this.P)) : null, group: s.group || null, yes: this.name(s.yes) || T("Adaugă", "Add"), run: () => s.run(this.P, this) };
     if (s.kind === "plugin-setting") {
       const nm = this.app.plugins?.manifests?.[s.plugin]?.name || s.plugin;
       if (!this.app.plugins?.plugins?.[s.plugin]) return { id, text: T(`${nm}: ${this.name(s.why)} (pornește-l întâi)`, `${nm}: ${this.name(s.why)} (turn it on first)`), wait: true };
@@ -274,7 +275,16 @@ class VaultUpdates {
       r.createSpan({ text: news.map(x => x.text).join(" · ") });
       const b = r.createEl("button", { text: "OK" }); b.addEventListener("click", async () => { await this.markSeen(); redraw(); });
     }
-    for (const o of offers) {
+    // hărțile noi: un singur rând scurt; „Vezi” deschide lista, cu descrierea fiecăreia
+    const maps = offers.filter(o => o.group === "maps" && !o.wait);
+    if (maps.length) {
+      const r = box.createDiv("txh-row txh-vu"); r.createSpan({ text: (maps.length === 1 ? T("Hartă nouă: ", "New map: ") : T("Hărți noi: ", "New maps: ")) + maps.map(o => o.short).join(", ") });
+      const acts = r.createDiv("txh-row-acts");
+      acts.createEl("button", { text: T("Vezi", "View") }).addEventListener("click", () => new MapsModal(this, maps, redraw).open());
+      const n = acts.createEl("button", { text: T("Nu acum", "Not now") }); n.setAttr?.("aria-label", T("Le găsești oricând în Settings → Texere → General → Din actualizări", "You'll find them any time in Settings → Texere → General → From updates"));
+      n.addEventListener("click", async () => { for (const o of maps) await this.answer(o.id, false); redraw(); });
+    }
+    for (const o of offers.filter(o => !maps.includes(o))) {
       const r = box.createDiv("txh-row txh-vu"); r.createSpan({ text: o.text });
       if (o.wait) continue;
       const acts = r.createDiv("txh-row-acts");
@@ -283,6 +293,27 @@ class VaultUpdates {
       n.addEventListener("click", async () => { await this.answer(o.id, false); redraw(); });
     }
   }
+}
+
+// lista hărților noi: numele, ce conține fiecare, „Adaugă harta” sau „Nu acum”
+class MapsModal extends Modal {
+  constructor(VU, maps, redraw) { super(VU.app); this.VU = VU; this.maps = maps; this.redraw = redraw; }
+  onOpen() { this.draw(); }
+  draw() {
+    const T = (a, b) => this.VU.T(a, b), el = this.contentEl; el.empty(); el.addClass("tx-maps-modal");
+    el.createEl("h3", { text: T("Hărți noi", "New maps") });
+    el.createEl("p", { cls: "setting-item-description", text: T("Le adaugi doar dacă îți trebuie. Cele lăsate pentru mai târziu le găsești în Settings → Texere → General → Din actualizări.", "Add them only if you need them. Those left for later are in Settings → Texere → General → From updates.") });
+    for (const o of this.maps) {
+      const row = el.createDiv("tx-maps-row"), info = row.createDiv("tx-maps-info");
+      info.createDiv({ cls: "tx-maps-name", text: o.short });
+      info.createDiv({ cls: "setting-item-description", text: o.text.replace(/^(Hartă nouă|New map): [^.]+\.\s*/, "") });
+      const acts = row.createDiv("tx-maps-acts");
+      const y = acts.createEl("button", { cls: "mod-cta", text: o.yes }); y.addEventListener("click", async () => { y.disabled = true; await this.VU.answer(o.id, true); this.done(o); });
+      acts.createEl("button", { text: T("Nu acum", "Not now") }).addEventListener("click", async () => { await this.VU.answer(o.id, false); this.done(o); });
+    }
+  }
+  done(o) { this.maps = this.maps.filter(x => x !== o); this.redraw(); if (this.maps.length) this.draw(); else this.close(); }
+  onClose() { this.contentEl.empty(); }
 }
 
 module.exports = { VaultUpdates, STEPS, hash, norm };

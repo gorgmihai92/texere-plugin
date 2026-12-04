@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.13"
-date: "Versiunea 0.5.13 · 4 decembrie 2026"
+version: "0.5.14"
+date: "Versiunea 0.5.14 · 4 decembrie 2026"
 ---
 
 ## 1. Început
@@ -266,6 +266,9 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.14** · 4 decembrie 2026
+- **Hărțile noi ocupă un singur rând** în pagina de pornire. **Vezi** deschide lista, cu ce conține fiecare hartă și butoanele ei.
 
 **0.5.13** · 4 decembrie 2026
 - **Hărți generale.** Teologia (665 de note), arta (677) și antropologia (651) acoperă acum fiecare domeniu întreg, după enciclopediile lui, și includ toate disciplinele de la Universitatea din București.
