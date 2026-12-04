@@ -87,11 +87,13 @@ If you only want to read, the **pointer** in the PDF's toolbar (or the **H** key
 
 ## 4. The discipline maps
 
-Texere comes with maps of disciplines, with a note for each branch, theory, concept, movement, period and author. For now there are two: **philosophy**, starting from the *Philosophy* note, and **theology**, starting from the *Theology* note. The notes have English names and Romanian aliases, so typing `[[Etică` gives you *Ethics*, and `[[Hristologie` gives you *Christology*.
+Texere comes with maps of disciplines, with a note for each branch, theory, concept, movement, period and author. There are four: **philosophy**, **theology**, **art** and **anthropology**, each starting from the note with its English name (*Philosophy*, *Theology*, *Art*, *Anthropology*). The notes have English names and Romanian aliases, so typing `[[Etică` gives you *Ethics*, and `[[Hristologie` gives you *Christology*.
 
-During the setup you choose the maps you need: one, both or none. If you set up Texere before a new map came out, the home page offers it with **Add the map** or **Not now**, and Texere never adds it by itself.
+During the setup you choose the maps you need: one, several or none. If you set up Texere before a new map came out, the home page offers it with **Add the map** or **Not now**, and Texere never adds it by itself.
 
-The map of theology follows the four classical branches of theology (biblical, historical, systematic and practical) and the disciplines taught at the faculties of Orthodox theology in Bucharest and Cluj, with their doctrines, traditions, periods and authors. Notes that both maps have, such as *Thomas Aquinas*, exist once and belong to both.
+The map of theology follows the four classical branches of theology (biblical, historical, systematic and practical) and the disciplines of every programme of the faculties of Orthodox theology in Bucharest and Cluj (pastoral, teaching, social work, sacred art and the master's programmes), with their doctrines, traditions, periods and authors. Notes that both maps have, such as *Thomas Aquinas*, exist once and belong to both.
+
+The map of art follows the programmes of the National University of Arts in Bucharest and the art history taught at the University of Bucharest, with Tate's glossary for the terms. Artists, architects and art historians are in *Authors*. The map of anthropology follows the branches of the discipline (social and cultural, biological, archaeology, linguistic and applied) and the programmes in Cluj and Bucharest, with the Open Encyclopedia of Anthropology for definitions.
 
 ![](docs/img/en/harta.png)
 
@@ -294,8 +296,8 @@ Texere bundles these libraries and data in its `main.js`; each keeps its own lic
 - Annotations in PDFs: [PDF++](https://github.com/RyotaUshio/obsidian-pdf-plus) by Ryota Ushio, a separate plugin you install yourself.
 - Edit mode: based on [Wordplay](https://github.com/ungatedlife/wordplay) by Rob Hardy (MIT), after Jason Fried's Write_On.
 - Journal ratings: from OpenAlex, which collects the Norwegian Register, the Finnish Publication Forum (JUFO), ERIH PLUS and DOAJ.
-- The guide (`assets/help`), the templates and guides (`assets/notes`) and the Philosophy and Theology maps: by George Mihai, CC BY 4.0.
+- The guide (`assets/help`), the templates and guides (`assets/notes`) and the Philosophy, Theology, Art and Anthropology maps: by George Mihai, CC BY 4.0.
 
 ## License and author
 
-Texere is made by [George Mihai](https://www.georgemihai.com/?utm_source=texere&utm_medium=github_plugin&utm_campaign=texere) ([hi@georgemihai.com](mailto:hi@georgemihai.com)). The code is under MIT, and the guides and the Philosophy and Theology maps are under CC BY 4.0 (see [LICENSE](LICENSE)).
+Texere is made by [George Mihai](https://www.georgemihai.com/?utm_source=texere&utm_medium=github_plugin&utm_campaign=texere) ([hi@georgemihai.com](mailto:hi@georgemihai.com)). The code is under MIT, and the guides and the discipline maps are under CC BY 4.0 (see [LICENSE](LICENSE)).

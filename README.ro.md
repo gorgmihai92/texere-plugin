@@ -87,11 +87,13 @@ Dacă vrei doar să citești, **pointerul** din bara PDF-ului (sau tasta **H**) 
 
 ## 4. Hărțile disciplinelor
 
-Texere vine cu hărți ale disciplinelor, cu câte o notă pentru fiecare ramură, teorie, concept, curent, perioadă și autor. Deocamdată sunt două: **filosofia**, care pornește de la nota *Philosophy*, și **teologia**, care pornește de la nota *Theology*. Notele au nume în engleză și în română, așa că dacă scrii `[[Etică` primești *Ethics*, iar `[[Hristologie` îți dă *Christology*.
+Texere vine cu hărți ale disciplinelor, cu câte o notă pentru fiecare ramură, teorie, concept, curent, perioadă și autor. Sunt patru: **filosofia**, **teologia**, **arta** și **antropologia**, fiecare pornind de la nota cu numele ei în engleză (*Philosophy*, *Theology*, *Art*, *Anthropology*). Notele au nume în engleză și în română, așa că dacă scrii `[[Etică` primești *Ethics*, iar `[[Hristologie` îți dă *Christology*.
 
-La configurare alegi hărțile de care ai nevoie: una, amândouă sau niciuna. Dacă ai configurat Texere înainte să apară o hartă nouă, pagina de pornire ți-o propune cu **Adaugă harta** sau **Nu acum**, iar Texere nu o adaugă singur.
+La configurare alegi hărțile de care ai nevoie: una, mai multe sau niciuna. Dacă ai configurat Texere înainte să apară o hartă nouă, pagina de pornire ți-o propune cu **Adaugă harta** sau **Nu acum**, iar Texere nu o adaugă singur.
 
-Harta teologiei urmează cele patru ramuri clasice ale teologiei (biblică, istorică, sistematică și practică) și disciplinele predate la facultățile de teologie ortodoxă din București și Cluj, cu doctrinele, tradițiile, perioadele și autorii lor. Notele pe care le au ambele hărți, de exemplu *Thomas Aquinas*, există o singură dată și aparțin amândurora.
+Harta teologiei urmează cele patru ramuri clasice ale teologiei (biblică, istorică, sistematică și practică) și disciplinele tuturor programelor facultăților de teologie ortodoxă din București și Cluj (pastorală, didactică, asistență socială, artă sacră și masterate), cu doctrinele, tradițiile, perioadele și autorii lor. Notele pe care le au ambele hărți, de exemplu *Thomas Aquinas*, există o singură dată și aparțin amândurora.
+
+Harta artei urmează programele de studiu ale Universității Naționale de Arte din București și istoria artei predată la Universitatea din București, cu glosarul Tate pentru termeni. Artiștii, arhitecții și istoricii artei stau în *Authors*. Harta antropologiei urmează ramurile disciplinei (socială și culturală, biologică, arheologia, lingvistică și aplicată) și programele de la Cluj și București, cu Open Encyclopedia of Anthropology pentru definiții.
 
 ![](docs/img/harta.png)
 

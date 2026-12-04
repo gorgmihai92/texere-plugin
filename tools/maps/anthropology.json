@@ -1,0 +1,6024 @@
+{
+ "id": "anthropology",
+ "root": "Anthropology",
+ "date": "2026-12-04",
+ "version": 1,
+ "rootAliases": [
+  "Antropologie",
+  "Anthropology and Ethnology",
+  "Antropologie și etnologie"
+ ],
+ "rootBody": "Anthropology is the study of humankind in its broadest sense: of human societies and cultures, of language, of the human past and of human biology and evolution. This map follows the way it is taught in Romania and abroad, from the four classic fields (social and cultural anthropology, biological anthropology, archaeology and linguistic anthropology) to applied anthropology, with the Romanian traditions of ethnology, folklore studies and the monographic sociology of Dimitrie Gusti.\n\nIts metadata lists every field, subfield, period, school, theory, concept and author in this map. Each has its own note, with a short definition, that links back here. Open **Graph view**, or the **Backlinks** of any note, to explore the connections.\n\n## How the map is organised\n\n| Metadata | What it contains | Folder |\n| --- | --- | --- |\n| branch | the five fields of anthropology: [[Social and Cultural Anthropology]], [[Biological Anthropology]], [[Archaeology]], [[Linguistic Anthropology]] and [[Applied Anthropology]] | Branches |\n| subfield | the specialised areas within a field, such as [[Economic Anthropology]], [[Medical Anthropology]], [[Ethnology]] or [[Primatology]] | Subfields |\n| period | conventional periods in the history of the discipline, such as [[Evolutionist Period]] or [[Classical Period]]; the dates are approximate | Periods |\n| movements | schools, traditions and turns, such as [[Structural Functionalism]], [[Structuralism (Anthropology)]] or [[Bucharest Sociological School]] | Movements |\n| theories | explicit theories and positions, such as [[Cultural Relativism]] or [[Gift Theory]] | Theories |\n| concepts | key notions and methods, such as [[Culture]], [[Ritual]], [[Kinship]] or [[Participant Observation]]; methods are treated as concepts | Concepts |\n| authors | anthropologists, ethnologists, folklorists, archaeologists and primatologists, such as [[Franz Boas]], [[Bronisław Malinowski]] or [[Dimitrie Gusti]] | Authors |\n\nUse the same metadata in your reading notes (for example **subfield:** [[Medical Anthropology]]); then the **Backlinks** of [[Medical Anthropology]] list everything you read in that field.\n\nSome notes (such as [[Claude Lévi-Strauss]], [[Karl Marx]] and [[Friedrich Engels]]) are also in the map of philosophy. If you have both maps, each such note exists once and belongs to both. Notes with the same name but a different meaning in the two maps are marked, for example [[Functionalism (Anthropology)]] and [[Structuralism (Anthropology)]].\n\nChoices made in this map: the Romanian terms follow the Romanian faculties (for example *antropologie culturală*, *etnologie*, *folcloristică*). Philosophical anthropology is not included as a branch, as the sources below do not treat it as one of the fields of anthropology.\n\n## References\n\n- The fields and specialisations, and the schools with their founders: [Encyclopaedia Britannica, Anthropology](https://www.britannica.com/science/anthropology) and [Cultural anthropology](https://www.britannica.com/science/cultural-anthropology).\n- The areas of anthropological study in the American tradition (sociocultural, archaeology, biological, linguistic, medical, forensic, business, visual, environmental and museum anthropology): [American Anthropological Association, Areas of Anthropological Study](https://careercenter.americananthro.org/article/areas-of-anthropological-study).\n- The British tradition and the place of archaeology and biological anthropology: [Royal Anthropological Institute, What is Anthropology?](https://therai.org.uk/?p=5504).\n- Peer-reviewed entries on many concepts (linked from the notes that have one): [Open Encyclopedia of Anthropology](https://www.anthroencyclopedia.com/articles-a-to-z).\n- The subdivisions of the discipline: [Encyclopedia of Anthropology (SAGE), Anthropology subdivisions](https://sk.sagepub.com/ency/edvol/embed/anthropology/chpt/anthropology-subdivisions).\n- The disciplines and their Romanian names: the anthropology curriculum of the [Faculty of Sociology and Social Work, Babeș-Bolyai University](https://socasis.ubbcluj.ro/wp-content/uploads/2026/07/Plan-invatamant-Antropologie-2026-2027.pdf) and its [programme page](https://socasis.ubbcluj.ro/en/program/antropology/), and the course sheets of the [Faculty of Sociology and Social Work, University of Bucharest](https://sas.unibuc.ro/), including the master programme in anthropology, community and regional development.\n- Gusti's school: [Acta Universitatis Sapientiae, article on Gusti's Bucharest Sociological School](https://acta.sapientia.ro/content/docs/a-sociological-school-from-the-communica.pdf), for the dates of the campaigns and the members.\n- Fuller definitions: [Encyclopaedia Britannica](https://www.britannica.com), linked from every note that has no entry of its own in the Open Encyclopedia of Anthropology.\n",
+ "readMore": {
+  "label": "Encyclopaedia Britannica",
+  "search": "https://www.britannica.com/search?query={q}"
+ },
+ "entities": [
+  {
+   "cat": "branch",
+   "name": "Social and Cultural Anthropology",
+   "aliases": [
+    "Cultural Anthropology",
+    "Social Anthropology",
+    "Sociocultural Anthropology",
+    "Antropologie socială și culturală",
+    "Antropologie culturală",
+    "Antropologie socială"
+   ],
+   "desc": "The comparative study of living societies: their institutions, beliefs, practices and change, mainly through [[Ethnography]] and [[Fieldwork]]. In Britain it is usually called social anthropology, in North America cultural anthropology.",
+   "extra": "**Key questions**\n- How do societies organise kinship, economy, politics and belief?\n- What does it mean to understand another culture from within?\n- How does culture change?",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Biological Anthropology",
+   "aliases": [
+    "Physical Anthropology",
+    "Antropologie biologică",
+    "Antropologie fizică"
+   ],
+   "desc": "The study of humans and other primates through evolution, variation and ecology, linking biology, behaviour and culture.",
+   "extra": "**Key questions**\n- How did humans evolve?\n- How and why do human populations vary?\n- What can the behaviour of other primates tell us about our own?",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Archaeology",
+   "aliases": [
+    "Arheologie",
+    "Anthropological Archaeology"
+   ],
+   "desc": "The study of past peoples and cultures from the objects and remains they left. In North America it is a branch of anthropology; in Britain it is often treated as a sister discipline.",
+   "extra": "**Key questions**\n- What can material remains tell about past societies?\n- How are the past and its objects dated?\n- Who owns the past?",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Linguistic Anthropology",
+   "aliases": [
+    "Anthropological Linguistics",
+    "Antropologie lingvistică"
+   ],
+   "desc": "The study of language as part of social and cultural life: how people speak, what language reveals about thought and how it shapes social relations.",
+   "extra": "**Key questions**\n- How does language shape social life?\n- How are language and thought related?\n- How did language begin?",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Applied Anthropology",
+   "aliases": [
+    "Practicing Anthropology",
+    "Antropologie aplicată"
+   ],
+   "desc": "The use of anthropological theory and methods to solve practical problems in fields such as health, development, business, heritage and public policy.",
+   "extra": "**Key questions**\n- How can anthropological knowledge solve practical problems?\n- What are the ethics of research for communities?\n- How do projects work in practice?",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Early Ethnographic Writing",
+   "aliases": [
+    "Descrieri etnografice timpurii",
+    "Pre-disciplinary Ethnography"
+   ],
+   "desc": "Descriptions of foreign peoples by ancient historians, travellers, missionaries and officials, before anthropology became an academic discipline. Britannica links the discipline's formation to the Age of Discovery and to 19th-century scholarship.",
+   "extra": "## Key works\n- Herodotus, *Histories* (5th century BC)\n- Tacitus, *Germania* (c. 98)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Evolutionist Period",
+   "aliases": [
+    "Perioada evoluționistă",
+    "Nineteenth-Century Anthropology"
+   ],
+   "desc": "The 19th-century foundation of anthropology as an armchair science that arranged societies into stages of development (c. 1860–1900).",
+   "extra": "## Key works\n- Charles Darwin, *On the Origin of Species* (1859)\n- Johann Jakob Bachofen, *Das Mutterrecht* (1861)\n- Henry Maine, *Ancient Law* (1861)\n- Edward Burnett Tylor, *Primitive Culture* (1871)\n- Lewis Henry Morgan, *Ancient Society* (1877)\n- James George Frazer, *The Golden Bough* (1890)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Classical Period",
+   "aliases": [
+    "Perioada clasică",
+    "Fieldwork Period"
+   ],
+   "desc": "The decades in which long fieldwork became the norm and the main national traditions took shape: Boasian anthropology in the United States, functionalism in Britain, the Année sociologique in France and Gusti's monographic school in Romania (c. 1900–1940).",
+   "extra": "## Key works\n- Émile Durkheim, *The Elementary Forms of Religious Life* (1912)\n- Franz Boas, *The Mind of Primitive Man* (1911)\n- Arnold van Gennep, *Les rites de passage* (1909)\n- Bronisław Malinowski, *Argonauts of the Western Pacific* (1922)\n- A. R. Radcliffe-Brown, *The Andaman Islanders* (1922)\n- Marcel Mauss, *The Gift* (1925)\n- Margaret Mead, *Coming of Age in Samoa* (1928)\n- Ruth Benedict, *Patterns of Culture* (1934)\n- E. E. Evans-Pritchard, *Witchcraft, Oracles and Magic among the Azande* (1937)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Mid-Century Period",
+   "aliases": [
+    "Perioada de mijloc a secolului XX",
+    "Postwar Anthropology"
+   ],
+   "desc": "The postwar decades of structural functionalism, neo-evolutionism and the first structuralism (c. 1940–1960).",
+   "extra": "## Key works\n- Meyer Fortes and E. E. Evans-Pritchard (eds.), *African Political Systems* (1940)\n- E. E. Evans-Pritchard, *The Nuer* (1940)\n- Leslie White, *The Science of Culture* (1949)\n- Claude Lévi-Strauss, *The Elementary Structures of Kinship* (1949)\n- George P. Murdock, *Social Structure* (1949)\n- Julian Steward, *Theory of Culture Change* (1955)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Critical and Interpretive Period",
+   "aliases": [
+    "Perioada critică și interpretativă",
+    "Anthropology of the Crisis of Representation"
+   ],
+   "desc": "The years in which symbolic, interpretive, Marxist, feminist and postcolonial approaches challenged earlier paradigms, and anthropology began to question its own authority and its links to colonialism (c. 1960–1990).",
+   "extra": "## Key works\n- Mary Douglas, *Purity and Danger* (1966)\n- Victor Turner, *The Ritual Process* (1969)\n- Marshall Sahlins, *Stone Age Economics* (1972)\n- Clifford Geertz, *The Interpretation of Cultures* (1973)\n- Talal Asad (ed.), *Anthropology and the Colonial Encounter* (1973)\n- Pierre Bourdieu, *Outline of a Theory of Practice* (1977)\n- Eric Wolf, *Europe and the People Without History* (1982)\n- James Clifford and George Marcus (eds.), *Writing Culture* (1986)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Contemporary Anthropology",
+   "aliases": [
+    "Antropologia contemporană",
+    "Contemporary Period"
+   ],
+   "desc": "Anthropology since about 1990: globalisation, postsocialism, science and technology, the body, multispecies relations and the ontological turn, together with debates about decolonising the discipline.",
+   "extra": "## Key works\n- Marilyn Strathern, *The Gender of the Gift* (1988)\n- Katherine Verdery, *What Was Socialism, and What Comes Next?* (1996)\n- Arjun Appadurai, *Modernity at Large* (1996)\n- Tim Ingold, *The Perception of the Environment* (2000)\n- Philippe Descola, *Par-delà nature et culture* (2005)\n- Anna Tsing, *Friction* (2005)\n- Eduardo Viveiros de Castro, *Métaphysiques cannibales* (2009)",
+   "rel": {}
+  },
+  {
+   "cat": "subfield",
+   "name": "Economic Anthropology",
+   "aliases": [
+    "Antropologie economică"
+   ],
+   "desc": "The study of production, exchange, consumption and value in different societies, and of how economies are embedded in social relations.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Political Anthropology",
+   "aliases": [
+    "Antropologie politică"
+   ],
+   "desc": "The study of power, authority, leadership and conflict in societies with and without states.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of the State",
+   "aliases": [
+    "Antropologia statului",
+    "Anthropology of Bureaucracy"
+   ],
+   "desc": "The study of how states are experienced and made in practice: through bureaucracy, documents, borders, taxation, citizenship and surveillance.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Political Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Legal Anthropology",
+   "aliases": [
+    "Anthropology of Law",
+    "Antropologie juridică",
+    "Antropologia dreptului"
+   ],
+   "desc": "The study of law, dispute settlement and social order across societies, including customary and state law.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Kinship and Family",
+   "aliases": [
+    "Kinship Studies",
+    "Antropologia rudeniei",
+    "Antropologia familiei"
+   ],
+   "desc": "The study of how societies reckon descent, marriage, family and relatedness, one of the oldest concerns of the discipline.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Religion",
+   "aliases": [
+    "Antropologia religiei",
+    "Anthropology of Ritual"
+   ],
+   "desc": "The study of belief, ritual, myth, the sacred and religious institutions in comparative perspective.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Medical Anthropology",
+   "aliases": [
+    "Antropologie medicală",
+    "Anthropology of Health"
+   ],
+   "desc": "The study of health, illness, healing and medicine as social and cultural phenomena.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology",
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Urban Anthropology",
+   "aliases": [
+    "Antropologia comunităților urbane",
+    "Antropologie urbană",
+    "Anthropology of the City"
+   ],
+   "desc": "The study of life in cities: neighbourhoods, migration, housing, infrastructure and urban inequality.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Rural Anthropology",
+   "aliases": [
+    "Antropologie rurală",
+    "Socioantropologia comunităților rurale",
+    "Peasant Studies"
+   ],
+   "desc": "The study of village and agrarian communities, farming, land and peasant economies. It has a long tradition in Romania, where village monographs were central to interwar research.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Visual Anthropology",
+   "aliases": [
+    "Antropologie vizuală",
+    "Ethnographic Film"
+   ],
+   "desc": "The study and use of images, photography and film to describe, analyse and communicate social life.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/visual-anthropology"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Digital Anthropology",
+   "aliases": [
+    "Antropologie digitală",
+    "Digital Ethnography"
+   ],
+   "desc": "The study of digital technologies and online life, and the use of digital methods in ethnography.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/digital-anthropology"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Environmental Anthropology",
+   "aliases": [
+    "Antropologia mediului",
+    "Antropologia mediului și a peisajului",
+    "Ecological Anthropology"
+   ],
+   "desc": "The study of how people interact with, adapt to and transform their environments, including [[Climate Change]] and the [[Anthropocene]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Cognitive Anthropology",
+   "aliases": [
+    "Antropologie cognitivă"
+   ],
+   "desc": "The study of how people in different cultures perceive, classify, remember and reason.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Psychological Anthropology",
+   "aliases": [
+    "Antropologie psihologică",
+    "Culture and Mind"
+   ],
+   "desc": "The study of the links between culture, social structure and the individual: personality, emotion, development and mental health.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Educational Anthropology",
+   "aliases": [
+    "Antropologia educației",
+    "Anthropology of Education"
+   ],
+   "desc": "The study of schooling, learning and the transmission of culture, including how education reproduces or challenges social inequality.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ethnology",
+   "aliases": [
+    "Etnologie",
+    "Etnologie socială",
+    "Comparative Ethnology"
+   ],
+   "desc": "The comparative and historical study of peoples and their cultures. In Romania and much of continental Europe it names the discipline, alongside ethnography and folklore studies.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Folklore Studies",
+   "aliases": [
+    "Folcloristică",
+    "Folclor"
+   ],
+   "desc": "The study of oral and traditional expression: tales, songs, proverbs, customs and beliefs, and of the ways communities transmit them.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ethnomusicology",
+   "aliases": [
+    "Etnomuzicologie",
+    "Anthropology of Music"
+   ],
+   "desc": "The study of music in its social and cultural context, in particular the music of oral and folk traditions.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Museum Anthropology",
+   "aliases": [
+    "Antropologia muzeelor",
+    "Antropologie muzeală",
+    "Anthropology of Museums"
+   ],
+   "desc": "The study of museums, collections and exhibitions, their history and their role in society, and the practice of curating and repatriating cultural objects.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology",
+     "Applied Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/anthropology-museums-and-museum-anthropology"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Development Anthropology",
+   "aliases": [
+    "Antropologia dezvoltării",
+    "Anthropology of Development"
+   ],
+   "desc": "The study and practice of development projects and policies: how they are designed, how people receive them and what they produce.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Applied Anthropology",
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of the Body",
+   "aliases": [
+    "Antropologia corpului",
+    "Embodiment Studies"
+   ],
+   "desc": "The study of the body as shaped by culture and power: its techniques, adornment, health, gender and experience.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Postsocialism",
+   "aliases": [
+    "Antropologia postsocialismului",
+    "Postsocialist Anthropology"
+   ],
+   "desc": "The study of life in and after state socialism in Eastern Europe and Eurasia: property, privatisation, memory, kinship and the state.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Gender and Sexuality",
+   "aliases": [
+    "Socioantropologia genurilor",
+    "Antropologia genului",
+    "Gender Studies"
+   ],
+   "desc": "The study of gender, sexuality and their cultural variation, including [[Feminist Anthropology]] and queer anthropology.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Work",
+   "aliases": [
+    "Socioantropologia muncii",
+    "Antropologia muncii",
+    "Anthropology of Labour"
+   ],
+   "desc": "The study of work, labour relations, workplaces and unemployment in different societies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Art",
+   "aliases": [
+    "Antropologia artei",
+    "Art and Aesthetics"
+   ],
+   "desc": "The study of art, craft and aesthetics across cultures, and of what makes objects meaningful and powerful.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Food",
+   "aliases": [
+    "Antropologia alimentației",
+    "Food Studies"
+   ],
+   "desc": "The study of production, exchange and consumption of food, and of what eating means.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Tourism",
+   "aliases": [
+    "Antropologia turismului"
+   ],
+   "desc": "The study of tourism as a social, economic and cultural process, including heritage and the experience of travellers and hosts.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Science and Technology",
+   "aliases": [
+    "Antropologia științei și tehnologiei",
+    "Science and Technology Studies"
+   ],
+   "desc": "The study of scientific and technical practice as culture, in laboratories, clinics and everyday life.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Migration",
+   "aliases": [
+    "Antropologia migrației",
+    "Migration Studies"
+   ],
+   "desc": "The study of migration, diaspora, borders and transnational families.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Ethnicity and Race",
+   "aliases": [
+    "Antropologia etnicității",
+    "Rasă și etnicitate",
+    "Socioantropologia minorităților",
+    "Ethnic Studies"
+   ],
+   "desc": "The study of ethnic and racial identification, nationalism, minorities and racism.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Media Anthropology",
+   "aliases": [
+    "Antropologia media",
+    "Socioantropologia comunicării de masă",
+    "Anthropology of Mass Communication"
+   ],
+   "desc": "The study of media and communication, their producers, audiences and effects on social life.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Ethics and Morality",
+   "aliases": [
+    "Antropologia eticii",
+    "Moral Anthropology"
+   ],
+   "desc": "The study of how people in different societies judge, argue about and live out what is good and right.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of War and Violence",
+   "aliases": [
+    "Antropologia războiului și violenței",
+    "War Anthropology"
+   ],
+   "desc": "The study of war, conflict, violence and their aftermath.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Multispecies Anthropology",
+   "aliases": [
+    "Antropologie multispecie",
+    "More-than-human Anthropology",
+    "Multispecies Ethnography"
+   ],
+   "desc": "The study of relations among humans, animals, plants and other beings, which questions the divide between nature and culture.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of the Paranormal and the Occult",
+   "aliases": [
+    "Antropologia paranormalului și a ocultului"
+   ],
+   "desc": "The study of beliefs and practices about spirits, witchcraft, magic, the occult and the paranormal, taught as a course at Babeș-Bolyai University.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ethnohistory",
+   "aliases": [
+    "Etnoistorie"
+   ],
+   "desc": "The study of the past of peoples, combining historical documents with oral tradition and ethnographic evidence.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Memory and Heritage",
+   "aliases": [
+    "Antropologia memoriei și patrimoniului",
+    "Heritage Studies"
+   ],
+   "desc": "The study of how societies remember, commemorate and preserve their past, and how heritage is made, claimed and contested.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Globalisation",
+   "aliases": [
+    "Antropologia globalizării",
+    "Anthropology of Globalization"
+   ],
+   "desc": "The study of global flows of people, goods, money, media and ideas, and of how they are lived locally.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Humanitarianism",
+   "aliases": [
+    "Antropologia umanitarismului",
+    "Anthropology of Human Rights"
+   ],
+   "desc": "The study of humanitarian aid, human rights and charity as moral and political projects.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Childhood and Youth",
+   "aliases": [
+    "Antropologia copilăriei",
+    "Antropologia tinereții"
+   ],
+   "desc": "The study of children and young people and of how they are raised, educated and treated in different societies.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropology of Death",
+   "aliases": [
+    "Antropologia morții",
+    "Mortuary Studies"
+   ],
+   "desc": "The study of death, dying, funerals and mourning.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Sociolinguistics",
+   "aliases": [
+    "Sociolingvistică"
+   ],
+   "desc": "The study of language variation and use in social groups and settings, taught at Bucharest as part of linguistic anthropology.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ethnolinguistics",
+   "aliases": [
+    "Etnolingvistică"
+   ],
+   "desc": "The study of the relation between language and the culture and worldview of its speakers.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Evolution of Language",
+   "aliases": [
+    "Originea limbajului",
+    "Language Origins"
+   ],
+   "desc": "The study of how and when human language arose, drawing on linguistics, primatology and archaeology.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Linguistic Anthropology",
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Language Documentation",
+   "aliases": [
+    "Documentarea limbilor",
+    "Endangered Languages"
+   ],
+   "desc": "The recording and description of languages, especially endangered ones, together with their cultural contexts.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Paleoanthropology",
+   "aliases": [
+    "Paleoantropologie",
+    "Human Paleontology"
+   ],
+   "desc": "The study of human evolution from fossil and archaeological evidence.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Primatology",
+   "aliases": [
+    "Primatologie"
+   ],
+   "desc": "The study of non-human primates, their behaviour, ecology and evolution, as a window on human origins.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Forensic Anthropology",
+   "aliases": [
+    "Antropologie criminalistică",
+    "Antropologie judiciară"
+   ],
+   "desc": "The analysis of skeletal or decomposed remains to establish identity and cause of death in legal investigations.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology",
+     "Applied Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Human Variation",
+   "aliases": [
+    "Variabilitate umană",
+    "Human Biology"
+   ],
+   "desc": "The study of biological differences among human populations and their causes: genetics, adaptation, environment and history.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Molecular Anthropology",
+   "aliases": [
+    "Antropologie moleculară",
+    "Anthropological Genetics"
+   ],
+   "desc": "The use of genetic evidence to study human origins, migrations and kinship.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Bioarchaeology",
+   "aliases": [
+    "Bioarheologie"
+   ],
+   "desc": "The study of human skeletal remains from archaeological sites to understand past health, diet and life.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology",
+     "Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Paleopathology",
+   "aliases": [
+    "Paleopatologie"
+   ],
+   "desc": "The study of disease and injury in past populations from skeletons and mummies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Bioarchaeology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Anthropometry",
+   "aliases": [
+    "Antropometrie"
+   ],
+   "desc": "The measurement of the human body and its parts, historically central to physical anthropology.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Evolutionary Anthropology",
+   "aliases": [
+    "Antropologie evoluționistă"
+   ],
+   "desc": "The study of human biology and behaviour in the light of evolutionary theory.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Biocultural Anthropology",
+   "aliases": [
+    "Antropologie bioculturală"
+   ],
+   "desc": "The study of how biology and culture shape one another, for example in health, growth and diet.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Demographic Anthropology",
+   "aliases": [
+    "Antropologie demografică"
+   ],
+   "desc": "The study of population: births, deaths, migration and household structure, in a cultural setting.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology",
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Prehistoric Archaeology",
+   "aliases": [
+    "Arheologie preistorică",
+    "Preistorie",
+    "Prehistory"
+   ],
+   "desc": "The study of human societies before written records, from the Palaeolithic to the metal ages.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Historical Archaeology",
+   "aliases": [
+    "Arheologie istorică"
+   ],
+   "desc": "The archaeology of periods for which written records exist, combining documents and material remains.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ethnoarchaeology",
+   "aliases": [
+    "Etnoarheologie"
+   ],
+   "desc": "The study of living communities to understand how material remains are produced, used and discarded.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Archaeometry",
+   "aliases": [
+    "Arheometrie",
+    "Archaeological Science"
+   ],
+   "desc": "The application of physical and chemical methods, such as dating and materials analysis, to archaeological questions.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Landscape Archaeology",
+   "aliases": [
+    "Arheologia peisajului",
+    "Settlement Archaeology"
+   ],
+   "desc": "The study of how people used, settled and shaped landscapes over time.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Public Archaeology",
+   "aliases": [
+    "Arheologie publică"
+   ],
+   "desc": "The study of the relation between archaeology and society: heritage, education, ownership of the past.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Cultural Heritage Management",
+   "aliases": [
+    "Managementul patrimoniului cultural",
+    "Heritage Management"
+   ],
+   "desc": "The practice of protecting, recording and interpreting archaeological and cultural heritage.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Archaeology",
+     "Applied Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Business Anthropology",
+   "aliases": [
+    "Antropologia afacerilor",
+    "Corporate Anthropology"
+   ],
+   "desc": "The use of anthropological methods to study markets, consumers, organisations and workplaces.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Applied Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Design Anthropology",
+   "aliases": [
+    "Antropologia designului"
+   ],
+   "desc": "The use of ethnography in design and innovation, and the study of design as a cultural practice.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Applied Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Action Anthropology",
+   "aliases": [
+    "Public Anthropology"
+   ],
+   "desc": "Anthropology practised together with the communities it studies, in service of their goals and rights.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Applied Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Cultural Evolutionism",
+   "aliases": [
+    "Evoluționism cultural",
+    "Evolutionism",
+    "Unilineal Evolutionism"
+   ],
+   "desc": "The 19th-century school that ranked societies along a single path of development, from \"savagery\" through \"barbarism\" to \"civilisation\". It is associated with Tylor, Morgan, Frazer and McLennan.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Diffusionism",
+   "aliases": [
+    "Difuzionism"
+   ],
+   "desc": "The view that cultural traits spread from a few centres by contact and migration rather than arising independently in each society.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period",
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Historical Particularism",
+   "aliases": [
+    "Particularism istoric",
+    "Boasian Anthropology"
+   ],
+   "desc": "The approach of Franz Boas and his students: each culture has its own history and must be studied through detailed fieldwork and not placed on a universal scale.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Functionalism (Anthropology)",
+   "aliases": [
+    "Functionalism",
+    "Funcționalism",
+    "Functionalism în antropologie"
+   ],
+   "desc": "The approach, associated with Malinowski, that explains customs and institutions by the needs they serve in the life of a society.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Structural Functionalism",
+   "aliases": [
+    "Funcționalism structural",
+    "Structural-Functionalism"
+   ],
+   "desc": "The British approach, associated with Radcliffe-Brown, Fortes and Evans-Pritchard, that studies societies as systems of social structure in which institutions keep the order.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Culture and Personality",
+   "aliases": [
+    "Cultură și personalitate",
+    "Culture-and-Personality School"
+   ],
+   "desc": "The American school of the 1930s–1950s, influenced by psychoanalysis and Gestalt psychology, that studied how culture shapes personality and how personality types vary across societies.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Manchester School",
+   "aliases": [
+    "Școala de la Manchester"
+   ],
+   "desc": "The group around Max Gluckman at Manchester that studied conflict, change, urban life and networks in Africa, and developed the extended case method.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Structuralism (Anthropology)",
+   "aliases": [
+    "Structuralism",
+    "Structuralism antropologic",
+    "Structural Anthropology"
+   ],
+   "desc": "The approach of Claude Lévi-Strauss that models kinship, myth and classification as systems of relations governed by underlying mental structures, drawing on structural linguistics.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neo-Evolutionism",
+   "aliases": [
+    "Neoevoluționism"
+   ],
+   "desc": "The postwar revival of evolutionary thinking by Leslie White, Julian Steward and Marshall Sahlins, which linked cultural change to energy, environment and adaptation.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Cultural Ecology",
+   "aliases": [
+    "Ecologie culturală"
+   ],
+   "desc": "The study of how societies adapt to their environments, developed by Julian Steward.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Cultural Materialism",
+   "aliases": [
+    "Materialism cultural"
+   ],
+   "desc": "The approach of Marvin Harris that explains culture mainly by material conditions: technology, environment and economy.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Ethnoscience",
+   "aliases": [
+    "Etnoștiință",
+    "New Ethnography"
+   ],
+   "desc": "The school of the 1950s–1960s that tried to describe each culture's own categories of knowledge, such as kin terms and plant names, as the basis of cognitive anthropology.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period",
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Cross-Cultural Research",
+   "aliases": [
+    "Cercetare transculturală",
+    "Comparative Cross-Cultural Method"
+   ],
+   "desc": "The statistical comparison of many societies to test general hypotheses, associated with George P. Murdock and the Human Relations Area Files.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Symbolic and Interpretive Anthropology",
+   "aliases": [
+    "Antropologie simbolică",
+    "Antropologie interpretativă",
+    "Interpretive Anthropology",
+    "Symbolic Anthropology"
+   ],
+   "desc": "The approach that treats culture as a system of meanings to be read like a text, associated with Clifford Geertz, Victor Turner and Mary Douglas.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Marxist Anthropology",
+   "aliases": [
+    "Antropologie marxistă",
+    "Marxism"
+   ],
+   "desc": "The use of Marxist concepts, such as mode of production, class and exploitation, to study kinship, exchange and change in non-capitalist societies.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Feminist Anthropology",
+   "aliases": [
+    "Antropologie feministă",
+    "Anthropology of Women"
+   ],
+   "desc": "The approach that examines gender, the position of women and the male bias of earlier research.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Postcolonial Anthropology",
+   "aliases": [
+    "Antropologie postcolonială",
+    "Decolonial Anthropology"
+   ],
+   "desc": "The critique of anthropology's ties to colonialism and the effort to decolonise its theory, methods and institutions.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Reflexive Turn",
+   "aliases": [
+    "Writing Culture",
+    "Reflexive Anthropology",
+    "Postmodern Anthropology",
+    "Turnura reflexivă"
+   ],
+   "desc": "The movement of the 1980s, marked by the volume *Writing Culture* (1986), that examined ethnography as writing and the anthropologist's own position and authority.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Phenomenological Anthropology",
+   "aliases": [
+    "Antropologie fenomenologică",
+    "Anthropology of Experience"
+   ],
+   "desc": "The approach that draws on phenomenology to study lived experience, the body and perception.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Ontological Turn",
+   "aliases": [
+    "Turnura ontologică",
+    "The Ontological Turn"
+   ],
+   "desc": "The current that treats other peoples' ways of knowing as different worlds or ontologies, and not as beliefs about one shared world.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/ontological-turn"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Multispecies Turn",
+   "aliases": [
+    "Turnura multispecie",
+    "Posthuman Anthropology"
+   ],
+   "desc": "The current that studies humans together with other species, technologies and environments.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "British Social Anthropology",
+   "aliases": [
+    "Antropologie socială britanică"
+   ],
+   "desc": "The tradition of the Royal Anthropological Institute, the London School of Economics and the universities of Oxford and Manchester, built on long fieldwork and the study of social structure.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "American Cultural Anthropology",
+   "aliases": [
+    "Antropologie culturală americană"
+   ],
+   "desc": "The tradition founded by Franz Boas, which treats culture as its central concept and anthropology as a four-field discipline.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "French Sociological School",
+   "aliases": [
+    "Année sociologique",
+    "Școala sociologică franceză"
+   ],
+   "desc": "The group around Émile Durkheim and his journal *L'Année sociologique* (from 1898), whose studies of religion, classification and exchange shaped French anthropology.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "French Anthropology",
+   "aliases": [
+    "Antropologie franceză",
+    "Ethnologie française"
+   ],
+   "desc": "The French tradition from Mauss to Lévi-Strauss and after, with its structuralist and Marxist currents and its study of Africa, Amazonia and Europe.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Bucharest Sociological School",
+   "aliases": [
+    "Școala sociologică de la București",
+    "Școala gustiană",
+    "Gustian School",
+    "Monographic School"
+   ],
+   "desc": "The interwar school of Dimitrie Gusti, which studied Romanian villages through interdisciplinary team campaigns, the monographic method, and which also ran student cultural teams and the Village Museum in Bucharest.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Romanian Ethnology and Folklore Studies",
+   "aliases": [
+    "Etnologie și folcloristică românească",
+    "Școala românească de etnologie"
+   ],
+   "desc": "The Romanian tradition of ethnography, ethnology and folklore studies, including the village monographs, the collecting of folk music and tales, and the folklore archives of the Romanian Academy.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Socialist-Era Anthropology",
+   "aliases": [
+    "Antropologie în perioada socialistă",
+    "Antropologia est-europeană"
+   ],
+   "desc": "The anthropology, ethnology and folklore studies practised in Eastern Europe under state socialism, with their national emphases and their censorship.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period",
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Cultural Relativism",
+   "aliases": [
+    "Relativism cultural"
+   ],
+   "desc": "The view, associated with Boas, that cultures must be understood and judged on their own terms, without ranking them against one another.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Unilineal Evolution",
+   "aliases": [
+    "Evoluție unilineară"
+   ],
+   "desc": "The theory that all societies pass through the same sequence of stages.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Multilinear Evolution",
+   "aliases": [
+    "Evoluție multilineară"
+   ],
+   "desc": "Julian Steward's theory that societies follow different developmental paths according to their environment and technology.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Gift Theory",
+   "aliases": [
+    "Teoria darului",
+    "Theory of the Gift"
+   ],
+   "desc": "The theory, from Marcel Mauss, that gifts create obligations to give, receive and return, and bind people together.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Practice Theory",
+   "aliases": [
+    "Teoria practicii"
+   ],
+   "desc": "The approach that explains social life through what people do in practice, shaped by habits and structures that practice itself reproduces; associated with Bourdieu and Ortner.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Actor-Network Theory",
+   "aliases": [
+    "Teoria actor-rețea",
+    "ANT"
+   ],
+   "desc": "The approach, from Bruno Latour and others, that treats humans and non-humans alike as actors in networks.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Perspectivism",
+   "aliases": [
+    "Perspectivism amerindian",
+    "Amerindian Perspectivism"
+   ],
+   "desc": "The idea, developed by Eduardo Viveiros de Castro from Amazonian cosmologies, that each kind of being sees itself as human and others as animals or spirits.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Descent Theory",
+   "aliases": [
+    "Teoria descendenței",
+    "Lineage Theory"
+   ],
+   "desc": "The British structural-functionalist theory that explains order in many African societies by unilineal descent groups.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Alliance Theory",
+   "aliases": [
+    "Teoria alianței"
+   ],
+   "desc": "Lévi-Strauss's theory that marriage rules create alliances between groups by exchanging women or other spouses.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Segmentary Lineage Theory",
+   "aliases": [
+    "Teoria linajelor segmentare"
+   ],
+   "desc": "The theory, from Evans-Pritchard's study of the Nuer, that political order arises from nested lineages that unite or oppose each other at different scales.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Formalism and Substantivism",
+   "aliases": [
+    "Formalism și substantivism",
+    "Formalist-Substantivist Debate"
+   ],
+   "desc": "The debate in economic anthropology about whether market economics applies to all societies or only to market societies.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Linguistic Relativity",
+   "aliases": [
+    "Relativitate lingvistică",
+    "Sapir–Whorf Hypothesis",
+    "Ipoteza Sapir-Whorf"
+   ],
+   "desc": "The hypothesis, associated with Edward Sapir and Benjamin Lee Whorf, that the structure of a language influences how its speakers think.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Structural Analysis of Myth",
+   "aliases": [
+    "Analiza structurală a miturilor"
+   ],
+   "desc": "Lévi-Strauss's method of reading myths as sets of transformations of opposed elements.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Symbolic Classification",
+   "aliases": [
+    "Clasificare simbolică"
+   ],
+   "desc": "The study of how societies order the world through symbolic categories such as raw and cooked, pure and impure, left and right.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Modes of Production",
+   "aliases": [
+    "Moduri de producție"
+   ],
+   "desc": "The Marxist notion of the way a society organises labour, resources and social relations, used in anthropology to compare economies.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Political Ecology",
+   "aliases": [
+    "Ecologie politică"
+   ],
+   "desc": "The study of how power, politics and inequality shape environmental access and change.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/political-ecology"
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Human Behavioral Ecology",
+   "aliases": [
+    "Ecologie comportamentală umană"
+   ],
+   "desc": "The application of evolutionary and ecological models to human behaviour, such as foraging, marriage and parenting.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Dual Inheritance Theory",
+   "aliases": [
+    "Teoria dublei moșteniri",
+    "Gene-Culture Coevolution"
+   ],
+   "desc": "The theory that human evolution is shaped by two interacting systems of inheritance, genes and culture.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Cognitive Science of Religion",
+   "aliases": [
+    "Știința cognitivă a religiei"
+   ],
+   "desc": "The approach that explains religious ideas and practices through ordinary human cognition, with work by Pascal Boyer and Dan Sperber.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Orientalism",
+   "aliases": [
+    "Orientalism"
+   ],
+   "desc": "Edward Said's critique of the Western representation of the East as a timeless and inferior Other, which influenced debates over anthropological representation.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Hegemony",
+   "aliases": [
+    "Hegemonie culturală",
+    "Cultural Hegemony"
+   ],
+   "desc": "Gramsci's notion of rule by consent through culture and ideas, widely used in anthropological studies of power.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Biopolitics",
+   "aliases": [
+    "Biopolitică"
+   ],
+   "desc": "Foucault's term for the ways states and institutions govern populations through health, birth, death and the body.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Moral Economy",
+   "aliases": [
+    "Economie morală"
+   ],
+   "desc": "The idea that economic action is embedded in shared notions of fairness, obligation and subsistence rights.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Culture",
+   "aliases": [
+    "Cultură"
+   ],
+   "desc": "The learned patterns of thought, behaviour, meaning and material life shared by the members of a society. It is the central concept of anthropology, and its definition has been debated since Tylor.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/culture"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Society",
+   "aliases": [
+    "Societate"
+   ],
+   "desc": "A group of people bound by lasting relations, institutions and shared expectations; in British social anthropology the main object of study.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Social Structure",
+   "aliases": [
+    "Structură socială"
+   ],
+   "desc": "The patterned relations among persons and groups, such as kinship, descent and status, that give a society its order.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Structural Functionalism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ethnography",
+   "aliases": [
+    "Etnografie"
+   ],
+   "desc": "The description of a people and its way of life based on fieldwork, and the written account that results; the method and the genre that define social and cultural anthropology.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/ethnography"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Fieldwork",
+   "aliases": [
+    "Cercetare de teren",
+    "Muncă de teren",
+    "Field Research"
+   ],
+   "desc": "Extended research living among the people studied, normally with learning of the local language, in order to understand their life from within.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "British Social Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Participant Observation",
+   "aliases": [
+    "Observație participativă",
+    "Observare participantă"
+   ],
+   "desc": "The central method of ethnography: taking part in daily life while observing and recording it.",
+   "extra": "",
+   "rel": {}
+  },
+  {
+   "cat": "concepts",
+   "name": "Thick Description",
+   "aliases": [
+    "Descriere densă"
+   ],
+   "desc": "Clifford Geertz's term, borrowed from Gilbert Ryle, for an account that interprets the meaning of actions in their context and not only records behaviour.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Symbolic and Interpretive Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Emic and Etic",
+   "aliases": [
+    "Emic și etic",
+    "Emic/Etic"
+   ],
+   "desc": "The distinction between describing a culture in the categories of its own members (emic) and in the categories of the outside analyst (etic).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Cognitive Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/emic-and-etic"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Reflexivity",
+   "aliases": [
+    "Reflexivitate"
+   ],
+   "desc": "The researcher's critical attention to their own position, assumptions and effect on the research.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Reflexive Turn"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Comparative Method",
+   "aliases": [
+    "Metoda comparativă"
+   ],
+   "desc": "The comparison of societies to find similarities, differences and general patterns; it is the original method of anthropology.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ethnology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Genealogical Method",
+   "aliases": [
+    "Metoda genealogică"
+   ],
+   "desc": "W. H. R. Rivers's method of recording kin relations to study social organisation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Monographic Method",
+   "aliases": [
+    "Metoda monografică",
+    "Cercetare monografică"
+   ],
+   "desc": "Gusti's method of studying a village or community in all its aspects (economy, kinship, religion, politics, culture) through a multidisciplinary team in the field.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Bucharest Sociological School"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Cultural Translation",
+   "aliases": [
+    "Traducere culturală"
+   ],
+   "desc": "The effort to render the concepts and practices of one culture intelligible in the terms of another.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Reflexive Turn"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Kinship",
+   "aliases": [
+    "Rudenie"
+   ],
+   "desc": "The social recognition of relatedness through descent, marriage and other ties, a basic principle of social organisation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Descent",
+   "aliases": [
+    "Descendență",
+    "Filiație"
+   ],
+   "desc": "The rules that trace a person's membership of a kin group through male, female or both lines.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Matriliny",
+   "aliases": [
+    "Matriliniaritate",
+    "Matrilineal Descent"
+   ],
+   "desc": "Descent traced through the mother's line.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/matriliny"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Marriage",
+   "aliases": [
+    "Căsătorie"
+   ],
+   "desc": "The socially recognised union of persons, with rights and obligations that vary widely across societies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Incest Taboo",
+   "aliases": [
+    "Tabu incestului",
+    "Incest Prohibition"
+   ],
+   "desc": "The universal or near-universal prohibition of sexual relations between close kin; for Lévi-Strauss it is the basis of exchange between groups.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Kinship Terminology",
+   "aliases": [
+    "Terminologie de rudenie",
+    "Kin Terms"
+   ],
+   "desc": "The system of terms by which a language names relatives, studied by Morgan and later in componential analysis.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Lineage",
+   "aliases": [
+    "Linie genealogică",
+    "Lineage"
+   ],
+   "desc": "A descent group whose members can trace their ancestry to a known common ancestor.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Clan",
+   "aliases": [
+    "Clan"
+   ],
+   "desc": "A descent group whose members claim a common ancestor without being able to trace every link.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "House and Home",
+   "aliases": [
+    "Casă și locuire",
+    "House Societies"
+   ],
+   "desc": "The house as a social unit and a place of belonging, and Lévi-Strauss's idea of \"house societies\".",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/house-and-home"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Household",
+   "aliases": [
+    "Gospodărie",
+    "Household"
+   ],
+   "desc": "The group that lives and works together and shares resources, a basic unit of peasant and domestic economies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Rural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ritual",
+   "aliases": [
+    "Ritual",
+    "Rit"
+   ],
+   "desc": "Formal, repeated and symbolic action that expresses and shapes beliefs, social relations and transitions.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Rite of Passage",
+   "aliases": [
+    "Rit de trecere"
+   ],
+   "desc": "A ritual marking a change of status, such as birth, adulthood, marriage or death, in the three phases of separation, transition and incorporation described by Arnold van Gennep.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Liminality",
+   "aliases": [
+    "Liminalitate"
+   ],
+   "desc": "The in-between phase of a rite of passage, when people have left one status and not yet entered another.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Communitas",
+   "aliases": [
+    "Communitas"
+   ],
+   "desc": "Victor Turner's term for the intense, egalitarian fellowship found among people in liminal states.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Myth",
+   "aliases": [
+    "Mit"
+   ],
+   "desc": "A traditional narrative that gives sacred or symbolic explanation of the world and of social order.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Symbol",
+   "aliases": [
+    "Simbol"
+   ],
+   "desc": "Something that stands for something else by convention, whose meanings are central to the study of ritual and culture.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Symbolic and Interpretive Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Taboo",
+   "aliases": [
+    "Tabu"
+   ],
+   "desc": "A prohibition on certain acts, persons, foods or objects, usually backed by a sense of danger or the sacred.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Totemism",
+   "aliases": [
+    "Totemism"
+   ],
+   "desc": "The association of social groups with animals, plants or other natural kinds, studied by Durkheim and Lévi-Strauss.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Animism",
+   "aliases": [
+    "Animism"
+   ],
+   "desc": "The attribution of life, soul or agency to beings and things not usually classed as living; for Tylor the origin of religion, and in recent work a way of relating to the world.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/animism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Magic",
+   "aliases": [
+    "Magie"
+   ],
+   "desc": "Practices that aim to bring about effects by ritual means, which Frazer, Malinowski and Evans-Pritchard analysed in contrasting ways.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/magic"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Witchcraft",
+   "aliases": [
+    "Vrăjitorie"
+   ],
+   "desc": "Beliefs and accusations about people who harm others by occult means, a classic subject since Evans-Pritchard's study of the Azande.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Shamanism",
+   "aliases": [
+    "Șamanism"
+   ],
+   "desc": "Religious practice built on specialists who communicate with spirits by trance, found in Siberia and many other regions.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sacrifice",
+   "aliases": [
+    "Sacrificiu"
+   ],
+   "desc": "The ritual offering of a victim or object to a divine power, a major theme in the study of religion.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Divination",
+   "aliases": [
+    "Divinație"
+   ],
+   "desc": "Practices that seek knowledge of hidden or future matters by ritual means.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/divination"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Pollution and Purity",
+   "aliases": [
+    "Impuritate și puritate",
+    "Purity and Danger"
+   ],
+   "desc": "Mary Douglas's analysis of how categories of dirt and cleanliness express the social and symbolic order.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sacred and Profane",
+   "aliases": [
+    "Sacru și profan"
+   ],
+   "desc": "Durkheim's distinction between what a society sets apart as sacred and the ordinary world.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Cargo Cults",
+   "aliases": [
+    "Cultele cargo"
+   ],
+   "desc": "Melanesian movements that expect the arrival of western goods by ritual or ancestral means.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/cargo-cults"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Secularism",
+   "aliases": [
+    "Secularism"
+   ],
+   "desc": "The separation or relation of religion and public life, and its forms in different societies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/secularism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Gift",
+   "aliases": [
+    "Dar"
+   ],
+   "desc": "Something given that creates a bond: the object of Mauss's essay, in which giving, receiving and returning bind people together.",
+   "extra": "",
+   "rel": {
+    "theories": [
+     "Gift Theory"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/gifts"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Reciprocity",
+   "aliases": [
+    "Reciprocitate"
+   ],
+   "desc": "The mutual exchange of goods and services among persons or groups, in forms such as generalised, balanced and negative reciprocity.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Exchange",
+   "aliases": [
+    "Schimb"
+   ],
+   "desc": "The transfer of goods, persons, words or services among people, a basic social process in anthropology.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Potlatch",
+   "aliases": [
+    "Potlatch"
+   ],
+   "desc": "The ceremonial distribution of goods among Pacific Northwest Coast peoples, which Boas and Mauss made central to the study of gift-giving and status.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Kula",
+   "aliases": [
+    "Kula",
+    "Kula Ring"
+   ],
+   "desc": "The ceremonial exchange of shell valuables among the Trobriand Islands and neighbouring islands, described by Malinowski.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Money",
+   "aliases": [
+    "Bani"
+   ],
+   "desc": "The meaning, forms and social uses of money across societies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/money"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Debt",
+   "aliases": [
+    "Datorie"
+   ],
+   "desc": "Obligation to repay, studied as a moral and political relation as well as an economic one.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/debt"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Value",
+   "aliases": [
+    "Valoare",
+    "Values"
+   ],
+   "desc": "What people hold to be worth having or doing, and how objects and actions acquire economic and moral worth.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/values"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Property",
+   "aliases": [
+    "Proprietate"
+   ],
+   "desc": "Rights and relations among people over things, land and resources, in different legal and moral forms.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Legal Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Commodity",
+   "aliases": [
+    "Marfă",
+    "Commodification"
+   ],
+   "desc": "A thing exchanged in a market for money, and the process by which things and relations become commodities.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Subsistence",
+   "aliases": [
+    "Subzistență"
+   ],
+   "desc": "The means by which a group secures its livelihood: foraging, pastoralism, horticulture or farming.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Hunting and Gathering",
+   "aliases": [
+    "Vânătoare și culesul",
+    "Foraging"
+   ],
+   "desc": "A way of life based on wild food, long the model of early human societies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/hunting-and-gathering"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Pastoralism",
+   "aliases": [
+    "Pastoralism",
+    "Păstorit"
+   ],
+   "desc": "A way of life based on herding animals, often with seasonal movement.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Peasantry",
+   "aliases": [
+    "Țărănime"
+   ],
+   "desc": "Rural cultivators within a wider state and market, who control land and household labour; a central subject of Eastern European ethnology and rural sociology.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Rural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Informal Economy",
+   "aliases": [
+    "Economia informală"
+   ],
+   "desc": "Economic activity outside formal regulation and taxation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Work and Labour",
+   "aliases": [
+    "Muncă",
+    "Work/Labour"
+   ],
+   "desc": "The organisation, meaning and experience of productive activity.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Work"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/worklabour"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Band",
+   "aliases": [
+    "Bandă",
+    "Band Society"
+   ],
+   "desc": "A small, mobile and egalitarian group of foragers.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Political Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Tribe",
+   "aliases": [
+    "Trib"
+   ],
+   "desc": "A term for a regional group sharing language and culture, now much criticised as a colonial category.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Political Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/tribe"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Chiefdom",
+   "aliases": [
+    "Șefie"
+   ],
+   "desc": "A political form with hereditary rank and a central chief, between the tribe and the state.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Political Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "State Formation",
+   "aliases": [
+    "Formarea statului"
+   ],
+   "desc": "The processes by which centralised political authority, bureaucracy and territory arise.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of the State"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Bureaucracy",
+   "aliases": [
+    "Birocrație"
+   ],
+   "desc": "Administrative organisation by rules, offices and documents, studied ethnographically.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of the State"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/bureaucracy"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Citizenship",
+   "aliases": [
+    "Cetățenie"
+   ],
+   "desc": "Membership in a political community and the rights and duties that come with it.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of the State"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/citizenship"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Egalitarianism (Anthropology)",
+   "aliases": [
+    "Egalitarianism",
+    "Egalitarism"
+   ],
+   "desc": "Social organisation that limits inequality of status and wealth.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Political Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/egalitarianism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Resistance",
+   "aliases": [
+    "Rezistență"
+   ],
+   "desc": "Everyday and organised ways in which people oppose domination.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Political Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/resistance"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Nationalism",
+   "aliases": [
+    "Naționalism"
+   ],
+   "desc": "The ideology and practice of loyalty to the nation, studied with Gellner and others.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Ethnicity and Race"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Colonialism",
+   "aliases": [
+    "Colonialism",
+    "Colonialism and Postcolonialism"
+   ],
+   "desc": "Domination of one people by another; its relation to the origins and methods of anthropology has been a central issue since the 1970s.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Postcolonial Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/colonialism-postcolonialism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ethnicity",
+   "aliases": [
+    "Etnicitate"
+   ],
+   "desc": "The sense of shared descent, culture and identity that marks a group as distinct from others.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Ethnicity and Race"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/ethnicity"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Race and Racism",
+   "aliases": [
+    "Rasă și rasism"
+   ],
+   "desc": "The classification of humans into races and the social, political and economic practices of discrimination that follow.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Ethnicity and Race"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/race-and-racism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Identity",
+   "aliases": [
+    "Identitate"
+   ],
+   "desc": "The ways individuals and groups define who they are, in relation to others, through belonging, categories and narrative.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Psychological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Caste",
+   "aliases": [
+    "Castă"
+   ],
+   "desc": "A hereditary social ranking, found classically in India, in which groups are ordered by purity and occupation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Ethnicity and Race"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ethnocentrism",
+   "aliases": [
+    "Etnocentrism"
+   ],
+   "desc": "Judging other cultures by the standards of one's own.",
+   "extra": "",
+   "rel": {
+    "theories": [
+     "Cultural Relativism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Otherness",
+   "aliases": [
+    "Alteritate"
+   ],
+   "desc": "The construction of other peoples as different from oneself, central to critiques of anthropology.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Ethnicity and Race"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Acculturation",
+   "aliases": [
+    "Aculturație"
+   ],
+   "desc": "Cultural change that follows prolonged contact between groups.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Globalisation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Cultural Diffusion",
+   "aliases": [
+    "Difuziune culturală"
+   ],
+   "desc": "The spread of cultural traits from one society to another.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Diffusionism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Cultural Change",
+   "aliases": [
+    "Schimbare culturală"
+   ],
+   "desc": "The processes by which cultures change over time: innovation, borrowing and adaptation.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Syncretism",
+   "aliases": [
+    "Sincretism"
+   ],
+   "desc": "The blending of elements of different religious or cultural traditions.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Cultural Universals",
+   "aliases": [
+    "Universalii culturale"
+   ],
+   "desc": "Traits found in all human societies, such as language, kinship and some form of prohibition of incest.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Enculturation",
+   "aliases": [
+    "Inculturare",
+    "Socialisation"
+   ],
+   "desc": "The process by which a person learns the culture of their society.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Psychological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Culture Area",
+   "aliases": [
+    "Arie culturală"
+   ],
+   "desc": "A region whose societies share many cultural traits, a concept used in American anthropology to map the continent.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Historical Particularism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Tradition",
+   "aliases": [
+    "Tradiție"
+   ],
+   "desc": "Practices and beliefs passed down in a community and seen as continuous with the past.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Folklore Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Invention of Tradition",
+   "aliases": [
+    "Invenția tradiției"
+   ],
+   "desc": "The Hobsbawm and Ranger argument that many traditions presented as ancient are recent and deliberately made.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Memory and Heritage"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Folklore",
+   "aliases": [
+    "Folclor"
+   ],
+   "desc": "The traditional expression of a community: oral literature, music, dance, custom and belief.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Folklore Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Folk Culture",
+   "aliases": [
+    "Cultură populară",
+    "Cultură tradițională"
+   ],
+   "desc": "The traditional culture of rural communities, the usual object of Romanian ethnology and folklore studies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Folklore Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Calendar Customs",
+   "aliases": [
+    "Obiceiuri calendaristice",
+    "Ritual Year"
+   ],
+   "desc": "Customs and festivals tied to the annual cycle of seasons, religious feasts and agricultural work.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Folklore Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Family Customs",
+   "aliases": [
+    "Obiceiuri de familie",
+    "Life-Cycle Customs"
+   ],
+   "desc": "Customs that mark birth, marriage and death in a community.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Folklore Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Village",
+   "aliases": [
+    "Sat"
+   ],
+   "desc": "The community as a unit of social life and research, central to Gusti's monographic campaigns.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Rural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Community",
+   "aliases": [
+    "Comunitate"
+   ],
+   "desc": "A group bound by place, relation or shared identity, and the basic unit of much anthropological and development research.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Development Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Material Culture",
+   "aliases": [
+    "Cultură materială"
+   ],
+   "desc": "The objects people make, use and exchange, and what they reveal about social life.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Art (Anthropology)",
+   "aliases": [
+    "Art",
+    "Artă"
+   ],
+   "desc": "Aesthetic and expressive practice in its social setting.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Art"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/art"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Performance",
+   "aliases": [
+    "Performanță"
+   ],
+   "desc": "Expressive action before an audience, studied in ritual, theatre and everyday life.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Narrative",
+   "aliases": [
+    "Narațiune"
+   ],
+   "desc": "The telling of stories as a way of making sense of life, studied in oral tradition and personal accounts.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Folklore Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Language and Culture",
+   "aliases": [
+    "Limbă și cultură"
+   ],
+   "desc": "The relation between language and the beliefs, practices and thought of its speakers.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Speech Community",
+   "aliases": [
+    "Comunitate de vorbire"
+   ],
+   "desc": "A group sharing norms about how language is used.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sociolinguistics"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Language Ideology",
+   "aliases": [
+    "Ideologie lingvistică"
+   ],
+   "desc": "Beliefs about language and its use, as they work in social life and politics.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Literacy",
+   "aliases": [
+    "Alfabetizare",
+    "Literacy"
+   ],
+   "desc": "The social meanings and uses of reading and writing.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Personhood",
+   "aliases": [
+    "Persoană",
+    "Noțiunea de persoană"
+   ],
+   "desc": "What a society means by a person, and which beings count as persons.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Psychological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Body",
+   "aliases": [
+    "Corp"
+   ],
+   "desc": "The body as a site of culture, power and experience.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of the Body"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Embodiment",
+   "aliases": [
+    "Întrupare",
+    "Încorporare"
+   ],
+   "desc": "The way culture and experience are lived through the body.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of the Body"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Gender",
+   "aliases": [
+    "Gen"
+   ],
+   "desc": "The cultural meanings and roles attached to sex in different societies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Gender and Sexuality"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sexuality",
+   "aliases": [
+    "Sexualitate"
+   ],
+   "desc": "The cultural organisation of desire, practice and identity.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Gender and Sexuality"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Masculinity",
+   "aliases": [
+    "Masculinitate"
+   ],
+   "desc": "The cultural ideals and practices of manhood.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Gender and Sexuality"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Childhood",
+   "aliases": [
+    "Copilărie"
+   ],
+   "desc": "The cultural construction of childhood and the lives of children in different societies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Childhood and Youth"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/childhood"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Death",
+   "aliases": [
+    "Moarte"
+   ],
+   "desc": "The meanings, rituals and social effects of death.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Death"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/death"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Emotion and Affect",
+   "aliases": [
+    "Emoție și afect",
+    "Affect"
+   ],
+   "desc": "The cultural shaping and social circulation of feeling.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Psychological Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/affect"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Dreams",
+   "aliases": [
+    "Vise"
+   ],
+   "desc": "The cultural interpretation and uses of dreams.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Psychological Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/dreams"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Mind and Cognition",
+   "aliases": [
+    "Minte și cogniție"
+   ],
+   "desc": "How culture shapes perception, categories and thought.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Cognitive Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/mind"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Classification",
+   "aliases": [
+    "Clasificare",
+    "Folk Taxonomy"
+   ],
+   "desc": "The ways in which societies order the natural and social world into categories.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Cognitive Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Time",
+   "aliases": [
+    "Timp"
+   ],
+   "desc": "Cultural conceptions and experiences of time.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Social and Cultural Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/time"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Space and Place",
+   "aliases": [
+    "Spațiu și loc"
+   ],
+   "desc": "How people experience, use and give meaning to space and place.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Environmental Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Landscape (Anthropology)",
+   "aliases": [
+    "Landscape",
+    "Peisaj"
+   ],
+   "desc": "The environment as lived, named and shaped by people.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Environmental Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/landscape"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Nature and Culture",
+   "aliases": [
+    "Natură și cultură"
+   ],
+   "desc": "The distinction between the natural and the human and its different forms in different societies; challenged by recent anthropology.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Ontological Turn"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Anthropocene",
+   "aliases": [
+    "Antropocen"
+   ],
+   "desc": "The proposed geological epoch in which human activity is a dominant force on Earth.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Environmental Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/anthropocene"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Climate Change",
+   "aliases": [
+    "Schimbări climatice"
+   ],
+   "desc": "Anthropological study of how societies understand, suffer and respond to climate change.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Environmental Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/climate-change"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sustainability",
+   "aliases": [
+    "Sustenabilitate"
+   ],
+   "desc": "The study of how people use resources over time and the politics of sustainability.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Environmental Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/sustainability"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Technology",
+   "aliases": [
+    "Tehnologie"
+   ],
+   "desc": "The tools, techniques and knowledge people use to act on the world, and their social meaning.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Science and Technology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/technology"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Infrastructure",
+   "aliases": [
+    "Infrastructură"
+   ],
+   "desc": "Roads, pipes, cables and networks as social and political things.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Science and Technology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/infrastructure"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Science",
+   "aliases": [
+    "Știință"
+   ],
+   "desc": "Scientific knowledge and practice as culturally and socially produced.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Science and Technology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/science"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Health and Illness",
+   "aliases": [
+    "Sănătate și boală"
+   ],
+   "desc": "The social and cultural construction of health, disease and illness experience.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Medical Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Medical Pluralism",
+   "aliases": [
+    "Pluralism medical"
+   ],
+   "desc": "The coexistence of several systems of healing in a society.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Medical Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/medical-pluralism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Care",
+   "aliases": [
+    "Îngrijire"
+   ],
+   "desc": "The work and relations of looking after others, with their moral and political aspects.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Medical Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/care"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Suffering",
+   "aliases": [
+    "Suferință"
+   ],
+   "desc": "The social experience and causes of suffering, including structural violence.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Medical Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Disability",
+   "aliases": [
+    "Dizabilitate"
+   ],
+   "desc": "The social and cultural meanings of impairment.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Medical Anthropology"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/disability"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Human Rights",
+   "aliases": [
+    "Drepturile omului"
+   ],
+   "desc": "Claims about universal entitlements and their localisation in different societies.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Humanitarianism"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/human-rights"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Humanitarianism",
+   "aliases": [
+    "Umanitarism"
+   ],
+   "desc": "Aid and intervention in the name of human welfare, and their politics.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Humanitarianism"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/humanitarianism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Social Memory",
+   "aliases": [
+    "Memorie socială",
+    "Collective Memory"
+   ],
+   "desc": "How groups remember, forget and commemorate their past.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Memory and Heritage"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Cultural Heritage",
+   "aliases": [
+    "Patrimoniu cultural",
+    "Heritage"
+   ],
+   "desc": "Objects, places and practices that a community or state selects and protects as its inheritance.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Memory and Heritage"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Postsocialism",
+   "aliases": [
+    "Postsocialism",
+    "Post-socialism"
+   ],
+   "desc": "The social, political and economic condition of societies after the end of state socialism, and the study of the continuities it leaves.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Postsocialism"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/postsocialism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Collectivisation",
+   "aliases": [
+    "Colectivizare"
+   ],
+   "desc": "The forced transfer of land and livestock to collective farms, central in the history of socialist Eastern Europe, including Romania.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Postsocialism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Decollectivisation",
+   "aliases": [
+    "Decolectivizare",
+    "Land Restitution"
+   ],
+   "desc": "The return of land after socialism and the social conflicts it caused in postsocialist villages.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Postsocialism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Neoliberalism",
+   "aliases": [
+    "Neoliberalism"
+   ],
+   "desc": "The set of policies and ideas that stress markets, privatisation and the individual, studied for their effects on everyday life.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Globalisation"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/neoliberalism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Modernity",
+   "aliases": [
+    "Modernitate"
+   ],
+   "desc": "The condition of modern, industrial, state-organised and capitalist life, and its alternatives.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Globalisation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Diaspora",
+   "aliases": [
+    "Diaspora"
+   ],
+   "desc": "A people dispersed from a homeland and the networks that tie them together.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Migration"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Transnationalism",
+   "aliases": [
+    "Transnaționalism"
+   ],
+   "desc": "Social ties and practices that cross national borders.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Migration"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Tourism",
+   "aliases": [
+    "Turism"
+   ],
+   "desc": "Travel for leisure as a global social and economic institution.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Anthropology of Tourism"
+    ]
+   },
+   "ref": {
+    "label": "Open Encyclopedia of Anthropology",
+    "url": "https://www.anthroencyclopedia.com/entry/tourism"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Human Evolution",
+   "aliases": [
+    "Evoluție umană",
+    "Hominin Evolution"
+   ],
+   "desc": "The course of the human lineage from its separation from other apes, known from fossils, archaeology and genetics.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Paleoanthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Bipedalism",
+   "aliases": [
+    "Bipedism"
+   ],
+   "desc": "Walking on two legs, an early and defining trait of the hominin lineage.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Paleoanthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Hominin",
+   "aliases": [
+    "Hominin",
+    "Hominid"
+   ],
+   "desc": "A member of the human lineage after its separation from the chimpanzee lineage.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Paleoanthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Adaptation",
+   "aliases": [
+    "Adaptare"
+   ],
+   "desc": "The ways populations and organisms fit their environments, by biological and cultural means.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Human Variation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Biological Variation",
+   "aliases": [
+    "Variație biologică"
+   ],
+   "desc": "Differences within and among human populations.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Human Variation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Material Remains",
+   "aliases": [
+    "Vestigii materiale"
+   ],
+   "desc": "Artefacts, features and ecofacts that archaeologists study.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Prehistoric Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Stratigraphy",
+   "aliases": [
+    "Stratigrafie"
+   ],
+   "desc": "The study of layers of deposit to establish their order in time.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Archaeometry"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Dating Methods",
+   "aliases": [
+    "Metode de datare",
+    "Radiocarbon Dating"
+   ],
+   "desc": "Techniques, such as radiocarbon dating and dendrochronology, used to find the age of finds.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Archaeometry"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Herodotus",
+   "aliases": [
+    "Herodot"
+   ],
+   "desc": "Ancient Greek historian whose *Histories* describe many peoples and their customs.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Early Ethnographic Writing"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Tacitus",
+   "aliases": [],
+   "desc": "Roman historian, author of the *Germania*, an ethnographic account of the Germanic peoples.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Early Ethnographic Writing"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Johann Jakob Bachofen",
+   "aliases": [],
+   "desc": "Swiss jurist and author of *Das Mutterrecht* (1861), an early theory of matriarchy.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ],
+    "movements": [
+     "Cultural Evolutionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Henry Maine",
+   "aliases": [
+    "Henry Sumner Maine"
+   ],
+   "desc": "British jurist whose *Ancient Law* (1861) shaped early comparative anthropology.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ],
+    "movements": [
+     "Cultural Evolutionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Ferguson McLennan",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ],
+    "movements": [
+     "Cultural Evolutionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Lewis Henry Morgan",
+   "aliases": [
+    "Lewis H. Morgan"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ],
+    "movements": [
+     "Cultural Evolutionism"
+    ],
+    "theories": [
+     "Unilineal Evolution"
+    ],
+    "concepts": [
+     "Kinship Terminology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Edward Burnett Tylor",
+   "aliases": [
+    "E. B. Tylor",
+    "Edward B. Tylor"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ],
+    "movements": [
+     "Cultural Evolutionism"
+    ],
+    "concepts": [
+     "Culture",
+     "Animism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "James George Frazer",
+   "aliases": [
+    "J. G. Frazer",
+    "James Frazer"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ],
+    "movements": [
+     "Cultural Evolutionism"
+    ],
+    "concepts": [
+     "Magic"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "W. H. R. Rivers",
+   "aliases": [
+    "William Halse Rivers Rivers"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period",
+     "Classical Period"
+    ],
+    "movements": [
+     "Diffusionism"
+    ],
+    "concepts": [
+     "Genealogical Method"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Franz Boas",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "Historical Particularism",
+     "American Cultural Anthropology"
+    ],
+    "theories": [
+     "Cultural Relativism"
+    ],
+    "concepts": [
+     "Potlatch"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Alfred Kroeber",
+   "aliases": [
+    "Alfred L. Kroeber"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "Historical Particularism",
+     "American Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Robert Lowie",
+   "aliases": [
+    "Robert H. Lowie"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "Historical Particularism",
+     "American Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Edward Sapir",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "American Cultural Anthropology",
+     "Culture and Personality"
+    ],
+    "theories": [
+     "Linguistic Relativity"
+    ],
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Benjamin Lee Whorf",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "theories": [
+     "Linguistic Relativity"
+    ],
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ruth Benedict",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "Culture and Personality",
+     "American Cultural Anthropology"
+    ],
+    "theories": [
+     "Cultural Relativism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Margaret Mead",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Culture and Personality",
+     "American Cultural Anthropology"
+    ],
+    "subfield": [
+     "Psychological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Melville Herskovits",
+   "aliases": [
+    "Melville J. Herskovits"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "American Cultural Anthropology"
+    ],
+    "theories": [
+     "Cultural Relativism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Zora Neale Hurston",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "American Cultural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Bronisław Malinowski",
+   "aliases": [
+    "Bronislaw Malinowski",
+    "Malinowski"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "Functionalism (Anthropology)",
+     "British Social Anthropology"
+    ],
+    "concepts": [
+     "Kula",
+     "Fieldwork",
+     "Participant Observation"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "A. R. Radcliffe-Brown",
+   "aliases": [
+    "Alfred Radcliffe-Brown",
+    "Radcliffe-Brown"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Structural Functionalism",
+     "British Social Anthropology"
+    ],
+    "concepts": [
+     "Social Structure"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Raymond Firth",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "British Social Anthropology"
+    ],
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Audrey Richards",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "British Social Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Émile Durkheim",
+   "aliases": [
+    "Emile Durkheim",
+    "Emil Durkheim"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "French Sociological School"
+    ],
+    "concepts": [
+     "Sacred and Profane",
+     "Totemism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marcel Mauss",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "French Sociological School",
+     "French Anthropology"
+    ],
+    "theories": [
+     "Gift Theory"
+    ],
+    "concepts": [
+     "Gift",
+     "Reciprocity"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Arnold van Gennep",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "French Sociological School"
+    ],
+    "concepts": [
+     "Rite of Passage"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Lucien Lévy-Bruhl",
+   "aliases": [
+    "Lucien Levy-Bruhl"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "French Sociological School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Dimitrie Gusti",
+   "aliases": [],
+   "desc": "Romanian sociologist (1880–1955), founder of the Bucharest Sociological School and of the monographic method.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "Bucharest Sociological School"
+    ],
+    "concepts": [
+     "Monographic Method"
+    ],
+    "subfield": [
+     "Rural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Henri H. Stahl",
+   "aliases": [
+    "Henri Stahl",
+    "H. H. Stahl"
+   ],
+   "desc": "Romanian sociologist (1901–1991), Gusti's principal collaborator and professor of sociology at Bucharest until 1948.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Bucharest Sociological School"
+    ],
+    "subfield": [
+     "Rural Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Xenia Costa-Foru",
+   "aliases": [
+    "Xenia Costa Foru"
+   ],
+   "desc": "Romanian sociologist (1902–1983), who led the family-research team of Gusti's school.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period"
+    ],
+    "movements": [
+     "Bucharest Sociological School"
+    ],
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Traian Herseni",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Bucharest Sociological School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Anton Golopenția",
+   "aliases": [
+    "Anton Golopentia"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Bucharest Sociological School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Mihai Pop",
+   "aliases": [],
+   "desc": "Romanian ethnologist and folklorist (1907–2000).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period",
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Romanian Ethnology and Folklore Studies"
+    ],
+    "subfield": [
+     "Folklore Studies"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Constantin Brăiloiu",
+   "aliases": [
+    "Constantin Brailoiu"
+   ],
+   "desc": "Romanian composer and ethnomusicologist (1893–1958).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Romanian Ethnology and Folklore Studies"
+    ],
+    "subfield": [
+     "Ethnomusicology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Francisc Rainer",
+   "aliases": [
+    "Francisc J. Rainer"
+   ],
+   "desc": "Romanian anatomist, physiologist and anthropologist (1874–1944).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "subfield": [
+     "Anthropometry"
+    ],
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Vintilă Mihăilescu",
+   "aliases": [],
+   "desc": "Romanian anthropologist.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Romanian Ethnology and Folklore Studies"
+    ],
+    "subfield": [
+     "Anthropology of Postsocialism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Liviu Chelcea",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Urban Anthropology",
+     "Anthropology of Postsocialism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Magda Crăciun",
+   "aliases": [
+    "Magda Craciun"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "E. E. Evans-Pritchard",
+   "aliases": [
+    "Edward Evans-Pritchard",
+    "Evans-Pritchard"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Structural Functionalism",
+     "British Social Anthropology"
+    ],
+    "theories": [
+     "Segmentary Lineage Theory"
+    ],
+    "concepts": [
+     "Witchcraft"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Meyer Fortes",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Structural Functionalism",
+     "British Social Anthropology"
+    ],
+    "theories": [
+     "Descent Theory"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Max Gluckman",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Manchester School",
+     "British Social Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Edmund Leach",
+   "aliases": [
+    "Edmund R. Leach"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period",
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "British Social Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gregory Bateson",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Culture and Personality"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Mary Douglas",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Symbolic and Interpretive Anthropology",
+     "British Social Anthropology"
+    ],
+    "theories": [
+     "Symbolic Classification"
+    ],
+    "concepts": [
+     "Pollution and Purity"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Victor Turner",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Symbolic and Interpretive Anthropology",
+     "Manchester School"
+    ],
+    "concepts": [
+     "Liminality",
+     "Communitas",
+     "Ritual"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Claude Lévi-Strauss",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period",
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Structuralism (Anthropology)",
+     "French Anthropology"
+    ],
+    "theories": [
+     "Alliance Theory",
+     "Structural Analysis of Myth"
+    ],
+    "concepts": [
+     "Incest Taboo"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Louis Dumont",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period",
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "French Anthropology"
+    ],
+    "concepts": [
+     "Caste"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Maurice Godelier",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Marxist Anthropology",
+     "French Anthropology"
+    ],
+    "theories": [
+     "Modes of Production"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pierre Clastres",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "French Anthropology"
+    ],
+    "subfield": [
+     "Political Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marc Augé",
+   "aliases": [
+    "Marc Auge"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "French Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Leslie White",
+   "aliases": [
+    "Leslie A. White"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Neo-Evolutionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Julian Steward",
+   "aliases": [
+    "Julian H. Steward"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Neo-Evolutionism",
+     "Cultural Ecology"
+    ],
+    "theories": [
+     "Multilinear Evolution"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "George P. Murdock",
+   "aliases": [
+    "George Peter Murdock"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "movements": [
+     "Cross-Cultural Research"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marvin Harris",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Cultural Materialism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Roy Rappaport",
+   "aliases": [
+    "Roy A. Rappaport"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Cultural Ecology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marshall Sahlins",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period",
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Neo-Evolutionism",
+     "Symbolic and Interpretive Anthropology"
+    ],
+    "subfield": [
+     "Economic Anthropology"
+    ],
+    "concepts": [
+     "Reciprocity"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Eric Wolf",
+   "aliases": [
+    "Eric R. Wolf"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Marxist Anthropology"
+    ],
+    "theories": [
+     "Modes of Production"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Sidney Mintz",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Marxist Anthropology"
+    ],
+    "subfield": [
+     "Anthropology of Food"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Karl Polanyi",
+   "aliases": [],
+   "desc": "Economic historian whose work on embedded economies shaped economic anthropology.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "theories": [
+     "Formalism and Substantivism"
+    ],
+    "subfield": [
+     "Economic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Clifford Geertz",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Symbolic and Interpretive Anthropology",
+     "American Cultural Anthropology"
+    ],
+    "concepts": [
+     "Thick Description",
+     "Culture"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Fredrik Barth",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "British Social Anthropology"
+    ],
+    "concepts": [
+     "Ethnicity"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ernest Gellner",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "British Social Anthropology"
+    ],
+    "concepts": [
+     "Nationalism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jack Goody",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "British Social Anthropology"
+    ],
+    "concepts": [
+     "Literacy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pierre Bourdieu",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "theories": [
+     "Practice Theory"
+    ],
+    "subfield": [
+     "Anthropology of Kinship and Family"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Sherry Ortner",
+   "aliases": [
+    "Sherry B. Ortner"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Feminist Anthropology"
+    ],
+    "theories": [
+     "Practice Theory"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Michelle Rosaldo",
+   "aliases": [
+    "Michelle Zimbalist Rosaldo"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Feminist Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Talal Asad",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Postcolonial Anthropology"
+    ],
+    "subfield": [
+     "Anthropology of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "James Clifford",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "movements": [
+     "Reflexive Turn"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "George E. Marcus",
+   "aliases": [
+    "George Marcus"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Reflexive Turn"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Lila Abu-Lughod",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Feminist Anthropology",
+     "Postcolonial Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marilyn Strathern",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Feminist Anthropology"
+    ],
+    "concepts": [
+     "Gift",
+     "Personhood"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Arjun Appadurai",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Anthropology of Globalisation"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Alfred Gell",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Anthropology of Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Maurice Bloch",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Cognitive Anthropology"
+    ],
+    "concepts": [
+     "Ritual"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Dan Sperber",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Cognitive Anthropology"
+    ],
+    "theories": [
+     "Cognitive Science of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pascal Boyer",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "theories": [
+     "Cognitive Science of Religion"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Roy D'Andrade",
+   "aliases": [
+    "Roy G. D'Andrade"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Cognitive Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Philippe Descola",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Ontological Turn"
+    ],
+    "concepts": [
+     "Nature and Culture"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Eduardo Viveiros de Castro",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Ontological Turn"
+    ],
+    "theories": [
+     "Perspectivism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Bruno Latour",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "theories": [
+     "Actor-Network Theory"
+    ],
+    "subfield": [
+     "Anthropology of Science and Technology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Tim Ingold",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Phenomenological Anthropology"
+    ],
+    "subfield": [
+     "Environmental Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Anna Tsing",
+   "aliases": [
+    "Anna Lowenhaupt Tsing"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Multispecies Turn"
+    ],
+    "subfield": [
+     "Environmental Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Eduardo Kohn",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "movements": [
+     "Multispecies Turn"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Daniel Miller",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Digital Anthropology"
+    ],
+    "concepts": [
+     "Material Culture"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "David Graeber",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Economic Anthropology"
+    ],
+    "concepts": [
+     "Debt"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Nancy Scheper-Hughes",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Medical Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Arthur Kleinman",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Medical Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Paul Farmer",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Medical Anthropology"
+    ],
+    "concepts": [
+     "Suffering"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Katherine Verdery",
+   "aliases": [],
+   "desc": "American anthropologist who has worked on rural Romania and on postsocialism.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Anthropology of Postsocialism"
+    ],
+    "concepts": [
+     "Postsocialism",
+     "Collectivisation"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gail Kligman",
+   "aliases": [],
+   "desc": "American anthropologist who has worked on Romania.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Anthropology of Postsocialism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Chris Hann",
+   "aliases": [
+    "Christopher Hann"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Anthropology of Postsocialism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "David Kideckel",
+   "aliases": [
+    "David A. Kideckel"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Anthropology of Postsocialism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Dell Hymes",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "subfield": [
+     "Sociolinguistics"
+    ],
+    "branch": [
+     "Linguistic Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Louis Leakey",
+   "aliases": [
+    "Louis S. B. Leakey"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "subfield": [
+     "Paleoanthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Mary Leakey",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "subfield": [
+     "Paleoanthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Raymond Dart",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "subfield": [
+     "Paleoanthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Sherwood Washburn",
+   "aliases": [
+    "Sherwood L. Washburn"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Mid-Century Period"
+    ],
+    "subfield": [
+     "Primatology"
+    ],
+    "branch": [
+     "Biological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jane Goodall",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "subfield": [
+     "Primatology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "V. Gordon Childe",
+   "aliases": [
+    "Vere Gordon Childe",
+    "Gordon Childe"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Classical Period",
+     "Mid-Century Period"
+    ],
+    "subfield": [
+     "Prehistoric Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Lewis Binford",
+   "aliases": [
+    "Lewis R. Binford"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period"
+    ],
+    "subfield": [
+     "Prehistoric Archaeology",
+     "Ethnoarchaeology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ian Hodder",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Prehistoric Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Colin Renfrew",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Critical and Interpretive Period",
+     "Contemporary Anthropology"
+    ],
+    "subfield": [
+     "Prehistoric Archaeology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Karl Marx",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ],
+    "movements": [
+     "Marxist Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Friedrich Engels",
+   "aliases": [],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Evolutionist Period"
+    ],
+    "movements": [
+     "Marxist Anthropology"
+    ]
+   }
+  }
+ ]
+}

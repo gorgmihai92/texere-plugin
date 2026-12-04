@@ -256,6 +256,8 @@ function makeHelp(plugin) {
     toc: { icon: "list", label: ["Pune cuprinsul în nota deschisă", "Insert the contents in the open note"], run: lg => cmd("texere-export:export-insert-toc", lg, true) },
     philo: { icon: "network", label: ["Deschide nota Philosophy", "Open the Philosophy note"], run: lg => openNote("Philosophy", lg) },
     theo: { icon: "network", label: ["Deschide nota Theology", "Open the Theology note"], run: lg => openNote("Theology", lg) },
+    artmap: { icon: "network", label: ["Deschide nota Art", "Open the Art note"], run: lg => openNote("Art", lg) },
+    anthmap: { icon: "network", label: ["Deschide nota Anthropology", "Open the Anthropology note"], run: lg => openNote("Anthropology", lg) },
     versions: { icon: "history", label: ["Vezi istoricul versiunilor", "See the version history"], guide: ["7", "nou", "new"] },
     recovery: { icon: "rotate-ccw", label: ["Deschide File recovery", "Open File recovery"], run: () => settings("file-recovery") },
     vault: { icon: "folder-open", label: ["Arată seiful în Finder / Explorer", "Show the vault in Finder / Explorer"], run: lg => showOS(C.basePath(app), lg) },

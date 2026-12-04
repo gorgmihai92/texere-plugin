@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.11"
-date: "Versiunea 0.5.11 · 3 decembrie 2026"
+version: "0.5.12"
+date: "Versiunea 0.5.12 · 4 decembrie 2026"
 ---
 
 ## 1. Început
@@ -126,11 +126,13 @@ Dacă vrei doar să citești, **pointerul** din bara PDF-ului (sau tasta **H**) 
 
 ### 3.1 Harta disciplinei
 
-Texere vine cu hărți ale disciplinelor, cu câte o notă pentru fiecare ramură, teorie, concept, curent, perioadă și autor. Deocamdată sunt două: **filosofia**, care pornește de la nota *Philosophy*, și **teologia**, care pornește de la nota *Theology*. Notele au nume în engleză și în română, așa că dacă scrii `[[Etică` primești *Ethics*, iar dacă scrii `[[Hristologie` primești *Christology*.
+Texere vine cu hărți ale disciplinelor, cu câte o notă pentru fiecare ramură, teorie, concept, curent, perioadă și autor. Sunt patru: **filosofia**, **teologia**, **arta** și **antropologia**, fiecare pornind de la nota cu numele ei în engleză (*Philosophy*, *Theology*, *Art*, *Anthropology*). Notele au nume în engleză și în română, așa că dacă scrii `[[Etică` primești *Ethics*, iar dacă scrii `[[Hristologie` primești *Christology*.
 
-La configurare alegi hărțile de care ai nevoie: una, amândouă sau niciuna. Dacă ai configurat Texere înainte să apară o hartă nouă, pagina de pornire ți-o propune cu **Adaugă harta** sau **Nu acum**, iar Texere nu o adaugă singur. O poți adăuga oricând din **Settings → Texere → General → Foldere → Harta disciplinei**.
+La configurare alegi hărțile de care ai nevoie: una, mai multe sau niciuna. Dacă ai configurat Texere înainte să apară o hartă nouă, pagina de pornire ți-o propune cu **Adaugă harta** sau **Nu acum**, iar Texere nu o adaugă singur. O poți adăuga oricând din **Settings → Texere → General → Foldere → Harta disciplinei**.
 
-Harta teologiei urmează cele patru ramuri clasice ale teologiei (biblică, istorică, sistematică și practică) și disciplinele predate la facultățile de teologie ortodoxă din București și Cluj, cu doctrinele, tradițiile, perioadele și autorii lor. Notele pe care le are și harta filosofiei, de exemplu *Thomas Aquinas*, există o singură dată și aparțin ambelor hărți.
+Harta teologiei urmează cele patru ramuri clasice ale teologiei (biblică, istorică, sistematică și practică) și disciplinele tuturor programelor facultăților de teologie ortodoxă din București și Cluj (pastorală, didactică, asistență socială, artă sacră și masterate), cu doctrinele, tradițiile, perioadele și autorii lor. Notele pe care le are și harta filosofiei, de exemplu *Thomas Aquinas*, există o singură dată și aparțin ambelor hărți.
+
+Harta artei urmează programele de studiu ale Universității Naționale de Arte din București și istoria artei predată la Universitatea din București, cu glosarul Tate pentru termeni. Artiștii, arhitecții și istoricii artei stau în *Authors*. Harta antropologiei urmează ramurile disciplinei (socială și culturală, biologică, arheologia, lingvistică și aplicată) și programele de la Cluj și București, cu Open Encyclopedia of Anthropology pentru definiții.
 
 ![](https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/img/harta.png)
 
@@ -266,6 +268,10 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.12** · 4 decembrie 2026
+- **Hărțile artei și antropologiei**, construite ca harta filosofiei, cu aliasuri în română pentru fiecare notă. Le alegi la configurare, iar dacă ai configurat deja Texere, pagina de pornire ți le propune, fără să le adauge singură.
+- **Harta teologiei, refăcută** după programele facultăților de teologie ortodoxă din București și Cluj (pastorală, didactică, asistență socială, artă sacră și masterate): acum are 477 de note, cu trimiteri la St Andrews Encyclopaedia of Theology.
 
 **0.5.11** · 3 decembrie 2026
 - **Harta teologiei.** O hartă nouă, ca a filosofiei, cu cele patru ramuri ale teologiei, disciplinele, doctrinele, tradițiile, perioadele și autorii. La configurare alegi hărțile de care ai nevoie, iar dacă ai configurat deja Texere, pagina de pornire ți-o propune, fără să o adauge singură.

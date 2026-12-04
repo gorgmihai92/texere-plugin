@@ -1,0 +1,7805 @@
+{
+ "id": "art",
+ "root": "Art",
+ "date": "2026-12-04",
+ "version": 1,
+ "rootAliases": [
+  "Artă",
+  "Arte vizuale",
+  "Visual Arts",
+  "Arts",
+  "Arte plastice",
+  "Istoria artei",
+  "Fine Arts",
+  "Art History"
+ ],
+ "rootBody": "Art, in this map, means the visual arts as they are studied at art universities and in art history: painting, sculpture, graphic arts, photography and the moving image, the decorative arts and design, and the disciplines that study and care for them (art history and theory, conservation and restoration, art education). The map follows the structure of the National University of Arts in Bucharest (UNArte) and of the art history curriculum of the University of Bucharest, with the standard periods and movements of art history, including Byzantine and post-Byzantine art and the Romanian styles that students meet in their courses.\n\nIts metadata lists every branch, subfield, period, movement, theory, concept and author in this map. Each has its own note, with a short definition, that links back here. Open **Graph view**, or the **Backlinks** of any note, to explore the connections.\n\n## How the map is organised\n\n| Metadata | What it contains for art | Folder |\n| --- | --- | --- |\n| branch | the fields of art, most of them programmes of study at UNArte: [[Painting]], [[Sculpture]], [[Graphic Arts]], [[Photography and Moving Image]], [[Mural Art]], [[Ceramics, Glass and Metal]], [[Textile Arts]], [[Fashion Design]], [[Design]], [[Scenography]], [[Art History and Theory]], [[Conservation and Restoration]], [[Art Education]]; and [[Architecture]], [[New Media and Performance]] and [[Aesthetics]] | Branches |\n| subfield | genres, techniques and specialised areas within a field, such as [[Fresco]], [[Icon Painting]], [[Portrait]], [[Etching]], [[Ceramics]], [[Museology]] or [[Painting Conservation]] | Subfields |\n| period | the periods of art history, from [[Prehistoric Art]] to [[Contemporary Art]], including [[Byzantine Art]] and [[Post-Byzantine Art]]; the great non-European traditions taught in art history ([[Islamic Art]], [[Far Eastern Art]]) are listed as periods too | Periods |\n| movements | styles, schools and movements, such as [[Gothic Art]], [[Baroque]], [[Impressionism]], [[Cubism]], [[Pop Art]], and Romanian ones such as [[Brâncovenesc Style]] and [[Contimporanul]] | Movements |\n| theories | theories and methods of art and of art history, such as [[Iconography]], [[Iconology]], [[Formalism (Aesthetics)]], [[Connoisseurship]] or [[Social History of Art]] | Theories |\n| concepts | terms and notions of art and its study, such as [[Composition]], [[Perspective]], [[Chiaroscuro]], [[Avant-Garde]], [[Kitsch]] or [[Aura]] | Concepts |\n| authors | artists, architects, art historians, critics and theorists, such as [[Leonardo da Vinci]], [[Constantin Brâncuși]], [[Erwin Panofsky]] or [[Giorgio Vasari]] | Authors |\n\nUse the same metadata in your reading notes (for example **subfield:** [[Fresco]] or **movements:** [[Impressionism]]); then the **Backlinks** of [[Fresco]] list everything you read on that subject.\n\nSome notes (such as [[Aesthetics]], [[Beauty]], [[The Sublime]], [[Romanticism]], [[Institutional Theory of Art]] or [[Immanuel Kant]]) are also in the map of philosophy. If you have both maps, each such note exists once and belongs to both. Where a word has a different meaning in philosophy, the note here has a qualifier: for example [[Realism (Art)]] and [[Naturalism (Art)]].\n\n## References\n\n- The faculties and programmes of study (Facultatea de Arte Plastice; Facultatea de Arte Decorative și Design; Facultatea de Istoria și Teoria Artei, with Conservare și restaurare and Istoria și teoria artei), with their Romanian names: the [admission regulation for the bachelor programmes 2026-2027](https://unarte.org/wp-content/uploads/2026/02/Regulament-Admitere-Licenta_2026–2027.pdf) of the [National University of Arts in Bucharest](https://unarte.org).\n- The disciplines of art history and their Romanian names (art of the Ancient Near East, Byzantium and Byzantine art, art in the Romanian space, historiography of art, museology, authentication of artworks, history of architecture and others): the [curriculum of the Istoria artei bachelor programme, University of Bucharest, 2025-2028](https://istorie.unibuc.ro/wp-content/uploads/2025/10/Plan-Licenta-Istoria-artei-2025-2028.pdf).\n- Definitions of movements, techniques and concepts, and the specific links in the notes: [Tate Art Terms](https://www.tate.org.uk/art/art-terms), a glossary of 461 terms (the index pages for A, C, E, N, P, R, S and T were checked).\n- Periods, Byzantine art and Gothic art: the [Heilbrunn Timeline of Art History](https://www.metmuseum.org/toah/), The Metropolitan Museum of Art (the essays on Byzantium, Icons and Iconoclasm in Byzantium, Frescoes and Wall Painting in Late Byzantine Art, and Gothic Art).\n- The Painted Churches of Moldavia (dates, painted exteriors, World Heritage inscription in 1993): [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/598/).\n- Constantin Brâncuși (1876–1957): [Encyclopaedia Britannica](https://www.britannica.com/biography/Constantin-Brancusi).\n- Fuller definitions: [Encyclopaedia Britannica](https://www.britannica.com), linked from every note that has no specific reference.\n",
+ "readMore": {
+  "label": "Encyclopaedia Britannica",
+  "search": "https://www.britannica.com/search?query={q}"
+ },
+ "entities": [
+  {
+   "cat": "branch",
+   "name": "Painting",
+   "aliases": [
+    "Pictură",
+    "Arte plastice - Pictură",
+    "Fine Art Painting"
+   ],
+   "desc": "The art of applying pigment to a surface such as canvas, panel or wall; taught as the programme Arte plastice - Pictură at the National University of Arts in Bucharest.",
+   "rel": {},
+   "ref": {
+    "label": "Tate Art Terms: Painting",
+    "url": "https://www.tate.org.uk/art/art-terms/p/painting"
+   },
+   "extra": "**Key questions**\n- How do materials and techniques shape what a painting can show?\n- How are space, light and colour constructed on a flat surface?\n- What is the relation between painting and its religious, social or political function?"
+  },
+  {
+   "cat": "branch",
+   "name": "Sculpture",
+   "aliases": [
+    "Sculptură",
+    "Arte plastice - Sculptură"
+   ],
+   "desc": "The art of making three-dimensional forms by carving, modelling, casting or assembling; taught as the programme Arte plastice - Sculptură.",
+   "rel": {},
+   "ref": {
+    "label": "Tate Art Terms: Sculpture",
+    "url": "https://www.tate.org.uk/art/art-terms/s/sculpture"
+   },
+   "extra": "**Key questions**\n- How do material, mass and space define a sculptural form?\n- What is the relation of sculpture to architecture, the monument and the public space?\n- Where does sculpture end and installation begin?"
+  },
+  {
+   "cat": "branch",
+   "name": "Graphic Arts",
+   "aliases": [
+    "Grafică",
+    "Arte plastice - Grafică",
+    "Graphic Arts and Printmaking",
+    "Drawing and Printmaking",
+    "Desen și gravură"
+   ],
+   "desc": "The arts of drawing and printmaking, and the related arts of the book, the poster and the illustration; taught as the programme Arte plastice - Grafică.",
+   "rel": {},
+   "extra": "**Key questions**\n- What is the role of line in drawing and in printed images?\n- How does reproduction through a matrix change the status of the image?\n- How do image and text work together in book and poster?"
+  },
+  {
+   "cat": "branch",
+   "name": "Photography and Moving Image",
+   "aliases": [
+    "Fotografie și imagine dinamică",
+    "Fotografie",
+    "Imagine dinamică",
+    "Photography",
+    "Arte plastice - fotografie și videoprocesarea computerizată a imaginii"
+   ],
+   "desc": "The art of the photographic, video and digital image; at the National University of Arts in Bucharest taught as photography and the computer processing of the image (fotografie - videoprocesarea computerizată a imaginii).",
+   "rel": {},
+   "ref": {
+    "label": "Tate Art Terms: Photography",
+    "url": "https://www.tate.org.uk/art/art-terms/p/photography"
+   },
+   "extra": "**Key questions**\n- What is the relation between a photograph and the reality it records?\n- How do time and movement change the image?\n- What does digital processing do to the authority of the image?"
+  },
+  {
+   "cat": "branch",
+   "name": "Mural Art",
+   "aliases": [
+    "Artă murală",
+    "Pictură murală",
+    "Mural Painting",
+    "Monumental Art",
+    "Artă monumentală"
+   ],
+   "desc": "Art made on or for walls and architectural surfaces: fresco, mosaic, stained glass and other techniques of monumental decoration; the programme Artă murală of the Faculty of Decorative Arts and Design.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Ceramics, Glass and Metal",
+   "aliases": [
+    "Ceramică - sticlă - metal",
+    "Ceramică, sticlă, metal",
+    "Ceramics, Glass, Metal"
+   ],
+   "desc": "The arts of fired clay, glass and worked metal, from the vessel and the sculptural object to jewellery and architectural decoration; the programme Ceramică - sticlă - metal.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Textile Arts",
+   "aliases": [
+    "Arte textile",
+    "Arte textile - design textil",
+    "Design textil",
+    "Textile Art and Design",
+    "Fiber Art"
+   ],
+   "desc": "The arts of woven, printed, embroidered and constructed textiles, from tapestry to textile design; the programme Arte textile - design textil.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Fashion Design",
+   "aliases": [
+    "Modă",
+    "Modă - design vestimentar",
+    "Design vestimentar",
+    "Fashion and Clothing Design"
+   ],
+   "desc": "The design of clothing and dress as an applied and expressive art; the programme Modă - design vestimentar.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Design",
+   "aliases": [
+    "Design",
+    "Designul",
+    "Design Studies"
+   ],
+   "desc": "The planning and shaping of objects, images, spaces and systems for use; at art universities it covers graphic, product and interior design as well as illustration and typography.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Scenography",
+   "aliases": [
+    "Scenografie",
+    "Scenografie și eveniment artistic",
+    "Stage Design",
+    "Scenography and Artistic Event"
+   ],
+   "desc": "The art of designing the visual space of performance: stage, costume, film and exhibition; the programme Scenografie și eveniment artistic.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Art History and Theory",
+   "aliases": [
+    "Istoria și teoria artei",
+    "Istoria artei",
+    "Istorie și teorie a artei",
+    "Art History"
+   ],
+   "desc": "The study of works of art, artists and styles in their historical context, and of the concepts and methods used to interpret them; taught at the Faculty of Istoria și Teoria Artei of UNArte and in the Istoria artei programme at the University of Bucharest.",
+   "rel": {},
+   "extra": "**Key questions**\n- How can a work be dated, attributed and interpreted?\n- How do styles change, and what explains the change?\n- What methods (formal, iconographic, social, semiotic) fit which questions?"
+  },
+  {
+   "cat": "branch",
+   "name": "Conservation and Restoration",
+   "aliases": [
+    "Conservare și restaurare",
+    "Conservare-restaurare",
+    "Conservation-Restoration",
+    "Conservation"
+   ],
+   "desc": "The care of cultural heritage: the examination, preservation and restoration of works of art and historical objects; the programme Conservare și restaurare.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Art Education",
+   "aliases": [
+    "Pedagogia artelor plastice și decorative",
+    "Educație artistică",
+    "Art Teaching"
+   ],
+   "desc": "The theory and practice of teaching the visual arts; the programme Pedagogia artelor plastice și decorative and the teacher-training modules of art universities.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Architecture",
+   "aliases": [
+    "Arhitectură",
+    "Arhitectura"
+   ],
+   "desc": "The art and science of designing buildings and spaces; in art history it is studied as one of the major arts, with its own history of forms, styles and builders.",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "New Media and Performance",
+   "aliases": [
+    "Arte noi media",
+    "Noi media și performance",
+    "Contemporary Practices",
+    "Time-based Art"
+   ],
+   "desc": "The contemporary practices that move beyond painting and sculpture: performance, installation, sound, video, digital and public art.",
+   "rel": {},
+   "ref": {
+    "label": "Tate Art Terms: New media",
+    "url": "https://www.tate.org.uk/art/art-terms/n/new-media"
+   }
+  },
+  {
+   "cat": "branch",
+   "name": "Aesthetics",
+   "aliases": [
+    "Estetică"
+   ],
+   "desc": "The philosophical study of art, beauty and taste; the part of philosophy that gives art history and criticism many of their concepts.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Prehistoric Art",
+   "aliases": [
+    "Arta preistorică",
+    "Preistorie",
+    "Prehistoric Period",
+    "Paleolithic and Neolithic Art"
+   ],
+   "desc": "The art made before writing: cave painting, small carved figures, megalithic monuments and decorated pottery.",
+   "rel": {},
+   "extra": "## Key works\n- Painted caves of Lascaux and Altamira (Upper Palaeolithic)\n- Hamangia and Cucuteni ceramics (Neolithic, on the territory of present Romania)"
+  },
+  {
+   "cat": "period",
+   "name": "Art of the Ancient Near East",
+   "aliases": [
+    "Arta Orientului antic",
+    "Ancient Near Eastern Art",
+    "Mesopotamian Art"
+   ],
+   "desc": "The art of Mesopotamia and neighbouring regions (Sumer, Akkad, Babylon, Assyria, Persia).",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Ancient Egyptian Art",
+   "aliases": [
+    "Arta Egiptului antic",
+    "Egyptian Art"
+   ],
+   "desc": "The art of ancient Egypt, closely tied to religion, kingship and the funerary cult.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Ancient Greek Art",
+   "aliases": [
+    "Arta Greciei antice",
+    "Greek Art",
+    "Classical Greek Art",
+    "Hellenistic Art",
+    "Arta elenistică"
+   ],
+   "desc": "The art of ancient Greece, from the Geometric and Archaic periods through the Classical period to the Hellenistic age; the origin of the classical tradition in the West.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Roman Art",
+   "aliases": [
+    "Arta romană",
+    "Arta Romei antice",
+    "Ancient Roman Art",
+    "Roman Antiquity"
+   ],
+   "desc": "The art of the Roman Republic and Empire: portraiture, historical relief, wall painting, mosaic and monumental architecture.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Early Christian Art",
+   "aliases": [
+    "Arta creștină timpurie",
+    "Early Christian and Late Antique Art",
+    "Arta paleocreștină"
+   ],
+   "desc": "The art of the Christian communities from the earliest centuries to the 6th century: catacomb painting, sarcophagi, basilicas and early mosaics.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Byzantine Art",
+   "aliases": [
+    "Arta bizantină",
+    "Bizanțul și arta bizantină",
+    "Byzantium"
+   ],
+   "desc": "The art of the Byzantine Empire and of the cultures that followed its tradition, c. 330–1453: icons, mosaics, wall painting and church architecture, shaped by Orthodox liturgy and theology.",
+   "rel": {},
+   "extra": "## Key works\n- Hagia Sophia, Constantinople (532–537)\n- The mosaics of San Vitale, Ravenna (6th century)\n- The Palaiologan wall paintings of the Chora Church, Constantinople (c. 1315–1321)"
+  },
+  {
+   "cat": "period",
+   "name": "Medieval Art",
+   "aliases": [
+    "Arta medievală",
+    "Arta europeană în Evul Mediu",
+    "Evul Mediu",
+    "Western Medieval Art",
+    "Middle Ages"
+   ],
+   "desc": "The art of Western Europe from the early Middle Ages to the 15th century: manuscripts, church sculpture, stained glass and Romanesque and Gothic architecture.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Islamic Art",
+   "aliases": [
+    "Arta islamică",
+    "Cultură și artă islamică",
+    "Art of the Islamic World"
+   ],
+   "desc": "The art of the Islamic world, from the 7th century to the modern era: calligraphy, architecture, ceramics, textiles and the art of the book.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Far Eastern Art",
+   "aliases": [
+    "Arta Extrem-Orientală",
+    "Arta Extrem Orientală",
+    "East Asian Art",
+    "Arta Asiei de Est"
+   ],
+   "desc": "The art of China, Korea and Japan, taught in art history as the main non-Western tradition alongside the Islamic world.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Renaissance Art",
+   "aliases": [
+    "Arta Renașterii",
+    "Renaștere",
+    "Renaissance",
+    "Arta în Renaștere"
+   ],
+   "desc": "The art of the revival of classical culture that began in Italy around 1400 and spread across Europe in the 15th and 16th centuries.",
+   "rel": {},
+   "extra": "## Key works\n- Masaccio, *The Holy Trinity* (c. 1427)\n- Leonardo da Vinci, *The Last Supper* (c. 1495–1498)\n- Michelangelo, the Sistine Chapel ceiling (1508–1512)\n- Raphael, *The School of Athens* (1509–1511)"
+  },
+  {
+   "cat": "period",
+   "name": "Post-Byzantine Art",
+   "aliases": [
+    "Arta postbizantină",
+    "Arta post-bizantină",
+    "Post-Byzantine Period",
+    "Arta în spațiul românesc în Evul Mediu"
+   ],
+   "desc": "The art of the Orthodox world after the fall of Constantinople (1453), which carried on the Byzantine tradition in the Balkans, Russia and the Romanian Principalities.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Art from Baroque to Neoclassicism",
+   "aliases": [
+    "Arta europeană de la baroc la neoclasicism",
+    "Baroque to Neoclassicism",
+    "Early Modern Art",
+    "Arta modernă timpurie",
+    "Secolele XVII-XVIII"
+   ],
+   "desc": "The European art of the 17th and 18th centuries, from the Baroque through the Rococo to Neoclassicism.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Nineteenth-Century Art",
+   "aliases": [
+    "Arta secolului al XIX-lea",
+    "Arta în secolul al XIX-lea",
+    "19th-Century Art"
+   ],
+   "desc": "The art of the 19th century, from Romanticism and Realism to Impressionism and Symbolism, in which the academic system and the market for art changed.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Twentieth-Century Art",
+   "aliases": [
+    "Arta secolului al XX-lea",
+    "Arta în secolul al XX-lea",
+    "Modern Art",
+    "Arta modernă",
+    "20th-Century Art"
+   ],
+   "desc": "The art of the 20th century, from the historical avant-gardes (Fauvism, Cubism, Dada) to postmodernism.",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Contemporary Art",
+   "aliases": [
+    "Arta contemporană",
+    "Fenomenul artistic contemporan",
+    "Art since 1960"
+   ],
+   "desc": "The art of the present and the recent past, usually dated from the 1960s or 1970s: conceptual, performative, media-based and globally dispersed practices.",
+   "rel": {},
+   "ref": {
+    "label": "Tate Art Terms: Contemporary art",
+    "url": "https://www.tate.org.uk/art/art-terms/c/contemporary-art"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Easel Painting",
+   "aliases": [
+    "Pictură de șevalet",
+    "Panel and Canvas Painting"
+   ],
+   "desc": "Painting made on a movable support, canvas or panel, as opposed to painting on walls.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Oil Painting",
+   "aliases": [
+    "Pictură în ulei",
+    "Ulei"
+   ],
+   "desc": "Painting with pigments bound in drying oil, the dominant technique of European easel painting since the 15th century.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Tempera Painting",
+   "aliases": [
+    "Pictură în tempera",
+    "Tempera"
+   ],
+   "desc": "Painting with pigments bound in an emulsion, traditionally egg yolk; the main medium of panel painting and icons before oil.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Tempera",
+    "url": "https://www.tate.org.uk/art/art-terms/t/tempera"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Watercolour",
+   "aliases": [
+    "Acuarelă",
+    "Watercolor"
+   ],
+   "desc": "Painting with water-soluble pigments on paper, valued for transparency and lightness.",
+   "rel": {
+    "branch": [
+     "Painting",
+     "Graphic Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Pastel",
+   "aliases": [
+    "Pastel"
+   ],
+   "desc": "Drawing or painting with sticks of powdered pigment bound with a little gum, in soft layers of colour.",
+   "rel": {
+    "branch": [
+     "Painting",
+     "Graphic Arts"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Pastel",
+    "url": "https://www.tate.org.uk/art/art-terms/p/pastel"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Acrylic Painting",
+   "aliases": [
+    "Pictură în acril",
+    "Acrylic Paint",
+    "Acril"
+   ],
+   "desc": "Painting with synthetic polymer paints, widely used since the 1950s.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Acrylic paint",
+    "url": "https://www.tate.org.uk/art/art-terms/a/acrylic-paint"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Fresco",
+   "aliases": [
+    "Frescă",
+    "Pictură în frescă",
+    "Buon Fresco"
+   ],
+   "desc": "Wall painting made with pigments applied to fresh lime plaster, so that the colour becomes part of the wall; the main technique of church and palace decoration.",
+   "rel": {
+    "branch": [
+     "Painting",
+     "Mural Art"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Icon Painting",
+   "aliases": [
+    "Pictura icoanelor",
+    "Pictură de icoane",
+    "Iconografie (pictură)",
+    "Iconography (Icon Painting)"
+   ],
+   "desc": "The painting of icons, sacred images of Christ, the Virgin and the saints on wooden panels, according to the tradition of Byzantine and Orthodox art.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Tempera Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Glass Icon Painting",
+   "aliases": [
+    "Icoane pe sticlă",
+    "Pictură pe sticlă",
+    "Reverse Glass Painting"
+   ],
+   "desc": "The folk tradition of painting icons on the back of a glass plate, widespread in Transylvania and known from centres such as Nicula.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Icon Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Manuscript Illumination",
+   "aliases": [
+    "Miniatură",
+    "Miniatura",
+    "Enluminure",
+    "Illuminated Manuscripts",
+    "Miniature Painting"
+   ],
+   "desc": "The decoration of handwritten books with painted initials, borders and miniatures.",
+   "rel": {
+    "branch": [
+     "Painting",
+     "Graphic Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Portrait",
+   "aliases": [
+    "Portret",
+    "Portrait Painting",
+    "Portraiture"
+   ],
+   "desc": "The depiction of a particular person, one of the major genres of painting and sculpture.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Landscape",
+   "aliases": [
+    "Peisaj",
+    "Landscape Painting"
+   ],
+   "desc": "The depiction of natural scenery, which became an independent genre in the 17th century.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Still Life",
+   "aliases": [
+    "Natură statică",
+    "Natură moartă",
+    "Still-Life Painting"
+   ],
+   "desc": "The depiction of inanimate objects such as flowers, fruit and tableware.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Still life",
+    "url": "https://www.tate.org.uk/art/art-terms/s/still-life"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "History Painting",
+   "aliases": [
+    "Pictură de istorie",
+    "Pictură istorică",
+    "Historical Painting"
+   ],
+   "desc": "Painting of historical, mythological, biblical and literary subjects, ranked highest in the academic hierarchy of genres.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Genre Painting",
+   "aliases": [
+    "Pictură de gen",
+    "Scene de gen"
+   ],
+   "desc": "Painting of scenes of everyday life.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ],
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Nude",
+   "aliases": [
+    "Nud",
+    "Study of the Nude",
+    "Academic Nude"
+   ],
+   "desc": "The depiction of the unclothed human body, a central subject of academic training and of the classical tradition.",
+   "rel": {
+    "branch": [
+     "Painting",
+     "Sculpture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Religious Painting",
+   "aliases": [
+    "Pictură religioasă",
+    "Pictură bisericească",
+    "Church Painting",
+    "Sacred Art"
+   ],
+   "desc": "Painting made for worship and devotion, in churches and in private use, of the Orthodox, Catholic or Protestant traditions.",
+   "rel": {
+    "branch": [
+     "Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Relief",
+   "aliases": [
+    "Basorelief",
+    "Relief sculptat",
+    "Bas-relief"
+   ],
+   "desc": "Sculpture in which forms project from a flat background.",
+   "rel": {
+    "branch": [
+     "Sculpture"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Relief",
+    "url": "https://www.tate.org.uk/art/art-terms/r/relief"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Monumental Sculpture",
+   "aliases": [
+    "Sculptură monumentală",
+    "Monument",
+    "Public Monument",
+    "Monumentul public"
+   ],
+   "desc": "Sculpture made on a large scale for public space, as a monument or a memorial.",
+   "rel": {
+    "branch": [
+     "Sculpture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Bronze Casting",
+   "aliases": [
+    "Turnare în bronz",
+    "Bronz",
+    "Metal Casting",
+    "Lost-Wax Casting"
+   ],
+   "desc": "The making of sculpture by pouring molten bronze into a mould, most often by the lost-wax process.",
+   "rel": {
+    "branch": [
+     "Sculpture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Stone Carving",
+   "aliases": [
+    "Sculptură în piatră",
+    "Piatră",
+    "Marble Carving",
+    "Direct Carving"
+   ],
+   "desc": "The making of sculpture by cutting stone or marble with chisels, including the direct carving practised in modern sculpture.",
+   "rel": {
+    "branch": [
+     "Sculpture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Wood Carving",
+   "aliases": [
+    "Sculptură în lemn",
+    "Lemn",
+    "Woodcarving"
+   ],
+   "desc": "The making of sculpture by carving wood, an important tradition of folk and church art.",
+   "rel": {
+    "branch": [
+     "Sculpture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Modelling",
+   "aliases": [
+    "Modelaj",
+    "Clay Modelling",
+    "Modelare"
+   ],
+   "desc": "The shaping of a sculpture in soft material such as clay or wax, often as a model for casting.",
+   "rel": {
+    "branch": [
+     "Sculpture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Drawing",
+   "aliases": [
+    "Desen",
+    "Desenul"
+   ],
+   "desc": "The art of making images with line on paper or similar supports, the basis of training in all the visual arts.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Printmaking",
+   "aliases": [
+    "Gravură",
+    "Arta gravurii",
+    "Prints",
+    "Grafică de atelier"
+   ],
+   "desc": "The making of images in multiple copies from a matrix such as a metal plate, a woodblock, a stone or a screen.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Engraving",
+   "aliases": [
+    "Gravură în metal",
+    "Gravură pe cupru",
+    "Copperplate Engraving"
+   ],
+   "desc": "The printmaking technique in which lines are cut into a metal plate with a burin.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ],
+    "subfield": [
+     "Printmaking"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Engraving",
+    "url": "https://www.tate.org.uk/art/art-terms/e/engraving"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Etching",
+   "aliases": [
+    "Acvaforte",
+    "Gravură în acvaforte"
+   ],
+   "desc": "The printmaking technique in which lines are bitten into a metal plate with acid.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ],
+    "subfield": [
+     "Printmaking"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Etching",
+    "url": "https://www.tate.org.uk/art/art-terms/e/etching"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Aquatint",
+   "aliases": [
+    "Acvatinta"
+   ],
+   "desc": "An etching technique that produces areas of tone.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ],
+    "subfield": [
+     "Printmaking"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Aquatint",
+    "url": "https://www.tate.org.uk/art/art-terms/a/aquatint"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Woodcut",
+   "aliases": [
+    "Xilogravură",
+    "Gravură în lemn",
+    "Woodblock Printing"
+   ],
+   "desc": "The oldest printmaking technique in the West: an image is cut in relief on a block of wood and printed.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ],
+    "subfield": [
+     "Printmaking"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Lithography",
+   "aliases": [
+    "Litografie",
+    "Litografia"
+   ],
+   "desc": "The printmaking technique invented in 1796 by Alois Senefelder: an image is drawn with grease on stone and printed on the principle that grease and water repel each other.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ],
+    "subfield": [
+     "Printmaking"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Screenprinting",
+   "aliases": [
+    "Serigrafie",
+    "Screen Printing",
+    "Silkscreen"
+   ],
+   "desc": "The printmaking technique in which ink is pressed through a stencilled mesh screen.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ],
+    "subfield": [
+     "Printmaking"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Screenprint",
+    "url": "https://www.tate.org.uk/art/art-terms/s/screenprint"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Book Illustration",
+   "aliases": [
+    "Ilustrație de carte",
+    "Ilustrație",
+    "Illustration",
+    "Arta cărții"
+   ],
+   "desc": "The making of images for books, from medieval manuscripts to printed and digital publications.",
+   "rel": {
+    "branch": [
+     "Graphic Arts",
+     "Design"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Poster Art",
+   "aliases": [
+    "Afiș",
+    "Arta afișului",
+    "Poster Design",
+    "Publicitate",
+    "Arta publicitară"
+   ],
+   "desc": "The art of the poster, which joins image, lettering and message in a public form of communication and advertising.",
+   "rel": {
+    "branch": [
+     "Graphic Arts",
+     "Design"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Calligraphy",
+   "aliases": [
+    "Caligrafie",
+    "Caligrafia"
+   ],
+   "desc": "The art of beautiful handwriting.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Typography",
+   "aliases": [
+    "Tipografie",
+    "Tipografia",
+    "Type Design"
+   ],
+   "desc": "The art of designing and arranging letters and type.",
+   "rel": {
+    "branch": [
+     "Graphic Arts",
+     "Design"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "History of the Book and Printing",
+   "aliases": [
+    "Istoria cărții și tiparului",
+    "Book History",
+    "History of Printing"
+   ],
+   "desc": "The history of the manuscript, the printed book and the book as an object of art.",
+   "rel": {
+    "branch": [
+     "Graphic Arts",
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Comics",
+   "aliases": [
+    "Benzi desenate",
+    "Comic Strip Art",
+    "Bandă desenată"
+   ],
+   "desc": "The art of telling stories through sequences of drawn images and text.",
+   "rel": {
+    "branch": [
+     "Graphic Arts"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Comic strip art",
+    "url": "https://www.tate.org.uk/art/art-terms/c/comic-strip-art"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Documentary Photography",
+   "aliases": [
+    "Fotografie documentară",
+    "Fotografia documentară"
+   ],
+   "desc": "Photography that records real people, places and events, as a witness or as a social record.",
+   "rel": {
+    "branch": [
+     "Photography and Moving Image"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Photojournalism",
+   "aliases": [
+    "Fotojurnalism",
+    "Reportaj foto"
+   ],
+   "desc": "Photography made to report news and events in the press.",
+   "rel": {
+    "branch": [
+     "Photography and Moving Image"
+    ],
+    "subfield": [
+     "Documentary Photography"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Photojournalism",
+    "url": "https://www.tate.org.uk/art/art-terms/p/photojournalism"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Photomontage",
+   "aliases": [
+    "Fotomontaj",
+    "Fotomontajul"
+   ],
+   "desc": "The combination of several photographs into a single image, developed in Dada and Constructivism.",
+   "rel": {
+    "branch": [
+     "Photography and Moving Image"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Photomontage",
+    "url": "https://www.tate.org.uk/art/art-terms/p/photomontage"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Photogram",
+   "aliases": [
+    "Fotogramă",
+    "Rayograph"
+   ],
+   "desc": "A photographic image made without a camera by placing objects on light-sensitive paper; Man Ray called his examples rayographs.",
+   "rel": {
+    "branch": [
+     "Photography and Moving Image"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Photogram",
+    "url": "https://www.tate.org.uk/art/art-terms/p/photogram"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Digital Imaging",
+   "aliases": [
+    "Procesare digitală a imaginii",
+    "Videoprocesarea computerizată a imaginii",
+    "Computer Image Processing",
+    "Digital Photography"
+   ],
+   "desc": "The making and editing of images with computers, including digital photography, retouching and generated images.",
+   "rel": {
+    "branch": [
+     "Photography and Moving Image"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Video Art",
+   "aliases": [
+    "Artă video",
+    "Video",
+    "Video-art"
+   ],
+   "desc": "Art made with video, from the 1960s onwards, as installation, projection or single-channel work.",
+   "rel": {
+    "branch": [
+     "Photography and Moving Image",
+     "New Media and Performance"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Time-based media",
+    "url": "https://www.tate.org.uk/art/art-terms/t/time-based-media"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Animation",
+   "aliases": [
+    "Animație",
+    "Film de animație",
+    "Animated Film"
+   ],
+   "desc": "The art of creating the illusion of movement from a sequence of drawn, modelled or generated images.",
+   "rel": {
+    "branch": [
+     "Photography and Moving Image"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Animation",
+    "url": "https://www.tate.org.uk/art/art-terms/a/animation"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Mosaic",
+   "aliases": [
+    "Mozaic",
+    "Mozaicul"
+   ],
+   "desc": "The art of making images from small pieces of stone, glass or ceramic set in plaster or mortar.",
+   "rel": {
+    "branch": [
+     "Mural Art",
+     "Painting"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Stained Glass",
+   "aliases": [
+    "Vitraliu",
+    "Vitralii",
+    "Stained-Glass Window"
+   ],
+   "desc": "Windows made of coloured glass joined by lead, developed in the Gothic cathedral and revived in modern art.",
+   "rel": {
+    "branch": [
+     "Mural Art",
+     "Ceramics, Glass and Metal"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ceramics",
+   "aliases": [
+    "Ceramică",
+    "Ceramic Art",
+    "Pottery",
+    "Olărit"
+   ],
+   "desc": "The art of shaping and firing clay, from the vessel to the sculptural object.",
+   "rel": {
+    "branch": [
+     "Ceramics, Glass and Metal"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Glass Art",
+   "aliases": [
+    "Artă sticlei",
+    "Sticlă",
+    "Glassmaking",
+    "Glass"
+   ],
+   "desc": "The art of shaping glass by blowing, casting, fusing and cutting.",
+   "rel": {
+    "branch": [
+     "Ceramics, Glass and Metal"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Metalwork",
+   "aliases": [
+    "Arta metalelor",
+    "Metal Art",
+    "Prelucrarea metalelor",
+    "Metals"
+   ],
+   "desc": "The art of working metal by forging, casting, chasing and engraving.",
+   "rel": {
+    "branch": [
+     "Ceramics, Glass and Metal"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Jewellery",
+   "aliases": [
+    "Bijuterie",
+    "Podoabe",
+    "Istoria podoabelor",
+    "Goldsmithing",
+    "Aurărie"
+   ],
+   "desc": "The art of making personal ornaments in precious and other materials.",
+   "rel": {
+    "branch": [
+     "Ceramics, Glass and Metal"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Tapestry",
+   "aliases": [
+    "Tapiserie",
+    "Tapiseria",
+    "Tapestry Weaving"
+   ],
+   "desc": "Hand-woven textile in which the weft makes the image.",
+   "rel": {
+    "branch": [
+     "Textile Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Weaving",
+   "aliases": [
+    "Țesătură",
+    "Țesut",
+    "Țesături artistice"
+   ],
+   "desc": "The art of interlacing threads on a loom to make cloth.",
+   "rel": {
+    "branch": [
+     "Textile Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Textile Printing",
+   "aliases": [
+    "Imprimeu textil",
+    "Imprimare pe textile",
+    "Textile Design"
+   ],
+   "desc": "The printing and design of patterns on cloth.",
+   "rel": {
+    "branch": [
+     "Textile Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Embroidery",
+   "aliases": [
+    "Broderie",
+    "Cusătură"
+   ],
+   "desc": "The decoration of cloth with stitches of thread.",
+   "rel": {
+    "branch": [
+     "Textile Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Costume Design",
+   "aliases": [
+    "Costum",
+    "Design de costum",
+    "Costume"
+   ],
+   "desc": "The design of clothing for performance, film and theatre.",
+   "rel": {
+    "branch": [
+     "Fashion Design",
+     "Scenography"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "History of Dress and Costume",
+   "aliases": [
+    "Istoria costumului",
+    "Istoria costumului și a podoabelor",
+    "Dress History"
+   ],
+   "desc": "The history of clothing and adornment as material culture and art.",
+   "rel": {
+    "branch": [
+     "Fashion Design",
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Graphic Design",
+   "aliases": [
+    "Design grafic",
+    "Grafică publicitară",
+    "Visual Communication",
+    "Comunicare vizuală"
+   ],
+   "desc": "The design of visual communication: identity, layout, posters and interfaces.",
+   "rel": {
+    "branch": [
+     "Design"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Product Design",
+   "aliases": [
+    "Design de produs",
+    "Industrial Design",
+    "Design industrial"
+   ],
+   "desc": "The design of manufactured objects for use.",
+   "rel": {
+    "branch": [
+     "Design"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Interior Design",
+   "aliases": [
+    "Design de interior",
+    "Amenajări interioare"
+   ],
+   "desc": "The design of the spaces, furniture and fittings of the interior of buildings.",
+   "rel": {
+    "branch": [
+     "Design",
+     "Architecture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Decorative Arts",
+   "aliases": [
+    "Arte decorative",
+    "Artele decorative",
+    "Applied Arts",
+    "Arte aplicate",
+    "Introducere în istoria artelor decorative"
+   ],
+   "desc": "The arts of useful and ornamental objects such as furniture, ceramics, glass, metalwork and textiles.",
+   "rel": {
+    "branch": [
+     "Design"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Set Design",
+   "aliases": [
+    "Decor de teatru",
+    "Scenografie de teatru",
+    "Stage Set Design",
+    "Decor"
+   ],
+   "desc": "The design of the settings of theatre, opera, dance and film.",
+   "rel": {
+    "branch": [
+     "Scenography"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Exhibition Design",
+   "aliases": [
+    "Design expozițional",
+    "Expoziție",
+    "Exhibition Display"
+   ],
+   "desc": "The design of exhibitions: the arrangement of works, space, light and text.",
+   "rel": {
+    "branch": [
+     "Scenography",
+     "Design"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Artistic Event",
+   "aliases": [
+    "Eveniment artistic",
+    "Event Design"
+   ],
+   "desc": "The staging and design of artistic events, from festivals to site-specific performances.",
+   "rel": {
+    "branch": [
+     "Scenography"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Art Theory",
+   "aliases": [
+    "Teoria artei",
+    "Teorie a artei",
+    "Theory of Art"
+   ],
+   "desc": "The reflection on the nature, functions and meaning of art and of its interpretation.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Art Criticism",
+   "aliases": [
+    "Critică de artă",
+    "Critica de artă",
+    "Art Critique"
+   ],
+   "desc": "The description, interpretation and evaluation of works of art, as practised in the press and in exhibitions.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Historiography of Art",
+   "aliases": [
+    "Istoriografia artei",
+    "Historiography of Art History",
+    "History of Art History"
+   ],
+   "desc": "The study of how art history has been written, from Vasari to the present.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Methodology of Art History",
+   "aliases": [
+    "Metodologia istoriei artei",
+    "Methods of Art History"
+   ],
+   "desc": "The study of the methods used in art history: formal analysis, iconography, connoisseurship and social history.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Art Techniques",
+   "aliases": [
+    "Tehnici utilizate în artele plastice",
+    "Artistic Techniques",
+    "Materials and Techniques"
+   ],
+   "desc": "The study of the materials and techniques of painting, sculpture and graphic art, as taught in art history.",
+   "rel": {
+    "branch": [
+     "Art History and Theory",
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Museology",
+   "aliases": [
+    "Muzeologie",
+    "Muzeologie și muzeografie",
+    "Museum Studies",
+    "Museography",
+    "Muzeografie"
+   ],
+   "desc": "The study of the museum: its history, collections, display and public.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Curating",
+   "aliases": [
+    "Curatoriat",
+    "Curatorship",
+    "Exhibition Curating"
+   ],
+   "desc": "The care and interpretation of collections and the making of exhibitions.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ],
+    "subfield": [
+     "Museology"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Curator",
+    "url": "https://www.tate.org.uk/art/art-terms/c/curator"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Collecting and the Art Market",
+   "aliases": [
+    "Colecții și colecționari de artă",
+    "Piața artei",
+    "Art Market",
+    "Collectors and Collections",
+    "Piața obiectelor de artă și a antichităților"
+   ],
+   "desc": "The study of collectors, collections, dealers and the market for works of art and antiquities.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Authentication of Artworks",
+   "aliases": [
+    "Autentificarea operelor de artă",
+    "Authentication",
+    "Expertiză",
+    "Attribution"
+   ],
+   "desc": "The determination of the authorship, date and authenticity of a work by stylistic, documentary and scientific evidence.",
+   "rel": {
+    "branch": [
+     "Art History and Theory",
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "History of Romanian Art",
+   "aliases": [
+    "Istoria artei românești",
+    "Arta românească",
+    "Arta în spațiul românesc",
+    "Romanian Art"
+   ],
+   "desc": "The history of art on the territory of Romania, from medieval church painting to contemporary art.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Romanian Vernacular Art",
+   "aliases": [
+    "Arta vernaculară românească",
+    "Arta populară românească",
+    "Romanian Folk Art",
+    "Artă populară"
+   ],
+   "desc": "The folk and vernacular art of Romania: ceramics, textiles, wood, painted icons, costume and the peasant house.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ],
+    "subfield": [
+     "Decorative Arts"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "History of Architecture",
+   "aliases": [
+    "Istoria arhitecturii",
+    "Architectural History"
+   ],
+   "desc": "The history of building forms, styles and builders.",
+   "rel": {
+    "branch": [
+     "Art History and Theory",
+     "Architecture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Tribal and Non-European Art",
+   "aliases": [
+    "Arta tribală",
+    "Arte non-europene",
+    "Tribal Art",
+    "Arta tribală (sec. XVII-XXI)"
+   ],
+   "desc": "The art of the societies of Africa, Oceania and the Americas, as studied in art history and anthropology.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Visual Studies",
+   "aliases": [
+    "Studii vizuale",
+    "Cultură vizuală",
+    "Visual Culture",
+    "Visual Culture Studies"
+   ],
+   "desc": "The interdisciplinary study of images and of the ways of seeing in culture, beyond the traditional canon of fine art.",
+   "rel": {
+    "branch": [
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Cultural Policy and Heritage Protection",
+   "aliases": [
+    "Politici culturale",
+    "Protecția patrimoniului cultural",
+    "Cultural Heritage",
+    "Management cultural"
+   ],
+   "desc": "The legal, institutional and administrative care of cultural heritage, and the management of cultural projects.",
+   "rel": {
+    "branch": [
+     "Art History and Theory",
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Philosophy of Art",
+   "aliases": [
+    "Filosofia artei",
+    "Estetică și filosofia artei"
+   ],
+   "desc": "The philosophical study of the nature and value of art, and of the experience of it.",
+   "rel": {
+    "branch": [
+     "Aesthetics"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Painting Conservation",
+   "aliases": [
+    "Conservarea picturii",
+    "Restaurare pictură",
+    "Easel Painting Restoration",
+    "Restaurarea picturii de șevalet"
+   ],
+   "desc": "The examination, conservation and restoration of paintings on canvas and panel.",
+   "rel": {
+    "branch": [
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Mural Painting Conservation",
+   "aliases": [
+    "Conservarea picturii murale",
+    "Restaurare pictură murală",
+    "Wall Painting Conservation"
+   ],
+   "desc": "The conservation of frescoes and other wall paintings.",
+   "rel": {
+    "branch": [
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Sculpture Conservation",
+   "aliases": [
+    "Conservarea sculpturii",
+    "Restaurare sculptură",
+    "Stone Conservation"
+   ],
+   "desc": "The conservation of sculpture in stone, wood and metal.",
+   "rel": {
+    "branch": [
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Paper and Book Conservation",
+   "aliases": [
+    "Conservarea hârtiei și a cărții",
+    "Conservarea cărții",
+    "Restaurare carte și hârtie"
+   ],
+   "desc": "The conservation of works on paper, prints, manuscripts and books.",
+   "rel": {
+    "branch": [
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Textile Conservation",
+   "aliases": [
+    "Conservarea textilelor",
+    "Restaurare textile"
+   ],
+   "desc": "The conservation of historic textiles, costume and tapestries.",
+   "rel": {
+    "branch": [
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Preventive Conservation",
+   "aliases": [
+    "Conservare preventivă",
+    "Conservarea preventivă"
+   ],
+   "desc": "The control of the environment, handling and storage of collections to prevent damage.",
+   "rel": {
+    "branch": [
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Conservation Science",
+   "aliases": [
+    "Știința conservării",
+    "Analize fizico-chimice",
+    "Technical Examination",
+    "Cercetare științifică în conservare"
+   ],
+   "desc": "The scientific examination of materials, techniques and deterioration of works of art.",
+   "rel": {
+    "branch": [
+     "Conservation and Restoration"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Art Pedagogy",
+   "aliases": [
+    "Pedagogia artei",
+    "Didactica artelor plastice",
+    "Didactica artelor",
+    "Art Didactics"
+   ],
+   "desc": "The theory and method of teaching the visual arts in schools and art institutions.",
+   "rel": {
+    "branch": [
+     "Art Education"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Art Therapy",
+   "aliases": [
+    "Artterapie",
+    "Terapie prin artă",
+    "Arte-terapie"
+   ],
+   "desc": "The use of artistic making for psychological and social wellbeing.",
+   "rel": {
+    "branch": [
+     "Art Education"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Museum Education",
+   "aliases": [
+    "Educație muzeală",
+    "Pedagogie muzeală"
+   ],
+   "desc": "The education of the public through museums and exhibitions.",
+   "rel": {
+    "branch": [
+     "Art Education",
+     "Art History and Theory"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ecclesiastical Architecture",
+   "aliases": [
+    "Arhitectură bisericească",
+    "Arhitectură sacră",
+    "Church Architecture",
+    "Sacred Architecture"
+   ],
+   "desc": "The architecture of churches, monasteries and other buildings of worship.",
+   "rel": {
+    "branch": [
+     "Architecture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Vernacular Architecture",
+   "aliases": [
+    "Arhitectură vernaculară",
+    "Arhitectură populară",
+    "Folk Architecture"
+   ],
+   "desc": "Building made by local tradition without formal architects, such as the peasant house.",
+   "rel": {
+    "branch": [
+     "Architecture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Performance Art",
+   "aliases": [
+    "Artă performativă",
+    "Performance",
+    "Performance artistic",
+    "Body Art"
+   ],
+   "desc": "Art in which the action of the artist's body, live or recorded, is the work.",
+   "rel": {
+    "branch": [
+     "New Media and Performance"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Performance art",
+    "url": "https://www.tate.org.uk/art/art-terms/p/performance-art"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Installation Art",
+   "aliases": [
+    "Instalație",
+    "Artă instalație",
+    "Instalații",
+    "Environments"
+   ],
+   "desc": "Art made as an environment that the viewer enters, and which is often made for a specific space.",
+   "rel": {
+    "branch": [
+     "New Media and Performance"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Environments",
+    "url": "https://www.tate.org.uk/art/art-terms/e/environments"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Sound Art",
+   "aliases": [
+    "Artă sonoră",
+    "Sound Installation"
+   ],
+   "desc": "Art that uses sound as its medium, in installation, performance or recorded form.",
+   "rel": {
+    "branch": [
+     "New Media and Performance"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Sound art",
+    "url": "https://www.tate.org.uk/art/art-terms/s/sound-art"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Digital Art",
+   "aliases": [
+    "Artă digitală",
+    "Net Art",
+    "Generative Art",
+    "Computer Art"
+   ],
+   "desc": "Art made with or for digital technologies, including generative and network art.",
+   "rel": {
+    "branch": [
+     "New Media and Performance"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Land Art",
+   "aliases": [
+    "Land art",
+    "Earth Art",
+    "Earthworks",
+    "Arta în peisaj"
+   ],
+   "desc": "Art made in the landscape or from its materials, mostly from the late 1960s.",
+   "rel": {
+    "branch": [
+     "New Media and Performance"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Land art",
+    "url": "https://www.tate.org.uk/art/art-terms/l/land-art"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Public Art",
+   "aliases": [
+    "Artă publică",
+    "Arta în spațiul public",
+    "Site-specific Art"
+   ],
+   "desc": "Art made for and sited in public space, from the monument to participatory projects.",
+   "rel": {
+    "branch": [
+     "New Media and Performance",
+     "Sculpture"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Site-specific",
+    "url": "https://www.tate.org.uk/art/art-terms/s/site-specific"
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Street Art",
+   "aliases": [
+    "Artă stradală",
+    "Arta stradală",
+    "Graffiti",
+    "Urban Art"
+   ],
+   "desc": "Art made in public space outside the institutions of art, including graffiti and murals.",
+   "rel": {
+    "branch": [
+     "New Media and Performance"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Street art",
+    "url": "https://www.tate.org.uk/art/art-terms/s/street-art"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Romanesque Art",
+   "aliases": [
+    "Arta romanică",
+    "Romanic",
+    "Romanesque",
+    "Stilul romanic"
+   ],
+   "desc": "The style of Western European art and architecture of the 11th and 12th centuries, with round arches, thick walls and sculpted church portals.",
+   "rel": {
+    "period": [
+     "Medieval Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Gothic Art",
+   "aliases": [
+    "Arta gotică",
+    "Gotic",
+    "Gothic",
+    "Stilul gotic"
+   ],
+   "desc": "The style of Western European art and architecture from the 12th century to the 15th, with pointed arches, ribbed vaults, large stained-glass windows and the cathedral as its main building.",
+   "rel": {
+    "period": [
+     "Medieval Art"
+    ]
+   },
+   "ref": {
+    "label": "The Met, Heilbrunn Timeline of Art History: Gothic Art",
+    "url": "https://www.metmuseum.org/essays/gothic-art"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "International Gothic",
+   "aliases": [
+    "Goticul internațional",
+    "International Style (Gothic)"
+   ],
+   "desc": "The courtly style of painting and sculpture that spread across Europe around 1400.",
+   "rel": {
+    "period": [
+     "Medieval Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Carolingian Art",
+   "aliases": [
+    "Arta carolingiană",
+    "Carolingian Renaissance"
+   ],
+   "desc": "The art of the court of Charlemagne and his successors in the 8th and 9th centuries, which revived late Roman forms.",
+   "rel": {
+    "period": [
+     "Medieval Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Ottonian Art",
+   "aliases": [
+    "Arta ottoniană",
+    "Ottonian"
+   ],
+   "desc": "The art of the Holy Roman Empire under the Ottonian emperors in the 10th and early 11th centuries.",
+   "rel": {
+    "period": [
+     "Medieval Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Byzantine Iconoclasm",
+   "aliases": [
+    "Iconoclasmul bizantin",
+    "Iconoclasm",
+    "Iconoclasm and Iconodulia",
+    "Disputa iconoclastă"
+   ],
+   "desc": "The dispute over the veneration of icons in the Byzantine Empire in the 8th and 9th centuries, ended by the restoration of icons in 843.",
+   "rel": {
+    "period": [
+     "Byzantine Art"
+    ]
+   },
+   "ref": {
+    "label": "The Met, Heilbrunn Timeline of Art History: Icons and Iconoclasm in Byzantium",
+    "url": "https://www.metmuseum.org/essays/icons-and-iconoclasm-in-byzantium"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Palaiologan Art",
+   "aliases": [
+    "Arta paleologă",
+    "Renașterea paleologă",
+    "Palaiologan Renaissance",
+    "Late Byzantine Art",
+    "Arta bizantină târzie"
+   ],
+   "desc": "The art of the last Byzantine dynasty (1261–1453), notable for expressive wall painting and mosaics.",
+   "rel": {
+    "period": [
+     "Byzantine Art"
+    ]
+   },
+   "ref": {
+    "label": "The Met, Heilbrunn Timeline of Art History: Frescoes and Wall Painting in Late Byzantine Art",
+    "url": "https://www.metmuseum.org/essays/frescoes-and-wall-painting-in-late-byzantine-art"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Cretan School",
+   "aliases": [
+    "Școala cretană",
+    "Cretan Icon Painting"
+   ],
+   "desc": "The workshops of icon painters of Venetian Crete in the 15th–17th centuries, which joined Byzantine and Italian traditions; the school in which El Greco was trained.",
+   "rel": {
+    "period": [
+     "Post-Byzantine Art",
+     "Renaissance Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Painted Churches of Moldavia",
+   "aliases": [
+    "Biserici pictate din Moldova",
+    "Mănăstirile pictate din Bucovina",
+    "Moldavian Painted Churches",
+    "Painted Monasteries of Bucovina",
+    "Biserici cu pictură exterioară"
+   ],
+   "desc": "The group of churches of northern Moldavia, built from the late 15th to the late 16th century, with frescoes covering their outer walls; inscribed on the UNESCO World Heritage List in 1993.",
+   "rel": {
+    "period": [
+     "Post-Byzantine Art"
+    ]
+   },
+   "ref": {
+    "label": "UNESCO World Heritage Centre: Churches of Moldavia",
+    "url": "https://whc.unesco.org/en/list/598/"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Brâncovenesc Style",
+   "aliases": [
+    "Stilul brâncovenesc",
+    "Brâncovenesc Art",
+    "Arta brâncovenească",
+    "Brancovan Style",
+    "Stil brâncovenesc"
+   ],
+   "desc": "The style of architecture, sculpture and decoration of Wallachia in the late 17th and early 18th centuries, named after Prince Constantin Brâncoveanu; it combines Byzantine, Renaissance, Baroque and Ottoman elements.",
+   "rel": {
+    "period": [
+     "Post-Byzantine Art",
+     "Art from Baroque to Neoclassicism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Early Renaissance",
+   "aliases": [
+    "Renașterea timpurie",
+    "Quattrocento"
+   ],
+   "desc": "The first phase of the Italian Renaissance, in the 15th century, centred on Florence.",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "High Renaissance",
+   "aliases": [
+    "Înalta Renaștere",
+    "Renașterea târzie",
+    "Cinquecento"
+   ],
+   "desc": "The phase of the Italian Renaissance, c. 1490–1527, represented by Leonardo, Michelangelo and Raphael.",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Northern Renaissance",
+   "aliases": [
+    "Renașterea nordică",
+    "Renașterea din Europa de Nord",
+    "Early Netherlandish Painting",
+    "Pictura flamandă timpurie"
+   ],
+   "desc": "The art of the Renaissance north of the Alps: Flanders, the Netherlands, Germany and France.",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Mannerism",
+   "aliases": [
+    "Manierism",
+    "Manierismul",
+    "Mannerist"
+   ],
+   "desc": "The style of the later 16th century that followed the High Renaissance, with elongated figures, complex compositions and artificial colour.",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Mannerist",
+    "url": "https://www.tate.org.uk/art/art-terms/m/mannerist"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Renaissance Humanism",
+   "aliases": [
+    "Umanismul renascentist",
+    "Humanismul renascentist"
+   ],
+   "desc": "The Renaissance revival of classical learning, which gave artists the models, subjects and the new status of the educated author.",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Baroque",
+   "aliases": [
+    "Baroc",
+    "Barocul",
+    "Arta barocă"
+   ],
+   "desc": "The dramatic, ornate style of the 17th and early 18th centuries, associated with the Catholic Church, absolutist courts and the theatre of light and movement.",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Baroque",
+    "url": "https://www.tate.org.uk/art/art-terms/b/baroque"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Dutch Golden Age",
+   "aliases": [
+    "Epoca de aur olandeză",
+    "Dutch Golden Age Painting",
+    "Pictura olandeză"
+   ],
+   "desc": "The art of the Dutch Republic in the 17th century: portraits, landscapes, still lifes and genre scenes for a middle-class market.",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Rococo",
+   "aliases": [
+    "Rococo",
+    "Rocaille",
+    "Stilul rococo"
+   ],
+   "desc": "The light, ornamental style of the 18th century that developed from the Baroque in France.",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Rococo",
+    "url": "https://www.tate.org.uk/art/art-terms/r/rococo"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neoclassicism",
+   "aliases": [
+    "Neoclasicism",
+    "Neoclasicismul",
+    "Neoclassical Art"
+   ],
+   "desc": "The style of the later 18th and early 19th centuries that returned to the forms of Greek and Roman antiquity.",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism",
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Neoclassicism",
+    "url": "https://www.tate.org.uk/art/art-terms/n/neoclassicism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Classicism",
+   "aliases": [
+    "Clasicism",
+    "Clasicismul",
+    "Classical Tradition"
+   ],
+   "desc": "The tradition of art that takes the forms and values of Greek and Roman antiquity as its model.",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism",
+     "Nineteenth-Century Art",
+     "Renaissance Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Classicism",
+    "url": "https://www.tate.org.uk/art/art-terms/c/classicism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Romanticism",
+   "aliases": [
+    "Romantism",
+    "Romantismul",
+    "Romantic Art"
+   ],
+   "desc": "The movement of the late 18th and 19th centuries that valued feeling, imagination, nature and the individual.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Nazarenes",
+   "aliases": [
+    "Nazarenii",
+    "Nazarene Movement"
+   ],
+   "desc": "A group of German painters, active in Rome from 1810, who wished to renew religious art through the models of the early Renaissance.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Nazarenes",
+    "url": "https://www.tate.org.uk/art/art-terms/n/nazarenes"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Pre-Raphaelites",
+   "aliases": [
+    "Prerafaeliții",
+    "Pre-Raphaelite Brotherhood",
+    "Pre-Raphaelite"
+   ],
+   "desc": "The British painters, active from 1848, who sought to restore the detail and sincerity they saw in art before Raphael.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Realism (Art)",
+   "aliases": [
+    "Realism",
+    "Realismul",
+    "Realism în artă"
+   ],
+   "desc": "The mid-19th-century movement that painted ordinary subjects and contemporary life with directness; associated with Gustave Courbet.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Realism",
+    "url": "https://www.tate.org.uk/art/art-terms/r/realism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Naturalism (Art)",
+   "aliases": [
+    "Naturalism",
+    "Naturalism în artă",
+    "Naturalismul"
+   ],
+   "desc": "The faithful representation of nature and the natural world in art.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Naturalism",
+    "url": "https://www.tate.org.uk/art/art-terms/n/naturalism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Barbizon School",
+   "aliases": [
+    "Școala de la Barbizon",
+    "Barbizon"
+   ],
+   "desc": "French landscape painters who worked from the 1830s around the village of Barbizon, near the forest of Fontainebleau, and painted directly from nature.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Academic Art",
+   "aliases": [
+    "Arta academică",
+    "Academism",
+    "Academicism",
+    "Arta oficială"
+   ],
+   "desc": "The art practised and taught in the art academies, based on drawing, the antique and the hierarchy of genres.",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism",
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Academy",
+    "url": "https://www.tate.org.uk/art/art-terms/a/academy"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Impressionism",
+   "aliases": [
+    "Impresionism",
+    "Impresionismul"
+   ],
+   "desc": "The French movement of the 1870s and 1880s that painted the fleeting effects of light, often outdoors; named after a work by Monet exhibited in 1874.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Impressionism",
+    "url": "https://www.tate.org.uk/art/art-terms/i/impressionism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neo-Impressionism",
+   "aliases": [
+    "Neoimpresionism",
+    "Pointillism",
+    "Pointilism",
+    "Divizionism"
+   ],
+   "desc": "The movement led by Georges Seurat and Paul Signac in the 1880s, which painted with small dots of pure colour on the basis of scientific colour theory.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Neo-impressionism",
+    "url": "https://www.tate.org.uk/art/art-terms/n/neo-impressionism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Post-Impressionism",
+   "aliases": [
+    "Postimpresionism",
+    "Postimpresionismul"
+   ],
+   "desc": "The term for the varied developments of painting after Impressionism, from about 1886, in the work of Cézanne, Van Gogh and Gauguin.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Post-impressionism",
+    "url": "https://www.tate.org.uk/art/art-terms/p/post-impressionism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Symbolism",
+   "aliases": [
+    "Simbolism",
+    "Simbolismul",
+    "Simbolismul în artă"
+   ],
+   "desc": "The movement of the late 19th century in which painters and poets turned from description to dream, myth and the inner world.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Art Nouveau",
+   "aliases": [
+    "Art nouveau",
+    "Secession Style",
+    "Jugendstil",
+    "Stilul 1900",
+    "Modern Style"
+   ],
+   "desc": "The decorative style of c. 1890–1910 with flowing, plant-like lines in architecture, graphic art and design.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Art nouveau",
+    "url": "https://www.tate.org.uk/art/art-terms/a/art-nouveau"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Secession",
+   "aliases": [
+    "Secesiune",
+    "Secesiunea",
+    "Vienna Secession"
+   ],
+   "desc": "The movements of artists who broke away from the official art academies in the 1890s, notably in Munich, Vienna and Berlin.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Secession",
+    "url": "https://www.tate.org.uk/art/art-terms/s/secession"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Arts and Crafts",
+   "aliases": [
+    "Arts and Crafts Movement",
+    "Mișcarea Arts and Crafts"
+   ],
+   "desc": "The British movement, from the 1880s, that defended handcraft, honest materials and the unity of art and design against industrial production; its leading figure was William Morris.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Arts and Crafts",
+    "url": "https://www.tate.org.uk/art/art-terms/a/arts-and-crafts"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Aesthetic Movement",
+   "aliases": [
+    "Mișcarea estetistă",
+    "Aestheticism",
+    "Estetismul"
+   ],
+   "desc": "The late 19th-century movement for which art need serve no moral or social purpose and should be valued for its beauty.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Aesthetic movement",
+    "url": "https://www.tate.org.uk/art/art-terms/a/aesthetic-movement"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Orientalism (Art)",
+   "aliases": [
+    "Orientalism",
+    "Orientalismul în artă",
+    "Orientalist Painting"
+   ],
+   "desc": "The 19th-century European depiction of the Middle East and North Africa, now studied critically for its colonial context.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Japonisme",
+   "aliases": [
+    "Japonism",
+    "Japonismul"
+   ],
+   "desc": "The influence of Japanese art, particularly the woodblock print, on European art in the second half of the 19th century.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Japonisme",
+    "url": "https://www.tate.org.uk/art/art-terms/j/japonisme"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neo-Romanian Style",
+   "aliases": [
+    "Stilul neoromânesc",
+    "Neoromânesc",
+    "Romanian Revival",
+    "Neo-Romanian Architecture"
+   ],
+   "desc": "The Romanian architectural style, developed from the 1880s by Ion Mincu and others, which revived forms of Romanian traditional building, in particular the Brâncovenesc style.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Tinerimea Artistică",
+   "aliases": [
+    "Societatea Tinerimea Artistică",
+    "Artistic Youth Society"
+   ],
+   "desc": "A Romanian society of artists founded in Bucharest in 1901, which organised exhibitions for modern Romanian art.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Fauvism",
+   "aliases": [
+    "Fovism",
+    "Fovismul",
+    "Les Fauves"
+   ],
+   "desc": "The movement of painters, among them Matisse and Derain, who from 1905 used strong, non-naturalistic colour.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Fauvism",
+    "url": "https://www.tate.org.uk/art/art-terms/f/fauvism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Expressionism",
+   "aliases": [
+    "Expresionism",
+    "Expresionismul"
+   ],
+   "desc": "The early 20th-century movements, above all in Germany, in which distortion and intense colour express inner feeling.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Expressionism",
+    "url": "https://www.tate.org.uk/art/art-terms/e/expressionism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Die Brücke",
+   "aliases": [
+    "Die Brücke",
+    "The Bridge",
+    "Podul"
+   ],
+   "desc": "A group of German Expressionist painters founded in Dresden in 1905, among them Ernst Ludwig Kirchner.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Der Blaue Reiter",
+   "aliases": [
+    "Călărețul albastru",
+    "The Blue Rider",
+    "Blue Rider"
+   ],
+   "desc": "A group of artists in Munich, formed around Wassily Kandinsky and Franz Marc in 1911.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Cubism",
+   "aliases": [
+    "Cubism",
+    "Cubismul"
+   ],
+   "desc": "The movement created around 1907–08 by Pablo Picasso and Georges Braque, in which objects are shown from several viewpoints at once and broken into geometric planes.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Cubism",
+    "url": "https://www.tate.org.uk/art/art-terms/c/cubism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Futurism",
+   "aliases": [
+    "Futurism",
+    "Futurismul"
+   ],
+   "desc": "The Italian movement launched in 1909 by Filippo Tommaso Marinetti, which celebrated speed, technology and modern life.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Suprematism",
+   "aliases": [
+    "Suprematism",
+    "Suprematismul"
+   ],
+   "desc": "The abstract style of Kazimir Malevich, from 1913, based on basic geometric forms.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Suprematism",
+    "url": "https://www.tate.org.uk/art/art-terms/s/suprematism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Constructivism",
+   "aliases": [
+    "Constructivism",
+    "Constructivismul"
+   ],
+   "desc": "The austere abstract art founded in Russia around 1915 by Vladimir Tatlin and Alexander Rodchenko, which saw art as a construction for social use.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Constructivism",
+    "url": "https://www.tate.org.uk/art/art-terms/c/constructivism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "De Stijl",
+   "aliases": [
+    "De Stijl",
+    "Neoplasticism",
+    "Neoplasticism (De Stijl)",
+    "Neoplasticismul"
+   ],
+   "desc": "The Dutch movement, founded in 1917, which built art from straight lines, right angles and primary colours.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: De Stijl",
+    "url": "https://www.tate.org.uk/art/art-terms/d/de-stijl"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Dada",
+   "aliases": [
+    "Dada",
+    "Dadaism",
+    "Dadaismul"
+   ],
+   "desc": "The anti-art movement begun in Zurich in 1916 as a protest against war and the values that produced it.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Dada",
+    "url": "https://www.tate.org.uk/art/art-terms/d/dada"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Surrealism",
+   "aliases": [
+    "Suprarealism",
+    "Suprarealismul",
+    "Surrealism"
+   ],
+   "desc": "The movement launched in Paris in 1924 by André Breton, which drew on the unconscious, dream and chance.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Metaphysical Painting",
+   "aliases": [
+    "Pictura metafizică",
+    "Pittura Metafisica",
+    "Metafizică"
+   ],
+   "desc": "The Italian painting of Giorgio de Chirico and others from c. 1910, with empty piazzas and enigmatic objects.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Pittura Metafisica",
+    "url": "https://www.tate.org.uk/art/art-terms/p/pittura-metafisica"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Bauhaus",
+   "aliases": [
+    "Bauhaus",
+    "Școala Bauhaus"
+   ],
+   "desc": "The German school of art, design and architecture founded by Walter Gropius in 1919 and closed in 1933, which united craft and industrial production.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Art Deco",
+   "aliases": [
+    "Art deco",
+    "Stilul Art Deco"
+   ],
+   "desc": "The decorative style of the 1920s and 1930s, with geometric, streamlined forms.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Art deco",
+    "url": "https://www.tate.org.uk/art/art-terms/a/art-deco"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "New Objectivity",
+   "aliases": [
+    "Noua Obiectivitate",
+    "Neue Sachlichkeit"
+   ],
+   "desc": "The German movement of the 1920s that painted the world in a cool, sober and realistic way.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Neue Sachlichkeit",
+    "url": "https://www.tate.org.uk/art/art-terms/n/neue-sachlichkeit"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Socialist Realism",
+   "aliases": [
+    "Realism socialist",
+    "Realismul socialist"
+   ],
+   "desc": "The official art doctrine of the Soviet Union from the 1930s, adopted after 1945 in Romania and other states of the Eastern Bloc, that required art to depict and promote socialist society.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Socialist realism",
+    "url": "https://www.tate.org.uk/art/art-terms/s/socialist-realism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Contimporanul",
+   "aliases": [
+    "Grupul Contimporanul",
+    "Contimporanul",
+    "Romanian Avant-Garde",
+    "Avangarda românească",
+    "Avangarda românească interbelică"
+   ],
+   "desc": "The Romanian avant-garde review and group founded in 1922 by Ion Vinea and Marcel Janco, which brought Constructivism, Cubism and other European movements to Romanian art.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Modernism",
+   "aliases": [
+    "Modernism",
+    "Modernismul"
+   ],
+   "desc": "The broad movement of the late 19th and 20th centuries that broke with traditional forms and sought new ways of seeing.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Modernism",
+    "url": "https://www.tate.org.uk/art/art-terms/m/modernism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Abstract Expressionism",
+   "aliases": [
+    "Expresionism abstract",
+    "Expresionismul abstract",
+    "Action Painting"
+   ],
+   "desc": "The American painting of the 1940s and 1950s, centred in New York, which stressed large scale, gesture and emotion.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Abstract expressionism",
+    "url": "https://www.tate.org.uk/art/art-terms/a/abstract-expressionism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Colour Field Painting",
+   "aliases": [
+    "Color field painting",
+    "Pictura de câmp cromatic",
+    "Colour Field"
+   ],
+   "desc": "The painting of large areas of flat colour, practised in the USA in the 1950s and 1960s.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Colour field painting",
+    "url": "https://www.tate.org.uk/art/art-terms/c/colour-field-painting"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Art Informel",
+   "aliases": [
+    "Art informel",
+    "Tachisme",
+    "Informel"
+   ],
+   "desc": "The European counterpart of Abstract Expressionism in the 1940s and 1950s: a spontaneous, gestural painting without form.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Art informel",
+    "url": "https://www.tate.org.uk/art/art-terms/a/art-informel"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "CoBrA",
+   "aliases": [
+    "CoBrA",
+    "Grupul CoBrA"
+   ],
+   "desc": "An association of artists from Copenhagen, Brussels and Amsterdam, founded in 1948.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: CoBrA",
+    "url": "https://www.tate.org.uk/art/art-terms/c/cobra"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Pop Art",
+   "aliases": [
+    "Pop art",
+    "Arta pop"
+   ],
+   "desc": "The movement of the 1950s and 1960s that took its imagery from advertising, comics and mass culture.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Op Art",
+   "aliases": [
+    "Op art",
+    "Optical Art",
+    "Arta optică"
+   ],
+   "desc": "Abstract art of the 1960s which uses optical illusion and patterns that seem to vibrate.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Kinetic Art",
+   "aliases": [
+    "Artă cinetică",
+    "Arta cinetică",
+    "Cinetism"
+   ],
+   "desc": "Art that moves or creates an illusion of movement.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Minimalism",
+   "aliases": [
+    "Minimalism",
+    "Minimalismul",
+    "Minimal Art"
+   ],
+   "desc": "The abstract art of the 1960s in the USA, which reduced work to simple geometric forms and industrial materials.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Minimalism",
+    "url": "https://www.tate.org.uk/art/art-terms/m/minimalism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Conceptual Art",
+   "aliases": [
+    "Artă conceptuală",
+    "Arta conceptuală",
+    "Conceptualism"
+   ],
+   "desc": "Art in which the idea is more important than the finished object; it emerged in the 1960s.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Conceptual art",
+    "url": "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Arte Povera",
+   "aliases": [
+    "Arte povera",
+    "Arta săracă"
+   ],
+   "desc": "The Italian movement of the late 1960s that used humble, everyday materials.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Arte povera",
+    "url": "https://www.tate.org.uk/art/art-terms/a/arte-povera"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Fluxus",
+   "aliases": [
+    "Fluxus"
+   ],
+   "desc": "The international network of artists, composers and poets of the 1960s who joined art and life through events and performance.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neo-Dada",
+   "aliases": [
+    "Neo-dada",
+    "Neodadaism"
+   ],
+   "desc": "The art of the 1950s and 1960s that revived Dada's use of everyday objects.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Neo-dada",
+    "url": "https://www.tate.org.uk/art/art-terms/n/neo-dada"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Photorealism",
+   "aliases": [
+    "Fotorealism",
+    "Hiperrealism",
+    "Hyperrealism",
+    "Superrealism"
+   ],
+   "desc": "Painting of the late 1960s and 1970s that reproduces photographs in minute detail.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Photorealism",
+    "url": "https://www.tate.org.uk/art/art-terms/p/photorealism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Situationist International",
+   "aliases": [
+    "Internaționala Situaționistă",
+    "Situationism",
+    "Situaționism"
+   ],
+   "desc": "The group of artists and theorists, founded in 1957, who criticised consumer society and the spectacle.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Situationist International",
+    "url": "https://www.tate.org.uk/art/art-terms/s/situationist-international"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Concrete Art",
+   "aliases": [
+    "Artă concretă",
+    "Arta concretă"
+   ],
+   "desc": "Abstract art that does not derive from nature but is constructed from pure elements.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Concrete art",
+    "url": "https://www.tate.org.uk/art/art-terms/c/concrete-art"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Naïve Art",
+   "aliases": [
+    "Artă naivă",
+    "Arta naivă",
+    "Naive Art"
+   ],
+   "desc": "Art made by painters without formal training, valued for its freshness and directness.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Naïve art",
+    "url": "https://www.tate.org.uk/art/art-terms/n/naive-art"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Art Brut",
+   "aliases": [
+    "Art brut",
+    "Outsider Art",
+    "Arta brută"
+   ],
+   "desc": "The term coined by Jean Dubuffet in 1945 for art made outside the institutions of art by self-taught makers.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Art brut",
+    "url": "https://www.tate.org.uk/art/art-terms/a/art-brut"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Primitivism",
+   "aliases": [
+    "Primitivism",
+    "Primitivismul"
+   ],
+   "desc": "The interest of modern artists in the art of non-European and tribal societies and in early art.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Magic Realism",
+   "aliases": [
+    "Realism magic",
+    "Magic Realism (Art)"
+   ],
+   "desc": "A style of precise realism with strange or dreamlike content in the art of the 1920s.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Magic realism",
+    "url": "https://www.tate.org.uk/art/art-terms/m/magic-realism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "International Style",
+   "aliases": [
+    "Stilul internațional",
+    "Stilul internațional în arhitectură"
+   ],
+   "desc": "The architecture of the 1920s–1960s that favoured plain surfaces, steel, glass and concrete without ornament.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Brutalism",
+   "aliases": [
+    "Brutalism",
+    "Brutalismul"
+   ],
+   "desc": "The architecture of the 1950s–1970s characterised by raw concrete and massive forms.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neo-Expressionism",
+   "aliases": [
+    "Neoexpresionism",
+    "Neoexpresionismul"
+   ],
+   "desc": "The return of intense, figurative painting in the late 1970s and 1980s.",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Neo-expressionism",
+    "url": "https://www.tate.org.uk/art/art-terms/n/neo-expressionism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Transavanguardia",
+   "aliases": [
+    "Transavanguardia",
+    "Trans-avant-garde"
+   ],
+   "desc": "The Italian painting movement of the late 1970s and 1980s, named by Achille Bonito Oliva, which returned to figuration and myth.",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Transavanguardia",
+    "url": "https://www.tate.org.uk/art/art-terms/t/transavanguardia"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Postmodernism",
+   "aliases": [
+    "Postmodernism",
+    "Postmodernismul",
+    "Postmodern Art"
+   ],
+   "desc": "The cultural movement, from the 1970s onward, that questions the unity, progress and originality claimed by modernism.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Postmodernism",
+    "url": "https://www.tate.org.uk/art/art-terms/p/postmodernism"
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Feminist Art",
+   "aliases": [
+    "Artă feministă",
+    "Arta feministă",
+    "Feminist Art Movement"
+   ],
+   "desc": "Art made from the 1960s and 1970s to question the place of women in art and in society.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Institutional Critique",
+   "aliases": [
+    "Critică instituțională",
+    "Critica instituțională"
+   ],
+   "desc": "Art that examines the institutions of art, such as museums, galleries and the market.",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Critical Theory",
+   "aliases": [
+    "Teorie critică",
+    "Teoria critică",
+    "Frankfurt School"
+   ],
+   "desc": "The tradition of social and cultural thought of the Frankfurt School, whose analyses of mass culture and of art have influenced art theory.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Structuralism",
+   "aliases": [
+    "Structuralism",
+    "Structuralismul"
+   ],
+   "desc": "The method of analysing cultural phenomena as systems of signs and relations, which gave art theory semiotics.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Post-Structuralism",
+   "aliases": [
+    "Poststructuralism",
+    "Poststructuralismul"
+   ],
+   "desc": "The critical movement that followed Structuralism and questioned fixed meaning and authorship.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Iconography",
+   "aliases": [
+    "Iconografie",
+    "Iconografia",
+    "Iconography (Method)",
+    "Iconographic Method"
+   ],
+   "desc": "The identification and description of the subjects, symbols and attributes in works of art; the first level of the interpretation set out by Panofsky.",
+   "rel": {},
+   "ref": {
+    "label": "Tate Art Terms: Iconography",
+    "url": "https://www.tate.org.uk/art/art-terms/i/iconography"
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Iconology",
+   "aliases": [
+    "Iconologie",
+    "Iconologia"
+   ],
+   "desc": "The interpretation of the deeper cultural meaning of images, as developed by Aby Warburg and Erwin Panofsky.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Formalism (Aesthetics)",
+   "aliases": [
+    "Formalism",
+    "Formalismul",
+    "Formal Analysis",
+    "Analiză formală"
+   ],
+   "desc": "The view that the value of a work of art lies in its form (line, colour, composition) and not in its subject or context.",
+   "rel": {
+    "subfield": [
+     "Philosophy of Art",
+     "Methodology of Art History"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Formalism",
+    "url": "https://www.tate.org.uk/art/art-terms/f/formalism"
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Institutional Theory of Art",
+   "aliases": [
+    "Teoria instituțională a artei",
+    "Institutional Theory"
+   ],
+   "desc": "The view that a work is art because of its place within the institutions and conventions of the art world.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Stylistic Analysis",
+   "aliases": [
+    "Analiză stilistică",
+    "Principles of Art History",
+    "Wölfflin's Basic Concepts",
+    "Conceptele fundamentale ale istoriei artei"
+   ],
+   "desc": "The analysis of works by their formal qualities and the grouping of them by style; Wölfflin's five pairs (linear and painterly, plane and recession, closed and open form, multiplicity and unity, clearness and unclearness) are its classic model.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Connoisseurship",
+   "aliases": [
+    "Connoisseurship",
+    "Expertiză artistică",
+    "Cunoașterea artei",
+    "Arta cunoscătorului"
+   ],
+   "desc": "The method of judging authorship, date and quality of works through close visual familiarity.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Morellian Method",
+   "aliases": [
+    "Metoda lui Morelli",
+    "Metoda morelliană",
+    "Morelli's Method"
+   ],
+   "desc": "The method of attributing paintings by the small, habitual details of an artist's hand, such as ears and hands, introduced by Giovanni Morelli.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Kunstwollen",
+   "aliases": [
+    "Kunstwollen",
+    "Voința artistică",
+    "Artistic Volition"
+   ],
+   "desc": "Alois Riegl's term for the underlying artistic will of an age or culture, which explains changes of style without reducing them to skill or materials.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Geistesgeschichte",
+   "aliases": [
+    "Istoria spiritului",
+    "Art History as History of Spirit",
+    "Kunstgeschichte als Geistesgeschichte"
+   ],
+   "desc": "The approach that reads art as an expression of the spirit of an age.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Social History of Art",
+   "aliases": [
+    "Istoria socială a artei",
+    "Sociologia artei",
+    "Sociology of Art"
+   ],
+   "desc": "The study of art in its social, economic and political context, including patrons, markets and class.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Marxist Art History",
+   "aliases": [
+    "Istoria artei marxistă",
+    "Marxist Art Criticism",
+    "Marxist Aesthetics"
+   ],
+   "desc": "The approach that explains art through the economic and class relations of its time.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Semiotics of Art",
+   "aliases": [
+    "Semiotica artei",
+    "Semiotics",
+    "Semiotică",
+    "Art as Sign"
+   ],
+   "desc": "The study of images and works of art as systems of signs.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Psychoanalytic Approaches to Art",
+   "aliases": [
+    "Abordări psihanalitice ale artei",
+    "Psychoanalysis and Art",
+    "Psihanaliză și artă",
+    "Psychoanalytic Art History"
+   ],
+   "desc": "The interpretation of art and artists through psychoanalysis, from Freud's essays on Leonardo and Michelangelo onward.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Feminist Art History",
+   "aliases": [
+    "Istoria artei feministă",
+    "Feminist Art Criticism",
+    "Feminism and Art History"
+   ],
+   "desc": "The approach that questions why women artists have been excluded from the canon and how images represent gender.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Postcolonial Art History",
+   "aliases": [
+    "Istoria artei postcolonială",
+    "Postcolonial Theory and Art",
+    "Decolonising Art History"
+   ],
+   "desc": "The approach that studies art in relation to empire, colonialism and the non-Western world.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Gestalt Psychology of Art",
+   "aliases": [
+    "Psihologia formei în artă",
+    "Art and Visual Perception",
+    "Perceptual Psychology of Art"
+   ],
+   "desc": "The study of how the viewer organises visual form, as set out by Rudolf Arnheim in Art and Visual Perception (1954).",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Psychology of Pictorial Representation",
+   "aliases": [
+    "Psihologia reprezentării picturale",
+    "Art and Illusion"
+   ],
+   "desc": "The study of how pictures create illusions and why styles of depiction change, set out by E. H. Gombrich in Art and Illusion (1960).",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Mimesis",
+   "aliases": [
+    "Mimesis",
+    "Imitation",
+    "Imitație",
+    "Mimesis în artă",
+    "Teoria imitației"
+   ],
+   "desc": "The doctrine, from Plato and Aristotle, that art imitates or represents nature or reality.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Expression Theory",
+   "aliases": [
+    "Teoria expresiei",
+    "Expressive Theory of Art",
+    "Teoria expresivă a artei"
+   ],
+   "desc": "The view that the essence of art is the expression of the feeling of the artist.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Art for Art's Sake",
+   "aliases": [
+    "Arta pentru artă",
+    "L'art pour l'art",
+    "Autonomy of Art"
+   ],
+   "desc": "The doctrine that art is autonomous and need serve no moral, political or practical end.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Medium Specificity",
+   "aliases": [
+    "Specificitatea mediului",
+    "Medium Specificity (Greenberg)",
+    "Modernist Painting"
+   ],
+   "desc": "The modernist view, argued by Clement Greenberg, that each art should concentrate on what is unique to its medium, such as the flatness of painting.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Culture Industry",
+   "aliases": [
+    "Industria culturală",
+    "Industrie culturală"
+   ],
+   "desc": "Adorno and Horkheimer's critique of mass culture as a standardised product of capitalism.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Theory of the Avant-Garde",
+   "aliases": [
+    "Teoria avangardei",
+    "Avant-Garde Theory"
+   ],
+   "desc": "The theory, set out by Peter Bürger in 1974, that the historical avant-garde attacked the institution of art itself.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Relational Aesthetics",
+   "aliases": [
+    "Estetica relațională",
+    "Relational Art"
+   ],
+   "desc": "The term of Nicolas Bourriaud for art that takes human relations and their social context as its subject.",
+   "rel": {},
+   "ref": {
+    "label": "Tate Art Terms: Relational aesthetics",
+    "url": "https://www.tate.org.uk/art/art-terms/r/relational-aesthetics"
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "New Art History",
+   "aliases": [
+    "Noua istorie a artei",
+    "New Art History (1970s)"
+   ],
+   "desc": "The movement from the 1970s that widened art history through social, feminist, Marxist and semiotic approaches.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Bildwissenschaft",
+   "aliases": [
+    "Științe ale imaginii",
+    "Image Science",
+    "Iconic Turn",
+    "Pictorial Turn",
+    "Pictorial Turn (Mitchell)"
+   ],
+   "desc": "The study of images as such, associated with Gottfried Boehm's iconic turn and W. J. T. Mitchell's pictorial turn.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Society of the Spectacle",
+   "aliases": [
+    "Societatea spectacolului",
+    "Spectacle",
+    "Spectacolul"
+   ],
+   "desc": "Guy Debord's analysis (1967) of modern society as one in which social relations are mediated by images.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Reception Theory",
+   "aliases": [
+    "Teoria receptării",
+    "Reception Aesthetics",
+    "Estetica receptării"
+   ],
+   "desc": "The study of how works are received and understood by their audiences across time.",
+   "rel": {}
+  },
+  {
+   "cat": "theories",
+   "name": "Technical Art History",
+   "aliases": [
+    "Istoria artei tehnică",
+    "Technical Study of Art"
+   ],
+   "desc": "The study of the making of works of art through scientific examination and historical sources.",
+   "rel": {}
+  },
+  {
+   "cat": "concepts",
+   "name": "Composition",
+   "aliases": [
+    "Compoziție",
+    "Compoziția"
+   ],
+   "desc": "The arrangement of the elements of a work within the picture or the space.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Composition",
+    "url": "https://www.tate.org.uk/art/art-terms/c/composition"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Perspective",
+   "aliases": [
+    "Perspectivă",
+    "Linear Perspective",
+    "Perspectiva liniară"
+   ],
+   "desc": "The system of representing three-dimensional space on a flat surface, developed in Renaissance Florence.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Perspective",
+    "url": "https://www.tate.org.uk/art/art-terms/p/perspective"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Vanishing Point",
+   "aliases": [
+    "Punct de fugă",
+    "Punctul de fugă"
+   ],
+   "desc": "The point at which parallel lines meet in a perspective construction.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Vanishing point",
+    "url": "https://www.tate.org.uk/art/art-terms/v/vanishing-point"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Reverse Perspective",
+   "aliases": [
+    "Perspectivă inversă",
+    "Perspectiva inversă",
+    "Inverse Perspective"
+   ],
+   "desc": "A system of spatial representation in icons and Byzantine art in which lines diverge toward the viewer; its interpretation was a subject of study for Pavel Florensky.",
+   "rel": {
+    "subfield": [
+     "Icon Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Aerial Perspective",
+   "aliases": [
+    "Perspectivă aeriană",
+    "Atmospheric Perspective"
+   ],
+   "desc": "The rendering of depth by weakening contrast and colour in distant forms.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Foreshortening",
+   "aliases": [
+    "Scurtare",
+    "Scurtarea"
+   ],
+   "desc": "The reduction of a form in depth to give the illusion of its recession.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Chiaroscuro",
+   "aliases": [
+    "Clarobscur",
+    "Clarobscurul"
+   ],
+   "desc": "The use of strong contrasts of light and dark to model form.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Chiaroscuro",
+    "url": "https://www.tate.org.uk/art/art-terms/c/chiaroscuro"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sfumato",
+   "aliases": [
+    "Sfumato"
+   ],
+   "desc": "The soft blending of tones without lines or sharp edges, associated with Leonardo da Vinci.",
+   "rel": {
+    "subfield": [
+     "Oil Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Tenebrism",
+   "aliases": [
+    "Tenebrism",
+    "Tenebrismul"
+   ],
+   "desc": "A style of painting with strong contrasts of dark and light, with figures emerging from shadow.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Contrapposto",
+   "aliases": [
+    "Contrapposto",
+    "Contraposto"
+   ],
+   "desc": "The pose in which the weight of a standing figure is on one leg, so that shoulders and hips tilt in opposite directions.",
+   "rel": {
+    "subfield": [
+     "Stone Carving"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Impasto",
+   "aliases": [
+    "Impasto",
+    "Pastă groasă"
+   ],
+   "desc": "Paint applied thickly so that brushstrokes remain visible.",
+   "rel": {
+    "subfield": [
+     "Oil Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Impasto",
+    "url": "https://www.tate.org.uk/art/art-terms/i/impasto"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Glazing",
+   "aliases": [
+    "Lazură",
+    "Lazurare",
+    "Glaze"
+   ],
+   "desc": "The application of thin transparent layers of oil paint over a dried layer.",
+   "rel": {
+    "subfield": [
+     "Oil Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Colour Theory",
+   "aliases": [
+    "Teoria culorii",
+    "Teoria culorilor",
+    "Color Theory",
+    "Coloristică"
+   ],
+   "desc": "The study of the relations of colours: hue, tone, saturation and the effects of contrast and harmony.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Complementary Colours",
+   "aliases": [
+    "Culori complementare",
+    "Complementary Colors"
+   ],
+   "desc": "Colours opposite each other on the colour wheel, which intensify one another when placed side by side.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Complementary colours",
+    "url": "https://www.tate.org.uk/art/art-terms/c/complementary-colours"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Tone",
+   "aliases": [
+    "Ton",
+    "Valoare tonală",
+    "Tonal Value"
+   ],
+   "desc": "The lightness or darkness of a colour.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Tone",
+    "url": "https://www.tate.org.uk/art/art-terms/t/tone"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Palette",
+   "aliases": [
+    "Paletă",
+    "Paleta"
+   ],
+   "desc": "The range of colours used by a painter, and the board on which they are mixed.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Palette",
+    "url": "https://www.tate.org.uk/art/art-terms/p/palette"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Line",
+   "aliases": [
+    "Linie",
+    "Linia"
+   ],
+   "desc": "The mark of a moving point, the basic element of drawing.",
+   "rel": {
+    "subfield": [
+     "Drawing"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Form",
+   "aliases": [
+    "Formă",
+    "Forma",
+    "Volume",
+    "Volum"
+   ],
+   "desc": "The shape, mass and structure of an object in art.",
+   "rel": {
+    "subfield": [
+     "Easel Painting",
+     "Monumental Sculpture"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Space",
+   "aliases": [
+    "Spațiu",
+    "Spațiul",
+    "Pictorial Space",
+    "Spațiu pictural"
+   ],
+   "desc": "The sense of depth, volume and extension in a work, real or illusory.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Picture Plane",
+   "aliases": [
+    "Planul imaginii",
+    "Planul picturii"
+   ],
+   "desc": "The flat surface of a picture, taken as the plane on which the image is arranged.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Picture plane",
+    "url": "https://www.tate.org.uk/art/art-terms/p/picture-plane"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Proportion",
+   "aliases": [
+    "Proporție",
+    "Proporții",
+    "Canon of Proportions",
+    "Canonul proporțiilor"
+   ],
+   "desc": "The relation of the parts of a work to each other and to the whole, including the canon of the human figure.",
+   "rel": {
+    "subfield": [
+     "Easel Painting",
+     "Monumental Sculpture"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Painterly",
+   "aliases": [
+    "Pictural",
+    "Painterliness"
+   ],
+   "desc": "A way of painting in which forms are built from patches of colour and brushwork rather than lines; for Wölfflin the opposite of linear.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Painterly",
+    "url": "https://www.tate.org.uk/art/art-terms/p/painterly"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Plein Air",
+   "aliases": [
+    "Plein air",
+    "În aer liber",
+    "Pictură în aer liber"
+   ],
+   "desc": "Painting outdoors, directly from nature.",
+   "rel": {
+    "subfield": [
+     "Landscape"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Plein air",
+    "url": "https://www.tate.org.uk/art/art-terms/p/plein-air"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Trompe l'oeil",
+   "aliases": [
+    "Trompe-l'œil",
+    "Trompe l'œil",
+    "Iluzionism"
+   ],
+   "desc": "A painting that deceives the eye into thinking that the painted objects are real.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Trompe l'oeil",
+    "url": "https://www.tate.org.uk/art/art-terms/t/trompe-loeil"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Disegno",
+   "aliases": [
+    "Disegno",
+    "Disegno e colore"
+   ],
+   "desc": "The Italian term for drawing and design, regarded in the Renaissance as the intellectual basis of the visual arts; opposed to colore in the Florentine and Venetian debate.",
+   "rel": {
+    "subfield": [
+     "Drawing"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Paragone",
+   "aliases": [
+    "Paragone",
+    "Comparison of the Arts"
+   ],
+   "desc": "The Renaissance debate on the ranking of the arts, in particular painting and sculpture.",
+   "rel": {
+    "subfield": [
+     "Historiography of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ut Pictura Poesis",
+   "aliases": [
+    "Ut pictura poesis",
+    "Ca pictura, așa poezia"
+   ],
+   "desc": "The Horatian dictum 'as is painting, so is poetry', which was the basis of the comparison of the arts.",
+   "rel": {
+    "subfield": [
+     "Historiography of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ekphrasis",
+   "aliases": [
+    "Ecfraza",
+    "Ekphrasis",
+    "Ecfrază"
+   ],
+   "desc": "The verbal description of a work of visual art.",
+   "rel": {
+    "subfield": [
+     "Historiography of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Hierarchy of Genres",
+   "aliases": [
+    "Ierarhia genurilor",
+    "Hierarchy of Genres in Painting"
+   ],
+   "desc": "The academic ranking of painting genres, with history painting at the top and still life at the bottom.",
+   "rel": {
+    "subfield": [
+     "History Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Allegory",
+   "aliases": [
+    "Alegorie",
+    "Alegoria"
+   ],
+   "desc": "A work in which figures and objects stand for abstract ideas.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Allegory",
+    "url": "https://www.tate.org.uk/art/art-terms/a/allegory"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Narrative",
+   "aliases": [
+    "Narațiune",
+    "Narativ",
+    "Pictorial Narrative"
+   ],
+   "desc": "The telling of a story through images.",
+   "rel": {
+    "subfield": [
+     "History Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Narrative",
+    "url": "https://www.tate.org.uk/art/art-terms/n/narrative"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Symbol",
+   "aliases": [
+    "Simbol",
+    "Simbolul",
+    "Attribute",
+    "Atribut"
+   ],
+   "desc": "An image or object that stands for something beyond itself, such as the attributes of the saints.",
+   "rel": {
+    "subfield": [
+     "Religious Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Icon",
+   "aliases": [
+    "Icoană",
+    "Icoana",
+    "Sacred Image"
+   ],
+   "desc": "In Orthodox art a sacred image of Christ, the Virgin or a saint, painted according to a traditional model and venerated in worship.",
+   "rel": {
+    "subfield": [
+     "Icon Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Triptych",
+   "aliases": [
+    "Triptic",
+    "Tripticul"
+   ],
+   "desc": "A work in three parts, the outer two often hinged as wings, as in an altarpiece.",
+   "rel": {
+    "subfield": [
+     "Religious Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Triptych",
+    "url": "https://www.tate.org.uk/art/art-terms/t/triptych"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Iconostasis",
+   "aliases": [
+    "Iconostas",
+    "Iconostasul"
+   ],
+   "desc": "The screen decorated with icons that separates the nave from the sanctuary in an Orthodox church.",
+   "rel": {
+    "subfield": [
+     "Icon Painting",
+     "Ecclesiastical Architecture"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Tableau",
+   "aliases": [
+    "Tablou",
+    "Tabloul"
+   ],
+   "desc": "A painting, or the picture considered as a self-contained composition.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Tableau",
+    "url": "https://www.tate.org.uk/art/art-terms/t/tableau"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Panel",
+   "aliases": [
+    "Panou",
+    "Panel Painting",
+    "Pictură pe lemn"
+   ],
+   "desc": "A flat piece of wood used as a support for painting.",
+   "rel": {
+    "subfield": [
+     "Tempera Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Panel",
+    "url": "https://www.tate.org.uk/art/art-terms/p/panel"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Canvas",
+   "aliases": [
+    "Pânză",
+    "Pânză de in",
+    "Pânza"
+   ],
+   "desc": "The woven textile on which most oil paintings have been made since the 16th century.",
+   "rel": {
+    "subfield": [
+     "Oil Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Canvas",
+    "url": "https://www.tate.org.uk/art/art-terms/c/canvas"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Abstraction",
+   "aliases": [
+    "Abstracție",
+    "Abstractul",
+    "Abstract Art",
+    "Artă abstractă"
+   ],
+   "desc": "Art that does not aim to depict visual reality accurately.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Abstract art",
+    "url": "https://www.tate.org.uk/art/art-terms/a/abstract-art"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Figuration",
+   "aliases": [
+    "Figurativ",
+    "Reprezentare figurativă",
+    "Representational Art"
+   ],
+   "desc": "Art that depicts recognisable objects and figures.",
+   "rel": {
+    "subfield": [
+     "Easel Painting"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Collage",
+   "aliases": [
+    "Colaj",
+    "Colajul"
+   ],
+   "desc": "The technique of making an image by gluing paper and other materials to a surface.",
+   "rel": {
+    "subfield": [
+     "Easel Painting",
+     "Drawing"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Collage",
+    "url": "https://www.tate.org.uk/art/art-terms/c/collage"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Assemblage",
+   "aliases": [
+    "Asamblaj",
+    "Assemblage Art"
+   ],
+   "desc": "A work made by assembling found or manufactured objects.",
+   "rel": {
+    "subfield": [
+     "Installation Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Assemblage",
+    "url": "https://www.tate.org.uk/art/art-terms/a/assemblage"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Readymade",
+   "aliases": [
+    "Readymade",
+    "Obiect găsit",
+    "Found Object"
+   ],
+   "desc": "An ordinary manufactured object chosen and presented as art, as by Marcel Duchamp from 1913.",
+   "rel": {
+    "subfield": [
+     "Installation Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Readymade",
+    "url": "https://www.tate.org.uk/art/art-terms/r/readymade"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Appropriation",
+   "aliases": [
+    "Apropriere",
+    "Apropriere artistică"
+   ],
+   "desc": "The use of existing images or objects in new works.",
+   "rel": {
+    "subfield": [
+     "Art Theory"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Appropriation",
+    "url": "https://www.tate.org.uk/art/art-terms/a/appropriation"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Beauty",
+   "aliases": [
+    "Frumos",
+    "Frumosul",
+    "Frumusețe",
+    "Beauty (Art)"
+   ],
+   "desc": "The quality of pleasing the senses and the mind, long considered the central value of art.",
+   "rel": {
+    "subfield": [
+     "Philosophy of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "The Sublime",
+   "aliases": [
+    "Sublimul",
+    "Sublim",
+    "Sublime"
+   ],
+   "desc": "The quality of greatness, terror and awe that exceeds beauty, central to 18th-century aesthetics and Romantic painting.",
+   "rel": {
+    "subfield": [
+     "Philosophy of Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Sublime",
+    "url": "https://www.tate.org.uk/art/art-terms/s/sublime"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "The Picturesque",
+   "aliases": [
+    "Pitorescul",
+    "Pitoresc",
+    "Picturesque"
+   ],
+   "desc": "The 18th-century taste for irregular, rough and varied scenery that looks like a painting.",
+   "rel": {
+    "subfield": [
+     "Landscape"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Picturesque",
+    "url": "https://www.tate.org.uk/art/art-terms/p/picturesque"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Taste",
+   "aliases": [
+    "Gust",
+    "Gustul",
+    "Gust estetic"
+   ],
+   "desc": "The capacity to judge beauty and quality in art.",
+   "rel": {
+    "subfield": [
+     "Philosophy of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Kitsch",
+   "aliases": [
+    "Kitsch",
+    "Chitch"
+   ],
+   "desc": "Art of sentimental, mass-produced and imitative character, as criticised by Clement Greenberg and Hermann Broch.",
+   "rel": {
+    "subfield": [
+     "Art Theory"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Avant-Garde",
+   "aliases": [
+    "Avangardă",
+    "Avangarda",
+    "Avant-garde"
+   ],
+   "desc": "The artists and movements that break with tradition and experiment ahead of their time.",
+   "rel": {
+    "subfield": [
+     "Art Theory"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Aura",
+   "aliases": [
+    "Aură",
+    "Aura"
+   ],
+   "desc": "Walter Benjamin's term for the unique presence of a work of art in time and space, which he argued was lost through mechanical reproduction.",
+   "rel": {
+    "subfield": [
+     "Art Theory"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Aura",
+    "url": "https://www.tate.org.uk/art/art-terms/a/aura"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Mechanical Reproduction",
+   "aliases": [
+    "Reproductibilitate tehnică",
+    "Reproducerea mecanică",
+    "Age of Mechanical Reproduction"
+   ],
+   "desc": "Walter Benjamin's term (1935) for the reproduction of works through photography and film, which changes their status.",
+   "rel": {
+    "subfield": [
+     "Art Theory"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Authenticity (Art)",
+   "aliases": [
+    "Autenticitate",
+    "Autenticitatea operei",
+    "Authenticity",
+    "Autenticitatea artistică"
+   ],
+   "desc": "The quality of a work of being what it is claimed to be, by the stated artist, date and origin.",
+   "rel": {
+    "subfield": [
+     "Authentication of Artworks"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Authenticity",
+    "url": "https://www.tate.org.uk/art/art-terms/a/authenticity"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Originality",
+   "aliases": [
+    "Originalitate",
+    "Originalitatea"
+   ],
+   "desc": "The quality of a work that departs from precedent; a central value in modern art.",
+   "rel": {
+    "subfield": [
+     "Art Theory"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Genius",
+   "aliases": [
+    "Geniu",
+    "Geniul",
+    "Artistic Genius"
+   ],
+   "desc": "The idea of exceptional creative power, central to the Romantic image of the artist.",
+   "rel": {
+    "subfield": [
+     "Art Theory"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Canon",
+   "aliases": [
+    "Canon",
+    "Canonul artistic",
+    "Canonul"
+   ],
+   "desc": "The body of works and artists considered the most important in a tradition.",
+   "rel": {
+    "subfield": [
+     "Historiography of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Patronage",
+   "aliases": [
+    "Patronaj",
+    "Mecenat",
+    "Mecenatul"
+   ],
+   "desc": "The support of artists and art by individuals, the Church, courts and institutions.",
+   "rel": {
+    "subfield": [
+     "Collecting and the Art Market"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Provenance",
+   "aliases": [
+    "Proveniență",
+    "Proveniența"
+   ],
+   "desc": "The record of the ownership of a work of art.",
+   "rel": {
+    "subfield": [
+     "Collecting and the Art Market"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Forgery",
+   "aliases": [
+    "Fals",
+    "Falsul de artă",
+    "Art Forgery",
+    "Copy",
+    "Copie"
+   ],
+   "desc": "A work made to deceive about its authorship or date.",
+   "rel": {
+    "subfield": [
+     "Authentication of Artworks"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Atelier",
+   "aliases": [
+    "Atelier",
+    "Atelierul",
+    "Workshop",
+    "Studio"
+   ],
+   "desc": "The workshop of an artist, in which assistants and pupils work.",
+   "rel": {
+    "subfield": [
+     "Art Techniques"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Atelier",
+    "url": "https://www.tate.org.uk/art/art-terms/a/atelier"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Academy",
+   "aliases": [
+    "Academie",
+    "Academia de arte",
+    "Art Academy"
+   ],
+   "desc": "An institution for the training of artists, with a fixed course in drawing and the antique.",
+   "rel": {
+    "subfield": [
+     "Historiography of Art"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Academy",
+    "url": "https://www.tate.org.uk/art/art-terms/a/academy"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Salon",
+   "aliases": [
+    "Salon",
+    "Salonul"
+   ],
+   "desc": "The official exhibition of the French Academy in Paris, and later any large exhibition of art.",
+   "rel": {
+    "subfield": [
+     "Art Criticism"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Salon",
+    "url": "https://www.tate.org.uk/art/art-terms/s/salon"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Edition",
+   "aliases": [
+    "Ediție",
+    "Ediția",
+    "Print Edition"
+   ],
+   "desc": "The set of impressions of a print made from the same matrix.",
+   "rel": {
+    "subfield": [
+     "Printmaking"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Edition",
+    "url": "https://www.tate.org.uk/art/art-terms/e/edition"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Patina",
+   "aliases": [
+    "Patină",
+    "Patina"
+   ],
+   "desc": "The surface layer of a metal or other material, formed by age or applied by the artist.",
+   "rel": {
+    "subfield": [
+     "Bronze Casting"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Patina",
+    "url": "https://www.tate.org.uk/art/art-terms/p/patina"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Simulacrum",
+   "aliases": [
+    "Simulacru",
+    "Simulacrul"
+   ],
+   "desc": "An image or copy without an original, as in Jean Baudrillard's theory of simulation.",
+   "rel": {
+    "subfield": [
+     "Visual Studies"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: Simulacrum",
+    "url": "https://www.tate.org.uk/art/art-terms/s/simulacrum"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "The Uncanny",
+   "aliases": [
+    "Stranietatea",
+    "Uncanny",
+    "Das Unheimliche",
+    "Straniul"
+   ],
+   "desc": "The disturbing sense of the familiar made strange, a concept taken from Freud and used in Surrealism and contemporary art.",
+   "rel": {
+    "subfield": [
+     "Art Theory"
+    ]
+   },
+   "ref": {
+    "label": "Tate Art Terms: The uncanny",
+    "url": "https://www.tate.org.uk/art/art-terms/u/uncanny"
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "The Gaze",
+   "aliases": [
+    "Privirea",
+    "Gaze",
+    "Male Gaze",
+    "Privirea masculină"
+   ],
+   "desc": "The act of looking as a relation of power, a concept of feminist and psychoanalytic criticism.",
+   "rel": {
+    "subfield": [
+     "Visual Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Pathosformel",
+   "aliases": [
+    "Pathosformel",
+    "Formulă a patosului"
+   ],
+   "desc": "Aby Warburg's term for the recurring visual formulas that carry strong emotion from antiquity into later art.",
+   "rel": {
+    "subfield": [
+     "Historiography of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Noble Simplicity",
+   "aliases": [
+    "Nobila simplitate",
+    "Edle Einfalt, stille Größe",
+    "Noble Simplicity and Calm Grandeur"
+   ],
+   "desc": "Winckelmann's phrase (1755) for the essence of Greek art, and the programme of Neoclassicism.",
+   "rel": {
+    "subfield": [
+     "Historiography of Art"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Conservation Ethics",
+   "aliases": [
+    "Etica conservării",
+    "Restoration Ethics",
+    "Etica restaurării",
+    "Principiul reversibilității"
+   ],
+   "desc": "The principles that guide conservation and restoration, such as minimal intervention and reversibility.",
+   "rel": {
+    "subfield": [
+     "Painting Conservation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Deterioration",
+   "aliases": [
+    "Degradare",
+    "Deteriorarea",
+    "Alterarea operelor"
+   ],
+   "desc": "The chemical, physical and biological decay of works of art over time.",
+   "rel": {
+    "subfield": [
+     "Conservation Science"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Phidias",
+   "aliases": [
+    "Fidias"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Ancient Greek Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Polykleitos",
+   "aliases": [
+    "Policlet",
+    "Polyclitus"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Ancient Greek Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Praxiteles",
+   "aliases": [
+    "Praxitele"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Ancient Greek Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pliny the Elder",
+   "aliases": [
+    "Pliniu cel Bătrân",
+    "Pliniu cel Bătrân (Plinius)"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Roman Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Theophanes the Greek",
+   "aliases": [
+    "Teofan Grecul",
+    "Feofan Grek"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Byzantine Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Andrei Rublev",
+   "aliases": [
+    "Andrei Rubliov",
+    "Andrey Rublyov"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Post-Byzantine Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Dionysius of Fourna",
+   "aliases": [
+    "Dionisie din Furna",
+    "Dionisie de Furna"
+   ],
+   "desc": "Athonite painter and author of the Painter's Manual (Hermeneia), a handbook of Orthodox icon painting.",
+   "rel": {
+    "period": [
+     "Post-Byzantine Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "El Greco",
+   "aliases": [
+    "Domenikos Theotokopoulos",
+    "Dominicos Theotocopoulos"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art",
+     "Post-Byzantine Art"
+    ],
+    "movements": [
+     "Cretan School",
+     "Mannerism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Giotto di Bondone",
+   "aliases": [
+    "Giotto"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Medieval Art",
+     "Renaissance Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jan van Eyck",
+   "aliases": [
+    "Jan van Eyck"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Northern Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Masaccio",
+   "aliases": [
+    "Masaccio"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Early Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Donatello",
+   "aliases": [
+    "Donatello"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Early Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Filippo Brunelleschi",
+   "aliases": [
+    "Brunelleschi"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Early Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Leon Battista Alberti",
+   "aliases": [
+    "Leon Battista Alberti",
+    "Alberti"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Early Renaissance",
+     "Renaissance Humanism"
+    ],
+    "theories": [
+     "Mimesis"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Sandro Botticelli",
+   "aliases": [
+    "Botticelli"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Early Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Leonardo da Vinci",
+   "aliases": [
+    "Leonardo da Vinci"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "High Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Michelangelo Buonarroti",
+   "aliases": [
+    "Michelangelo"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "High Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Raphael",
+   "aliases": [
+    "Rafael",
+    "Raffaello Sanzio"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "High Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Titian",
+   "aliases": [
+    "Tițian",
+    "Tiziano Vecellio"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Albrecht Dürer",
+   "aliases": [
+    "Albrecht Dürer",
+    "Albrecht Durer"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Northern Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Hieronymus Bosch",
+   "aliases": [
+    "Hieronymus Bosch"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Northern Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pieter Bruegel the Elder",
+   "aliases": [
+    "Pieter Bruegel cel Bătrân",
+    "Bruegel"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Northern Renaissance"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Andrea Palladio",
+   "aliases": [
+    "Palladio"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Giorgio Vasari",
+   "aliases": [
+    "Giorgio Vasari",
+    "Vasari"
+   ],
+   "desc": "Italian painter, architect and author of the Lives of the Artists (1550, 2nd ed. 1568), the foundation of art historiography.",
+   "rel": {
+    "period": [
+     "Renaissance Art"
+    ],
+    "movements": [
+     "Mannerism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Caravaggio",
+   "aliases": [
+    "Caravaggio",
+    "Michelangelo Merisi da Caravaggio"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Baroque"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Artemisia Gentileschi",
+   "aliases": [
+    "Artemisia Gentileschi"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Baroque"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Peter Paul Rubens",
+   "aliases": [
+    "Rubens",
+    "Petrus Paulus Rubens"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Baroque"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Rembrandt van Rijn",
+   "aliases": [
+    "Rembrandt",
+    "Rembrandt Harmenszoon van Rijn"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Dutch Golden Age",
+     "Baroque"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Johannes Vermeer",
+   "aliases": [
+    "Johannes Vermeer",
+    "Jan Vermeer"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Dutch Golden Age"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Diego Velázquez",
+   "aliases": [
+    "Diego Velázquez",
+    "Diego Velazquez"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Baroque"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Nicolas Poussin",
+   "aliases": [
+    "Nicolas Poussin"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Classicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gian Lorenzo Bernini",
+   "aliases": [
+    "Bernini",
+    "Gianlorenzo Bernini"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Baroque"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Francesco Borromini",
+   "aliases": [
+    "Borromini"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Baroque"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Antoine Watteau",
+   "aliases": [
+    "Antoine Watteau",
+    "Jean-Antoine Watteau"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Rococo"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Denis Diderot",
+   "aliases": [
+    "Denis Diderot"
+   ],
+   "desc": "French philosopher and encyclopaedist, whose Salons (1759–1781) are a founding work of art criticism.",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Johann Joachim Winckelmann",
+   "aliases": [
+    "Johann Joachim Winckelmann",
+    "Winckelmann"
+   ],
+   "desc": "German scholar (1717–1768) whose History of the Art of Antiquity (1764) is often called the first systematic history of art.",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ],
+    "movements": [
+     "Neoclassicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jacques-Louis David",
+   "aliases": [
+    "Jacques-Louis David"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism",
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Neoclassicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jean-Auguste-Dominique Ingres",
+   "aliases": [
+    "Ingres",
+    "Jean Auguste Dominique Ingres"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Neoclassicism",
+     "Academic Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Edmund Burke",
+   "aliases": [
+    "Edmund Burke"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Immanuel Kant",
+   "aliases": [
+    "Immanuel Kant"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "G. W. F. Hegel",
+   "aliases": [
+    "Hegel",
+    "Georg Wilhelm Friedrich Hegel"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Francisco Goya",
+   "aliases": [
+    "Francisco de Goya",
+    "Francisco Goya"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Art from Baroque to Neoclassicism",
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Romanticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Caspar David Friedrich",
+   "aliases": [
+    "Caspar David Friedrich"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Romanticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "J. M. W. Turner",
+   "aliases": [
+    "William Turner",
+    "Joseph Mallord William Turner",
+    "J. M. W. Turner"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Romanticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Constable",
+   "aliases": [
+    "John Constable"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Romanticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Eugène Delacroix",
+   "aliases": [
+    "Eugène Delacroix",
+    "Eugene Delacroix"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Romanticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gustave Courbet",
+   "aliases": [
+    "Gustave Courbet"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Realism (Art)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jean-François Millet",
+   "aliases": [
+    "Jean-François Millet"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Barbizon School",
+     "Realism (Art)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Dante Gabriel Rossetti",
+   "aliases": [
+    "Dante Gabriel Rossetti"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Pre-Raphaelites"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Ruskin",
+   "aliases": [
+    "John Ruskin"
+   ],
+   "desc": "English critic and writer on art and architecture (1819–1900).",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Pre-Raphaelites"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "William Morris",
+   "aliases": [
+    "William Morris"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Arts and Crafts"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Édouard Manet",
+   "aliases": [
+    "Édouard Manet",
+    "Edouard Manet"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Impressionism",
+     "Realism (Art)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Claude Monet",
+   "aliases": [
+    "Claude Monet"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pierre-Auguste Renoir",
+   "aliases": [
+    "Auguste Renoir",
+    "Pierre-Auguste Renoir"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Edgar Degas",
+   "aliases": [
+    "Edgar Degas"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Camille Pissarro",
+   "aliases": [
+    "Camille Pissarro"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Paul Cézanne",
+   "aliases": [
+    "Paul Cézanne",
+    "Paul Cezanne"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Post-Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Vincent van Gogh",
+   "aliases": [
+    "Vincent van Gogh"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Post-Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Paul Gauguin",
+   "aliases": [
+    "Paul Gauguin"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Post-Impressionism",
+     "Symbolism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Georges Seurat",
+   "aliases": [
+    "Georges Seurat"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Neo-Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Henri de Toulouse-Lautrec",
+   "aliases": [
+    "Toulouse-Lautrec",
+    "Henri de Toulouse-Lautrec"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Post-Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Auguste Rodin",
+   "aliases": [
+    "Auguste Rodin"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gustav Klimt",
+   "aliases": [
+    "Gustav Klimt"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Secession",
+     "Art Nouveau"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Edvard Munch",
+   "aliases": [
+    "Edvard Munch"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Symbolism",
+     "Expressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Antoni Gaudí",
+   "aliases": [
+    "Antoni Gaudí",
+    "Antoni Gaudi"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Art Nouveau"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Charles Baudelaire",
+   "aliases": [
+    "Charles Baudelaire"
+   ],
+   "desc": "French poet (1821–1867) who also wrote influential art criticism, including the Salons and The Painter of Modern Life.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Romanticism",
+     "Symbolism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jacob Burckhardt",
+   "aliases": [
+    "Jacob Burckhardt"
+   ],
+   "desc": "Swiss historian (1818–1897), author of The Civilization of the Renaissance in Italy (1860).",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Giovanni Morelli",
+   "aliases": [
+    "Giovanni Morelli"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "theories": [
+     "Morellian Method",
+     "Connoisseurship"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Theodor Aman",
+   "aliases": [
+    "Theodor Aman"
+   ],
+   "desc": "Romanian painter (1831–1891), co-founder of the School of Fine Arts in Bucharest (1864).",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Academic Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Nicolae Grigorescu",
+   "aliases": [
+    "Nicolae Grigorescu"
+   ],
+   "desc": "Romanian painter (1838–1907), a founder of modern Romanian painting.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Barbizon School",
+     "Impressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ion Andreescu",
+   "aliases": [
+    "Ion Andreescu"
+   ],
+   "desc": "Romanian painter (1850–1882).",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ],
+    "movements": [
+     "Barbizon School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ștefan Luchian",
+   "aliases": [
+    "Ștefan Luchian",
+    "Stefan Luchian"
+   ],
+   "desc": "Romanian painter (1868–1916).",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Impressionism",
+     "Symbolism",
+     "Tinerimea Artistică"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ion Mincu",
+   "aliases": [
+    "Ion Mincu"
+   ],
+   "desc": "Romanian architect (1852–1912), founder of the Neo-Romanian style.",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Neo-Romanian Style"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Henri Matisse",
+   "aliases": [
+    "Henri Matisse"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Fauvism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pablo Picasso",
+   "aliases": [
+    "Pablo Picasso"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Cubism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Georges Braque",
+   "aliases": [
+    "Georges Braque"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Cubism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ernst Ludwig Kirchner",
+   "aliases": [
+    "Ernst Ludwig Kirchner"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Die Brücke",
+     "Expressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Wassily Kandinsky",
+   "aliases": [
+    "Vasili Kandinski",
+    "Wassily Kandinsky"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Der Blaue Reiter",
+     "Expressionism",
+     "Bauhaus"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Paul Klee",
+   "aliases": [
+    "Paul Klee"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Bauhaus",
+     "Der Blaue Reiter"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Kazimir Malevich",
+   "aliases": [
+    "Kazimir Malevici",
+    "Kazimir Malevich"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Suprematism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Piet Mondrian",
+   "aliases": [
+    "Piet Mondrian"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "De Stijl"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Umberto Boccioni",
+   "aliases": [
+    "Umberto Boccioni"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Futurism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marcel Duchamp",
+   "aliases": [
+    "Marcel Duchamp"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Dada"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Man Ray",
+   "aliases": [
+    "Man Ray"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Dada",
+     "Surrealism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Salvador Dalí",
+   "aliases": [
+    "Salvador Dalí",
+    "Salvador Dali"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Surrealism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "René Magritte",
+   "aliases": [
+    "René Magritte",
+    "Rene Magritte"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Surrealism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Joan Miró",
+   "aliases": [
+    "Joan Miró",
+    "Joan Miro"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Surrealism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Max Ernst",
+   "aliases": [
+    "Max Ernst"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Dada",
+     "Surrealism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "André Breton",
+   "aliases": [
+    "André Breton"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Surrealism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Giorgio de Chirico",
+   "aliases": [
+    "Giorgio de Chirico"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Metaphysical Painting"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Walter Gropius",
+   "aliases": [
+    "Walter Gropius"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Bauhaus"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ludwig Mies van der Rohe",
+   "aliases": [
+    "Mies van der Rohe"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Bauhaus",
+     "International Style"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Le Corbusier",
+   "aliases": [
+    "Le Corbusier"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "International Style"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Frank Lloyd Wright",
+   "aliases": [
+    "Frank Lloyd Wright"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Frida Kahlo",
+   "aliases": [
+    "Frida Kahlo"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Surrealism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jackson Pollock",
+   "aliases": [
+    "Jackson Pollock"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Abstract Expressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Mark Rothko",
+   "aliases": [
+    "Mark Rothko"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Abstract Expressionism",
+     "Colour Field Painting"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Willem de Kooning",
+   "aliases": [
+    "Willem de Kooning"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Abstract Expressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Andy Warhol",
+   "aliases": [
+    "Andy Warhol"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Pop Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Roy Lichtenstein",
+   "aliases": [
+    "Roy Lichtenstein"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Pop Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Donald Judd",
+   "aliases": [
+    "Donald Judd"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Minimalism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Sol LeWitt",
+   "aliases": [
+    "Sol LeWitt"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Minimalism",
+     "Conceptual Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Joseph Beuys",
+   "aliases": [
+    "Joseph Beuys"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Fluxus",
+     "Conceptual Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Louise Bourgeois",
+   "aliases": [
+    "Louise Bourgeois"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Cindy Sherman",
+   "aliases": [
+    "Cindy Sherman"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Postmodernism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gerhard Richter",
+   "aliases": [
+    "Gerhard Richter"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Anselm Kiefer",
+   "aliases": [
+    "Anselm Kiefer"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Neo-Expressionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marina Abramović",
+   "aliases": [
+    "Marina Abramović",
+    "Marina Abramovic"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Louis Daguerre",
+   "aliases": [
+    "Louis Daguerre",
+    "Louis-Jacques-Mandé Daguerre"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "William Henry Fox Talbot",
+   "aliases": [
+    "Fox Talbot",
+    "William Henry Fox Talbot"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Alfred Stieglitz",
+   "aliases": [
+    "Alfred Stieglitz"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Henri Cartier-Bresson",
+   "aliases": [
+    "Henri Cartier-Bresson"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Constantin Brâncuși",
+   "aliases": [
+    "Constantin Brancusi",
+    "Constantin Brâncuși"
+   ],
+   "desc": "Romanian sculptor (1876–1957), a pioneer of modern abstract sculpture.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Modernism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Theodor Pallady",
+   "aliases": [
+    "Theodor Pallady"
+   ],
+   "desc": "Romanian painter (1871–1956).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Nicolae Tonitza",
+   "aliases": [
+    "Nicolae Tonitza"
+   ],
+   "desc": "Romanian painter (1886–1940).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gheorghe Petrașcu",
+   "aliases": [
+    "Gheorghe Petrascu",
+    "Gheorghe Petrașcu"
+   ],
+   "desc": "Romanian painter (1872–1949).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Camil Ressu",
+   "aliases": [
+    "Camil Ressu"
+   ],
+   "desc": "Romanian painter (1880–1962).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Iosif Iser",
+   "aliases": [
+    "Iosif Iser"
+   ],
+   "desc": "Romanian painter (1881–1958).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ștefan Dimitrescu",
+   "aliases": [
+    "Stefan Dimitrescu",
+    "Ștefan Dimitrescu"
+   ],
+   "desc": "Romanian painter (1886–1933).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marcel Janco",
+   "aliases": [
+    "Marcel Iancu",
+    "Marcel Janco"
+   ],
+   "desc": "Romanian-born painter and architect (1895–1984), co-founder of Contimporanul.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Dada",
+     "Contimporanul",
+     "Constructivism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Max Herman Maxy",
+   "aliases": [
+    "M. H. Maxy",
+    "Max Hermann Maxy"
+   ],
+   "desc": "Romanian painter (1895–1971).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Contimporanul"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Victor Brauner",
+   "aliases": [
+    "Victor Brauner"
+   ],
+   "desc": "Romanian-born painter (1903–1966).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Surrealism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Hans Mattis-Teutsch",
+   "aliases": [
+    "Hans Mattis-Teutsch"
+   ],
+   "desc": "Romanian painter (1884–1960).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Expressionism",
+     "Constructivism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Corneliu Baba",
+   "aliases": [
+    "Corneliu Baba"
+   ],
+   "desc": "Romanian painter (1906–1997).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ion Țuculescu",
+   "aliases": [
+    "Ion Tuculescu",
+    "Ion Țuculescu"
+   ],
+   "desc": "Romanian painter (1910–1962).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Lucian Grigorescu",
+   "aliases": [
+    "Lucian Grigorescu"
+   ],
+   "desc": "Romanian painter (1894–1965).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Geta Brătescu",
+   "aliases": [
+    "Geta Bratescu",
+    "Geta Brătescu"
+   ],
+   "desc": "Romanian artist (1926–2018).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Paul Neagu",
+   "aliases": [
+    "Paul Neagu"
+   ],
+   "desc": "Romanian artist (1938–2004).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Heinrich Wölfflin",
+   "aliases": [
+    "Heinrich Wölfflin",
+    "Heinrich Wolfflin"
+   ],
+   "desc": "Swiss art historian (1864–1945), author of Principles of Art History (1915).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Stylistic Analysis",
+     "Formalism (Aesthetics)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Alois Riegl",
+   "aliases": [
+    "Alois Riegl"
+   ],
+   "desc": "Austrian art historian (1858–1905).",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art",
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Kunstwollen",
+     "Formalism (Aesthetics)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Aby Warburg",
+   "aliases": [
+    "Aby Warburg"
+   ],
+   "desc": "German art historian (1866–1929), founder of the Warburg Library.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Iconology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Erwin Panofsky",
+   "aliases": [
+    "Erwin Panofsky"
+   ],
+   "desc": "German-American art historian (1892–1968).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Iconography",
+     "Iconology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ernst Gombrich",
+   "aliases": [
+    "E. H. Gombrich",
+    "Ernst Hans Gombrich"
+   ],
+   "desc": "Austrian-British art historian (1909–2001), author of The Story of Art (1950).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Psychology of Pictorial Representation"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Meyer Schapiro",
+   "aliases": [
+    "Meyer Schapiro"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Social History of Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Arnold Hauser",
+   "aliases": [
+    "Arnold Hauser"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Social History of Art",
+     "Marxist Art History"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Rudolf Arnheim",
+   "aliases": [
+    "Rudolf Arnheim"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Gestalt Psychology of Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Roger Fry",
+   "aliases": [
+    "Roger Fry"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Post-Impressionism"
+    ],
+    "theories": [
+     "Formalism (Aesthetics)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Clive Bell",
+   "aliases": [
+    "Clive Bell"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Formalism (Aesthetics)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Clement Greenberg",
+   "aliases": [
+    "Clement Greenberg"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Abstract Expressionism"
+    ],
+    "theories": [
+     "Medium Specificity",
+     "Formalism (Aesthetics)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Walter Benjamin",
+   "aliases": [
+    "Walter Benjamin"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Critical Theory"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Theodor W. Adorno",
+   "aliases": [
+    "Theodor W. Adorno",
+    "Theodor Adorno"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Critical Theory"
+    ],
+    "theories": [
+     "Culture Industry"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Dewey",
+   "aliases": [
+    "John Dewey"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Martin Heidegger",
+   "aliases": [
+    "Martin Heidegger"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Roland Barthes",
+   "aliases": [
+    "Roland Barthes"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Structuralism"
+    ],
+    "theories": [
+     "Semiotics of Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Michel Foucault",
+   "aliases": [
+    "Michel Foucault"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Post-Structuralism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jean Baudrillard",
+   "aliases": [
+    "Jean Baudrillard"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Postmodernism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jean-François Lyotard",
+   "aliases": [
+    "Jean-François Lyotard"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Postmodernism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Guy Debord",
+   "aliases": [
+    "Guy Debord"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "movements": [
+     "Situationist International"
+    ],
+    "theories": [
+     "Society of the Spectacle"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Berger",
+   "aliases": [
+    "John Berger"
+   ],
+   "desc": "British art critic and writer (1926–2017), author of Ways of Seeing (1972).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Marxist Art History"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Michael Baxandall",
+   "aliases": [
+    "Michael Baxandall"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ],
+    "theories": [
+     "Social History of Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Michael Fried",
+   "aliases": [
+    "Michael Fried"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Minimalism"
+    ],
+    "theories": [
+     "Formalism (Aesthetics)"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "T. J. Clark",
+   "aliases": [
+    "T. J. Clark"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Social History of Art",
+     "New Art History"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Linda Nochlin",
+   "aliases": [
+    "Linda Nochlin"
+   ],
+   "desc": "American art historian (1931–2017), author of 'Why Have There Been No Great Women Artists?' (1971).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Feminist Art"
+    ],
+    "theories": [
+     "Feminist Art History"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Griselda Pollock",
+   "aliases": [
+    "Griselda Pollock"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Feminist Art"
+    ],
+    "theories": [
+     "Feminist Art History",
+     "New Art History"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Rosalind Krauss",
+   "aliases": [
+    "Rosalind Krauss"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Post-Structuralism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Hans Belting",
+   "aliases": [
+    "Hans Belting"
+   ],
+   "desc": "German art historian (1935–2023), author of Likeness and Presence (1990), a history of the image before the era of art.",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art",
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Bildwissenschaft"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Georges Didi-Huberman",
+   "aliases": [
+    "Georges Didi-Huberman"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Iconology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "W. J. T. Mitchell",
+   "aliases": [
+    "W. J. T. Mitchell"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Bildwissenschaft"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Nicolas Bourriaud",
+   "aliases": [
+    "Nicolas Bourriaud"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Relational Aesthetics"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Peter Bürger",
+   "aliases": [
+    "Peter Bürger",
+    "Peter Burger"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Theory of the Avant-Garde"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Arthur C. Danto",
+   "aliases": [
+    "Arthur Danto",
+    "Arthur C. Danto"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Institutional Theory of Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "George Dickie",
+   "aliases": [
+    "George Dickie"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "theories": [
+     "Institutional Theory of Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Edward Said",
+   "aliases": [
+    "Edward Said"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ],
+    "movements": [
+     "Orientalism (Art)"
+    ],
+    "theories": [
+     "Postcolonial Art History"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "George Oprescu",
+   "aliases": [
+    "George Oprescu"
+   ],
+   "desc": "Romanian art historian (1881–1969).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Vasile Drăguț",
+   "aliases": [
+    "Vasile Dragut",
+    "Vasile Drăguț"
+   ],
+   "desc": "Romanian art historian (1928–1987).",
+   "rel": {
+    "period": [
+     "Twentieth-Century Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Răzvan Theodorescu",
+   "aliases": [
+    "Razvan Theodorescu",
+    "Răzvan Theodorescu"
+   ],
+   "desc": "Romanian art historian, born in 1939.",
+   "rel": {
+    "period": [
+     "Contemporary Art"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Plato",
+   "aliases": [
+    "Platon"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Ancient Greek Art"
+    ],
+    "theories": [
+     "Mimesis"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Aristotle",
+   "aliases": [
+    "Aristotel"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Ancient Greek Art"
+    ],
+    "theories": [
+     "Mimesis"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Friedrich Nietzsche",
+   "aliases": [
+    "Friedrich Nietzsche"
+   ],
+   "desc": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Art"
+    ]
+   }
+  }
+ ]
+}

@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.11"
-date: "Version 0.5.11 · 3 December 2026"
+version: "0.5.12"
+date: "Version 0.5.12 · 4 December 2026"
 ---
 
 ## 1. Start
@@ -126,11 +126,13 @@ If you only want to read, the **pointer** in the PDF's toolbar (or the **H** key
 
 ### 3.1 The discipline maps
 
-Texere comes with maps of disciplines, with a note for each branch, theory, concept, movement, period and author. For now there are two: **philosophy**, which starts from the *Philosophy* note, and **theology**, which starts from the *Theology* note. The notes have English names and Romanian aliases, so typing `[[Etică` gives you *Ethics*, and typing `[[Hristologie` gives you *Christology*.
+Texere comes with maps of disciplines, with a note for each branch, theory, concept, movement, period and author. There are four: **philosophy**, **theology**, **art** and **anthropology**, each starting from the note with its English name (*Philosophy*, *Theology*, *Art*, *Anthropology*). The notes have English names and Romanian aliases, so typing `[[Etică` gives you *Ethics*, and typing `[[Hristologie` gives you *Christology*.
 
-During the setup you choose the maps you need: one, both or none. If you set up Texere before a new map came out, the home page offers it with **Add the map** or **Not now**, and Texere never adds it by itself. You can add it at any time from **Settings → Texere → General → Folders → Discipline map**.
+During the setup you choose the maps you need: one, several or none. If you set up Texere before a new map came out, the home page offers it with **Add the map** or **Not now**, and Texere never adds it by itself. You can add it at any time from **Settings → Texere → General → Folders → Discipline map**.
 
-The map of theology follows the four classical branches of theology (biblical, historical, systematic and practical) and the disciplines taught at the faculties of Orthodox theology in Bucharest and Cluj, with their doctrines, traditions, periods and authors. Notes that the map of philosophy also has, such as *Thomas Aquinas*, exist once and belong to both maps.
+The map of theology follows the four classical branches of theology (biblical, historical, systematic and practical) and the disciplines of every programme of the faculties of Orthodox theology in Bucharest and Cluj (pastoral, teaching, social work, sacred art and the master's programmes), with their doctrines, traditions, periods and authors. Notes that the map of philosophy also has, such as *Thomas Aquinas*, exist once and belong to both maps.
+
+The map of art follows the programmes of the National University of Arts in Bucharest and the art history taught at the University of Bucharest, with Tate's glossary for the terms. Artists, architects and art historians are in *Authors*. The map of anthropology follows the branches of the discipline (social and cultural, biological, archaeology, linguistic and applied) and the programmes in Cluj and Bucharest, with the Open Encyclopedia of Anthropology for definitions.
 
 ![](https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/img/en/harta.png)
 
@@ -266,6 +268,10 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.12** · 4 December 2026
+- **The maps of art and anthropology**, built like the map of philosophy, with Romanian aliases for every note. Choose them during setup, and if you have already set up Texere, the home page offers them without adding them by itself.
+- **The map of theology, redone** from the programmes of the faculties of Orthodox theology in Bucharest and Cluj (pastoral, teaching, social work, sacred art and the master's programmes): it now has 477 notes, with links to the St Andrews Encyclopaedia of Theology.
 
 **0.5.11** · 3 December 2026
 - **The map of theology.** A new map, like the one for philosophy, with the four branches of theology, the disciplines, doctrines, traditions, periods and authors. During the setup you choose the maps you need, and if you have already set up Texere, the home page offers it without adding it by itself.
