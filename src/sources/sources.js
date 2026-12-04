@@ -1108,7 +1108,7 @@ class Sources {
     if (/philpapers\.org\/rec\/|philarchive\.org\/rec\//.test(String(fm.URL || ""))) x.pdf.push(String(fm.URL).replace(/\/rec\//, "/archive/").replace(/[#?].*$/, ""));   // arhiva PhilPapers / PhilArchive
     if (!x.doi) { try { x.doi = await this.findDoi(x); } catch (e) {} }
     if (!x.doi) { new Notice(T("Nota nu are DOI, iar fără DOI nu pot căuta un PDF gratuit.", "The note has no DOI, and without one I can't look for a free PDF.")); return; }
-    const wait = new Notice(T("Caut PDF-ul gratuit în toate referințele…", "Looking for the free PDF in all references…"), 0);
+    const wait = require("../shared/wait").waitNotice(T("Caut PDF-ul gratuit…", "Looking for the free PDF…"));
     let name = null; try { name = await this.fetchPdf(x, base, key, this.pdfDir(this.cslOfFm(fm), key)); } catch (e) {}
     wait.hide();
     if (!name) { this.noPdfNotice({ note: file, x }); return; }
@@ -1345,7 +1345,7 @@ class Sources {
     return file.basename.replace(/\s+(by|de)\s+.*$/i, "").replace(/[_]+/g, " ").replace(/\s+[—–-]\s+/g, " ").trim();
   }
   async catalog(file, opts = {}) {
-    const T = (a, b) => this.T(a, b), wait = new Notice(T("Citesc fișierul…", "Reading the file…"), 0);
+    const T = (a, b) => this.T(a, b), wait = require("../shared/wait").waitNotice(T("Citesc fișierul…", "Reading the file…"));
     let info = { text: "", xmp: "", title: "" };
     try { info = file.extension === "epub" ? await this.readEpub(file) : file.extension === "pdf" ? await this.readPdf(file) : info; } catch (e) { console.warn("Texere Referințe: citirea fișierului", e); }
     wait.hide();
@@ -1628,7 +1628,7 @@ class Sources {
     const lib = this.library(), have = lib.find(x);
     if (have && !opts.force) { if (opts.silent) { opts.after?.(have); return have; } if (opts.pdfFile) await this.attachToNote(have, opts.pdfFile); if (opts.after) opts.after(have); else if (!opts.stay) await this.app.workspace.getLeaf("tab").openFile(have); return have; }
     const quiet = { hide() {}, setMessage() { return this; } };
-    const wait = opts.silent ? quiet : new Notice(this.T("Adaug referința…", "Adding the reference…"), 0);
+    const wait = opts.silent ? quiet : require("../shared/wait").waitNotice(this.T("Adaug referința…", "Adding the reference…"));
     const notice = (m, t) => { if (!opts.silent) new Notice(m, t); };
     try {
       const csl = opts.csl || await this.fullCsl(x);
@@ -2166,7 +2166,7 @@ class BibtexModal extends Modal {
       const k = kind();
       if (!k.refs.length) { new Notice(T("Lipește cel puțin o referință.", "Paste at least one reference.")); return; }
       if (k.refs.length === 1 && this.opts.onOne) {   // una singură: direct în ecranul de verificare
-        const wait = new Notice(T("Caut referința…", "Looking up the reference…"), 0);
+        const wait = require("../shared/wait").waitNotice(T("Caut referința…", "Looking up the reference…"));
         let v; try { v = (await resolveAll(k))[0]; } finally { wait.hide(); }
         if (v.how !== "bibtex") v.x.fixNote = " " + T("Referința a fost ", "The reference was ") + HOW[v.how] + ".";
         this.opts.onOne(v.x, v.csl); return;

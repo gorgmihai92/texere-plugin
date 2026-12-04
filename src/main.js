@@ -376,9 +376,12 @@ module.exports = class Texere extends Plugin {
     const d = await this.mapData(m), root = this.mapRoot(m), files = Object.keys(d.files).filter(p => p.startsWith(m.folder + "/"));
     const names = new Set((this.app.vault.getMarkdownFiles?.() || []).map(f => f.name)), shared = await this.mapShared(m);
     const has = p => this.app.vault.getAbstractFileByPath(normalizePath(`${root}/${p}`)) || names.has(p.split("/").pop());
-    // notele comune cu altă hartă (ex. „Thomas Aquinas”) nu spun că harta e în seif: le numărăm doar dacă e și restul ei
-    const own = files.filter(p => !shared.has(p.split("/").pop()) && has(p)).length, common = files.filter(p => shared.has(p.split("/").pop()) && has(p)).length;
-    return { total: files.length, have: own ? own + common : 0, folder: root ? `${root}/${m.folder}` : m.folder };
+    // harta e în seif doar dacă are note în folderul ei (ex. „…/Art/…”, oriunde l-ai mutat). O notă cu același nume în altă parte
+    // (o notă a ta „Painting”, sau „Thomas Aquinas” din altă hartă) nu spune că harta e aici: o numărăm doar dacă e și restul hărții
+    const inMap = new Set((this.app.vault.getMarkdownFiles?.() || []).filter(f => ("/" + f.path).includes(`/${m.folder}/`)).map(f => f.name));
+    const own = files.filter(p => !shared.has(p.split("/").pop()) && inMap.has(p.split("/").pop())).length, common = files.filter(p => has(p)).length - own;
+    const present = inMap.has(m.folder + ".md") || own >= 20;   // nota hărții (ex. Art.md) sau măcar o parte din note
+    return { total: files.length, have: present ? own + common : 0, folder: root ? `${root}/${m.folder}` : m.folder };
   }
   // numele de note pe care harta le are în comun cu celelalte hărți
   async mapShared(m) {
@@ -393,14 +396,18 @@ module.exports = class Texere extends Plugin {
   // creează notele care lipsesc (nu atinge ce ai deja)
   async createMap(m) {
     const d = await this.mapData(m), root = this.mapRoot(m), names = new Set((this.app.vault.getMarkdownFiles?.() || []).map(f => f.name)); let made = 0;
-    for (const [rel, text] of Object.entries(d.files)) {
-      if (!rel.startsWith(m.folder + "/")) continue;
+    const all = Object.entries(d.files).filter(([rel]) => rel.startsWith(m.folder + "/"));
+    const wait = require("./shared/wait").waitNotice(this.T(`Creez harta ${m.of?.ro || m.ro}…`, `Creating the map of ${m.of?.en || m.en}…`)); let i = 0;
+    try {
+    for (const [rel, text] of all) {
+      if (++i % 10 === 0) wait.progress(i, all.length);
       const path = normalizePath(root ? `${root}/${rel}` : rel); if (this.app.vault.getAbstractFileByPath(path)) continue;
       if (names.has(rel.split("/").pop())) { await this.mapJoin(m, rel); continue; }   // mutată de tine sau din altă hartă: n-o mai facem o dată
       const dir = path.slice(0, path.lastIndexOf("/")); let cur = "";
       for (const part of dir.split("/")) { cur = cur ? `${cur}/${part}` : part; if (!this.app.vault.getAbstractFileByPath(cur)) { try { await this.app.vault.createFolder(cur); } catch (e) {} } }
       try { await this.app.vault.create(path, text); made++; } catch (e) { console.warn("Texere: harta", path, e); }
     }
+    } finally { wait.hide(); }
     if (this.settings.fields?.asked) await this.chooseField(m.id);   // ai creat-o: e harta ta
     // culorile hărții în graficul Obsidian: le pune odată cu harta (doar grupurile care lipsesc; ale tale rămân)
     try { await require("./core/graphcolors").apply(this); } catch (e) { console.warn("Texere: culorile hărții în grafic", e); }

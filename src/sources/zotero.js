@@ -865,7 +865,7 @@ class Zotero {
       if (this.S.library().find(x)) { new Notice(T(`Din Zotero: „${x.title}” e deja în vault.`, `From Zotero: “${x.title}” is already in your vault.`), 6000); return; }
       // PDF-ul ajunge în Zotero la câteva secunde după sursă (îl descarcă browserul): îl aștept puțin; dacă nu e gata, nota se face acum
       // și PDF-ul se atașează când ajunge (nu mai stai după el)
-      const wait = new Notice(T(`Din Zotero: „${x.title}”…`, `From Zotero: “${x.title}”…`), 0);
+      const wait = require("../shared/wait").waitNotice(T(`Din Zotero: „${x.title}”…`, `From Zotero: “${x.title}”…`));
       let got = false;
       try { for (let i = 0; i < 5 && !(got = await this.hasPdf(key)); i++) await sleep(1000); } finally { wait.hide(); }
       try { x = await this.fixed(r, "local", { wantPdf: !got, retry: true }); } catch (e) { console.warn("Texere Zotero: datele referinței", e); }

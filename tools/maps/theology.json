@@ -2,14 +2,16 @@
  "id": "theology",
  "root": "Theology",
  "date": "2026-12-04",
- "version": 2,
+ "version": 3,
  "rootAliases": [
   "Teologie",
   "Christian Theology",
   "Teologie creștină",
-  "Teologie ortodoxă"
+  "Teologie ortodoxă",
+  "Teologie catolică",
+  "Teologie protestantă"
  ],
- "rootBody": "Theology is the study of [[God]] and of his relation to the world. This map covers Christian theology as it is taught in faculties of theology, with its structure taken from the curricula of the Faculty of Orthodox Theology “Justinian Patriarhul” of the University of Bucharest (FTOUB) and its content kept balanced across the Orthodox, Catholic and Protestant traditions.\n\nIts metadata lists every branch, discipline, period, tradition, doctrine, concept and author in this map. Each has its own note, with a short definition, that links back here. Open **Graph view**, or the **Backlinks** of any note, to explore the connections.\n\n## How the map is organised\n\n| Metadata | What it contains | Folder |\n| --- | --- | --- |\n| branch | the four departments of theology: [[Biblical Theology]], [[Historical Theology]], [[Systematic Theology]] and [[Practical Theology]] | Branches |\n| subfield | the disciplines taught in the faculty's programmes (their Romanian course names are the aliases), such as [[Christology]], [[Typikon]] or [[Social Work]]; some disciplines have parent disciplines | Subfields |\n| period | the periods of the history of theology and of the Church, such as [[Patristic Period]] and its sub-periods | Periods |\n| movements | traditions, schools and churches, such as [[Eastern Orthodoxy]] or [[Hesychasm]] | Movements |\n| theories | doctrines, positions and controversies, such as [[Arianism]] or [[Filioque]], and the methods of biblical scholarship | Theories |\n| concepts | key notions, texts, sacraments, councils and institutions, such as [[Grace]], [[Theosis]] or the [[Council of Chalcedon]] | Concepts |\n| authors | theologians and Church Fathers, together with icon painters, church musicians and Romanian church figures, such as [[Basil the Great]] | Authors |\n\nUse the same metadata in your reading notes (for example **subfield:** [[Christology]]); then the **Backlinks** of [[Christology]] list everything you read in that discipline.\n\nSome notes (such as [[God]], [[Faith]], [[Thomism]], [[Thomas Aquinas]] or [[Augustine of Hippo]]) are also in the map of philosophy. If you have both maps, each such note exists once and belongs to both. Where a word has a different meaning in philosophy, the theology note carries a qualifier, for example [[Logos (Theology)]], [[Soul (Theology)]] or [[Free Will (Theology)]].\n\n## How the faculty's programmes map onto it\n\nFTOUB has two departments: Historical, Biblical and Philology Theology, and Systematic, Practical Theology and Sacred Art. They correspond to the four branches here (the first covers [[Biblical Theology]] and [[Historical Theology]] and the languages, the second [[Systematic Theology]] and [[Practical Theology]], with the sacred-art disciplines under [[Sacred Art]]). The disciplines come from the licence programmes Teologie Ortodoxă Pastorală, Teologie Ortodoxă Didactică, Teologie Ortodoxă Asistență Socială and Artă Sacră, and from the master's programmes (for example Exegeză și ermineutică biblică, Istorie și tradiție creștină, Pastorație și viață liturgică, Spiritualitate creștină și viață sănătoasă, Teologia și misiunea socială a Bisericii, Artă sacră în contemporaneitate, Turism și patrimoniu religios), plus the doctoral courses. Where the faculty's own plans could not be read in full, the curriculum of the Faculty of Orthodox Theology of Babeș-Bolyai University in Cluj-Napoca was used to complete the list.\n\nNot included, because they are general rather than theological: physical education, foreign languages (English, French), computer science, entrepreneurship and humanities fundamentals, general sociology, statistics and psychology courses, and the natural-science courses for restoration (physics, chemistry, biology); the general pedagogy modules appear only through [[Religious Education]]. Courses of the licence-thesis type and practica are not disciplines of their own.\n\n## References\n\n- Structure and disciplines: the Faculty of Orthodox Theology “Justinian Patriarhul”, University of Bucharest: [faculty page at unibuc.ro](https://unibuc.ro/studii/facultati/facultatea-de-teologie-ortodoxa/) (programmes, departments), the faculty's [document pages and course-sheet index](https://ftoub.unibuc.ro/documente/planuri-de-invatamant/), the [licence timetables 2025–2026](https://ftoub.unibuc.ro/wp-content/uploads/2025/12/STUDII-UNIVERSITARE-DE-LICENTA_S1.pdf) (course names of the Pastorală, Asistență socială and Artă sacră programmes), the [master admission notice 2026](https://ftoub.unibuc.ro/wp-content/uploads/2026/02/Precizari-admitere-master-FTOUB-2026.pdf) (list of master's programmes), the [self-evaluation report 2023–2024](https://ftoub.unibuc.ro/wp-content/uploads/2025/03/NC-1.FTOUB-Raport-autoevaluare-2023-2024-.pdf) (programmes and departments), the page of the master [Spiritualitate creștină și viață sănătoasă](https://ftoub.unibuc.ro/un-nou-master-la-facultatea-de-teologie/), and the [doctoral study plan 2024–2028](https://doctorat.ftoub.unibuc.ro/wp-content/uploads/2026/01/Plan-invatamant-SD-2024-2028.pdf) of the Doctoral School “Dumitru Stăniloae”.\n- Complementary curricula (full lists of licence and master courses with their Romanian names): Faculty of Orthodox Theology, Babeș-Bolyai University: [Teologie Ortodoxă Pastorală](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Teologie-Ortodoxa-Pastorala-.pdf), [Teologie Ortodoxă Didactică](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Teologie-Ortodoxa-Didactica-.pdf), [Teologie Ortodoxă Asistență Socială](https://ot.ubbcluj.ro/wp-content/uploads/2025/06/Plan_TOAS_FINALsemnat.pdf), [Artă Sacră](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Arta-Sacra.pdf) and the master programmes [Pastorație și viață liturgică](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Pastoratie-si-viata-liturgica.pdf) and [Doctrină, hermeneutică și istorie bisericească](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Doctrina-hermeneutica-si-istorie-bisericeasca.pdf). They support the names of disciplines and the optional courses that FTOUB also teaches under similar titles.\n- Definitions and further reading: the [St Andrews Encyclopaedia of Theology](https://www.saet.ac.uk/Christianity/articles) (SAET), a free, peer-reviewed encyclopaedia; wherever it has a matching article, the note links to it in “Read more” (its Christianity section has 188 articles, so many notes have none). Other notes link to a search of the [Encyclopaedia Britannica](https://www.britannica.com).\n- The descriptions are written in plain words from standard reference knowledge, not copied from the sources above, which support the structure, the discipline names and the article links. Points on which the traditions differ (for example Nestorianism, the Filioque, purgatory, the sacraments, the priesthood) are worded so as not to take a side.\n",
+ "rootBody": "Theology is the study of [[God]] and of his relation to the world. This map covers Christian theology as a whole field, across the traditions of Eastern and Oriental Orthodoxy, Roman Catholicism, the Protestant churches, Anglicanism and the Pentecostal and charismatic churches. Its coverage is checked against the St Andrews Encyclopaedia of Theology, whose articles range from the doctrines of God, Christ, the Spirit, the Church and the last things to biblical studies, ethics, theology and science, and the contextual theologies of every continent.\n\nThe disciplines taught at the Faculty of Orthodox Theology “Justinian Patriarhul” of the University of Bucharest (FTOUB), and in Cluj, are all included among the rest, with their Romanian course names as aliases: they are part of the general map, not its frame. Where the faculties' own programmes (for example [[Social Work]] or [[Church Painting]]) are not themselves fields of the discipline, they appear as subfields of a general branch.\n\nIts metadata lists every branch, subfield, period, movement, position, concept and author in this map. Each has its own note, with a short definition, that links back here. Open **Graph view**, or the **Backlinks** of any note, to explore the connections.\n\n## How the map is organised\n\n| Metadata | What it contains | Folder |\n| --- | --- | --- |\n| branch | the four classical departments of theology: [[Biblical Theology]], [[Historical Theology]], [[Systematic Theology]] and [[Practical Theology]] | Branches |\n| subfield | the disciplines and subfields of theology, such as [[Christology]], [[Political Theology]], [[Theology and Science]], [[Biblical Criticism]] or [[Jewish Theology]] (with the Romanian names of the courses taught in faculties as aliases); some have parent subfields | Subfields |\n| period | the periods of the history of theology and of the Church, from the [[Second Temple Period]] and the [[Patristic Period]] to [[Contemporary Theology]] | Periods |\n| movements | traditions, churches, schools and movements, such as [[Eastern Orthodoxy]], [[Baptists]], [[Hesychasm]], [[Liberation Theology]] or [[Radical Orthodoxy]] | Movements |\n| theories | doctrinal positions, controversies and methods, such as [[Arianism]], [[Penal Substitution]], [[Premillennialism]], [[Exclusivism]] or [[Form Criticism]] | Theories |\n| concepts | key notions, biblical books and corpora, creeds and confessions, councils and events, such as [[Grace]], [[Theosis]], [[Summa Theologiae]] or the [[Council of Chalcedon]] | Concepts |\n| authors | the canonical theologians and Church Fathers, with icon painters, church musicians and notable Romanian church figures, such as [[Basil the Great]] | Authors |\n\nUse the same metadata in your reading notes (for example **subfield:** [[Christology]]); then the **Backlinks** of [[Christology]] list everything you read in that discipline.\n\nSome notes (such as [[God]], [[Faith]], [[Thomism]], [[Thomas Aquinas]] or [[Augustine of Hippo]]) are also in the map of philosophy. If you have both maps, each such note exists once and belongs to both. Where a word has a different meaning in philosophy, the theology note carries a qualifier, for example [[Logos (Theology)]], [[Soul (Theology)]] or [[Free Will (Theology)]].\n\n## Other religions\n\nThe map also includes, under [[History and Philosophy of Religions]], the theology of other religions at the level documented by the St Andrews Encyclopaedia of Theology, which has sections on Judaism and Islam: [[Jewish Theology]] (with [[Hasidism]], [[Kabbalah]] and [[Post-Holocaust Theology]]) and [[Islamic Theology]] (with [[Sufism]]). Christian approaches to other religions are under [[Theology of Religions]] and [[Comparative Theology]].\n\n## The University of Bucharest programmes\n\nFTOUB has two departments: Historical, Biblical and Philology Theology, and Systematic, Practical Theology and Sacred Art. They correspond to the four branches here. The licence programmes Teologie Ortodoxă Pastorală, Teologie Ortodoxă Didactică, Teologie Ortodoxă Asistență Socială and Artă Sacră, the master's programmes (for example Exegeză și ermineutică biblică, Istorie și tradiție creștină, Pastorație și viață liturgică, Spiritualitate creștină și viață sănătoasă, Teologia și misiunea socială a Bisericii, Artă sacră în contemporaneitate, Turism și patrimoniu religios) and the doctoral courses supply many subfields; their Romanian course names are kept as aliases. Where the faculty's own plans could not be read in full, the curriculum of the Faculty of Orthodox Theology of Babeș-Bolyai University in Cluj-Napoca was used to complete the list.\n\nNot included, because they are general rather than theological: physical education, foreign languages (English, French), computer science, entrepreneurship and humanities fundamentals, general sociology, statistics and psychology courses, and the natural-science courses for restoration (physics, chemistry, biology); the general pedagogy modules appear only through [[Religious Education]]. Courses of the licence-thesis type and practica are not disciplines of their own.\n\n## References\n\n- Coverage of the field: the [St Andrews Encyclopaedia of Theology](https://www.saet.ac.uk/Christianity/articles) (SAET), a free, peer-reviewed encyclopaedia. All 188 titles of its Christianity section were checked against the map (doctrines, biblical themes, ethics, theology and science, regional and contextual theologies, traditions), together with the titles of its [Judaism](https://www.saet.ac.uk/Judaism/articles) and [Islam](https://www.saet.ac.uk/Islam/articles) sections. Wherever an article matches a note, the note links to it in “Read more”; the other notes link to a search of the [Encyclopaedia Britannica](https://www.britannica.com).\n- Doctrines, positions and church history: the headings of Britannica's [Christianity](https://www.britannica.com/topic/Christianity/Christian-doctrine) article and of its topic pages on [Christology](https://www.britannica.com/topic/Christology) and [Christian doctrine](https://www.britannica.com/topic/Christian-Doctrine) were used to check the standard terms and the standard divisions of doctrine, and of the history of the churches.\n- Structure and disciplines: the Faculty of Orthodox Theology “Justinian Patriarhul”, University of Bucharest: [faculty page at unibuc.ro](https://unibuc.ro/studii/facultati/facultatea-de-teologie-ortodoxa/) (programmes, departments), the faculty's [document pages and course-sheet index](https://ftoub.unibuc.ro/documente/planuri-de-invatamant/), the [licence timetables 2025–2026](https://ftoub.unibuc.ro/wp-content/uploads/2025/12/STUDII-UNIVERSITARE-DE-LICENTA_S1.pdf) (course names of the Pastorală, Asistență socială and Artă sacră programmes), the [master admission notice 2026](https://ftoub.unibuc.ro/wp-content/uploads/2026/02/Precizari-admitere-master-FTOUB-2026.pdf) (list of master's programmes), the [self-evaluation report 2023–2024](https://ftoub.unibuc.ro/wp-content/uploads/2025/03/NC-1.FTOUB-Raport-autoevaluare-2023-2024-.pdf) (programmes and departments), the page of the master [Spiritualitate creștină și viață sănătoasă](https://ftoub.unibuc.ro/un-nou-master-la-facultatea-de-teologie/), and the [doctoral study plan 2024–2028](https://doctorat.ftoub.unibuc.ro/wp-content/uploads/2026/01/Plan-invatamant-SD-2024-2028.pdf) of the Doctoral School “Dumitru Stăniloae”.\n- Complementary curricula (full lists of licence and master courses with their Romanian names): Faculty of Orthodox Theology, Babeș-Bolyai University: [Teologie Ortodoxă Pastorală](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Teologie-Ortodoxa-Pastorala-.pdf), [Teologie Ortodoxă Didactică](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Teologie-Ortodoxa-Didactica-.pdf), [Teologie Ortodoxă Asistență Socială](https://ot.ubbcluj.ro/wp-content/uploads/2025/06/Plan_TOAS_FINALsemnat.pdf), [Artă Sacră](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Arta-Sacra.pdf) and the master programmes [Pastorație și viață liturgică](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Pastoratie-si-viata-liturgica.pdf) and [Doctrină, hermeneutică și istorie bisericească](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Doctrina-hermeneutica-si-istorie-bisericeasca.pdf). They support the names of disciplines and the optional courses that FTOUB also teaches under similar titles.\n- The descriptions are written in plain words from standard reference knowledge, not copied from the sources above, which support the structure, the names of disciplines and the article links. Points on which the traditions differ (for example Nestorianism, the Filioque, purgatory, the sacraments, the priesthood, the ordination of women) are worded so as not to take a side.\n",
  "readMore": {
   "label": "Encyclopaedia Britannica",
   "search": "https://www.britannica.com/search?query={q}"
@@ -1251,7 +1253,8 @@
    "aliases": [
     "Dialectical Theology",
     "Neo-ortodoxie",
-    "Teologie dialectică"
+    "Teologie dialectică",
+    "Teologia dialectică"
    ],
    "desc": "The Protestant reaction to liberal theology after the First World War, led by [[Karl Barth]], which stresses God's sovereign revelation in Christ.",
    "extra": "",
@@ -1303,7 +1306,9 @@
    "cat": "movements",
    "name": "Ressourcement",
    "aliases": [
-    "Nouvelle Théologie"
+    "Nouvelle Théologie",
+    "Nouvelle théologie",
+    "Noua teologie"
    ],
    "desc": "The 20th-century Catholic movement of return to the sources (Scripture and the Church Fathers), which shaped the Second Vatican Council.",
    "extra": "",
@@ -2041,7 +2046,9 @@
    "name": "Apokatastasis",
    "aliases": [
     "Universalism",
-    "Apocatastază"
+    "Apocatastază",
+    "Universal Salvation",
+    "Universalismul"
    ],
    "desc": "The hope or teaching (Greek *apokatastasis*) that all creation, humans included, will finally be restored to God. Associated with [[Origen]] and [[Gregory of Nyssa]]; rejected by the Church in the form attributed to Origen (6th century), while some theologians keep a hope for universal salvation.",
    "extra": "",
@@ -2942,6 +2949,10 @@
     "period": [
      "Patristic Period"
     ]
+   },
+   "ref": {
+    "label": "The Theology of the Council of Nicaea (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheTheologyoftheCouncilofNicaea"
    }
   },
   {
@@ -7098,8 +7109,7 @@
      "Post-Byzantine Period"
     ],
     "authors": [
-     "Peter Mogila",
-     "Dositheus of Jerusalem"
+     "Peter Mogila"
     ]
    }
   },
@@ -8041,24 +8051,6 @@
   },
   {
    "cat": "authors",
-   "name": "Germanus of Constantinople",
-   "aliases": [
-    "Gherman al Constantinopolului"
-   ],
-   "desc": "",
-   "extra": "",
-   "rel": {
-    "period": [
-     "Patristic Period",
-     "Medieval Theology"
-    ],
-    "subfield": [
-     "Liturgical Theology"
-    ]
-   }
-  },
-  {
-   "cat": "authors",
    "name": "Gregory of Sinai",
    "aliases": [
     "Grigorie Sinaitul"
@@ -8134,23 +8126,6 @@
    "name": "Cyril Lucaris",
    "aliases": [
     "Chiril Lucaris"
-   ],
-   "desc": "",
-   "extra": "",
-   "rel": {
-    "period": [
-     "Reformation Era"
-    ],
-    "movements": [
-     "Eastern Orthodoxy"
-    ]
-   }
-  },
-  {
-   "cat": "authors",
-   "name": "Dositheus of Jerusalem",
-   "aliases": [
-    "Dositei al Ierusalimului"
    ],
    "desc": "",
    "extra": "",
@@ -8266,23 +8241,6 @@
     ],
     "subfield": [
      "Social Theology"
-    ]
-   }
-  },
-  {
-   "cat": "authors",
-   "name": "Emil Brunner",
-   "aliases": [
-    "Emil Brunner"
-   ],
-   "desc": "Swiss Reformed theologian (1889–1966), a leading figure of dialectical theology.",
-   "extra": "",
-   "rel": {
-    "period": [
-     "Contemporary Theology"
-    ],
-    "movements": [
-     "Neo-Orthodoxy"
     ]
    }
   },
@@ -8830,6 +8788,3728 @@
     ],
     "subfield": [
      "History of the Romanian Orthodox Church"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Political Theology",
+   "aliases": [
+    "Teologie politică",
+    "Orthodox Political Theology"
+   ],
+   "desc": "Theological reflection on power, the state, law and public order, and on the relation between the Church and the political community.",
+   "extra": "",
+   "ref": {
+    "label": "Orthodox Political Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/OrthodoxPoliticalTheology"
+   },
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Public Theology",
+   "aliases": [
+    "Teologie publică"
+   ],
+   "desc": "Theology addressed to the public sphere: how churches and theologians speak on questions of common concern in terms open to people of other convictions.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ],
+    "subfield": [
+     "Social Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology of Religions",
+   "aliases": [
+    "Teologia religiilor",
+    "Christian Theology of Religions"
+   ],
+   "desc": "Christian reflection on the meaning and the standing of other religions; its classic positions are [[Exclusivism]], [[Inclusivism]] and [[Religious Pluralism]].",
+   "extra": "",
+   "ref": {
+    "label": "Christian Theology of Religions (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/ChristianTheologyofReligions"
+   },
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Fundamental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Comparative Theology",
+   "aliases": [
+    "Teologia comparată a religiilor",
+    "Comparative Theology of Religions"
+   ],
+   "desc": "Theology that studies the texts and doctrines of another religion in depth, and reflects on its own faith in the light of that study.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology of Religions"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Jewish Theology",
+   "aliases": [
+    "Teologie iudaică",
+    "Iudaism",
+    "Jewish Thought"
+   ],
+   "desc": "Reflection within Judaism on God, the covenant, the Torah, ethics, suffering and redemption, from rabbinic and mystical tradition to modern and post-Holocaust thought.",
+   "extra": "",
+   "ref": {
+    "label": "Judaism section (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Judaism/articles"
+   },
+   "rel": {
+    "subfield": [
+     "History and Philosophy of Religions"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Islamic Theology",
+   "aliases": [
+    "Teologie islamică",
+    "Kalām",
+    "Islam"
+   ],
+   "desc": "Reflection within Islam on God's oneness (tawḥīd), prophecy, the human being, ethics and the end of time, including the discursive tradition of kalām and the mystical tradition of Sufism.",
+   "extra": "",
+   "ref": {
+    "label": "Islam section (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Islam/articles"
+   },
+   "rel": {
+    "subfield": [
+     "History and Philosophy of Religions"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ecotheology",
+   "aliases": [
+    "Ecoteologie",
+    "Teologie ecologică"
+   ],
+   "desc": "Theological reflection on the natural environment, creation and the human responsibility for it.",
+   "extra": "",
+   "ref": {
+    "label": "Ecotheology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Ecotheology"
+   },
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Doctrine of Creation"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology and Economics",
+   "aliases": [
+    "Teologie și economie",
+    "Etică economică",
+    "Economics"
+   ],
+   "desc": "The relation of Christian faith to wealth, work, property, debt and economic systems.",
+   "extra": "",
+   "ref": {
+    "label": "Economics (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Economics"
+   },
+   "rel": {
+    "subfield": [
+     "Social Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology and Technology",
+   "aliases": [
+    "Teologie și tehnologie"
+   ],
+   "desc": "Theological reflection on technology, from tools and media to computing and artificial intelligence, and on what it means for the human being.",
+   "extra": "",
+   "ref": {
+    "label": "Theology and Technology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyandTechnology"
+   },
+   "rel": {
+    "subfield": [
+     "Theology and Science"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology and Evolution",
+   "aliases": [
+    "Teologie și evoluție"
+   ],
+   "desc": "The relation of Christian doctrine, in particular creation and the human being, to evolutionary biology.",
+   "extra": "",
+   "ref": {
+    "label": "Theology and Evolution (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyandEvolution"
+   },
+   "rel": {
+    "subfield": [
+     "Theology and Science"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology and Neuroscience",
+   "aliases": [
+    "Teologie și neuroștiințe"
+   ],
+   "desc": "The questions that brain science raises for Christian views of the soul, freedom, religious experience and the person.",
+   "extra": "",
+   "ref": {
+    "label": "Theology and Neuroscience (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyandNeuroscience"
+   },
+   "rel": {
+    "subfield": [
+     "Theology and Science"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology and the Cognitive Science of Religion",
+   "aliases": [
+    "Teologie și știința cognitivă a religiei",
+    "Cognitive Science of Religion"
+   ],
+   "desc": "The theological assessment of scientific theories that explain religious belief by the workings of the human mind.",
+   "extra": "",
+   "ref": {
+    "label": "Theology and the Cognitive Science of Religion (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyandtheCognitiveScienceofReligion"
+   },
+   "rel": {
+    "subfield": [
+     "Theology and Science"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology and Psychiatry",
+   "aliases": [
+    "Teologie și psihiatrie"
+   ],
+   "desc": "The relation of Christian understandings of the person, suffering and healing to psychiatry and mental health care.",
+   "extra": "",
+   "ref": {
+    "label": "Theology and Psychiatry (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyandPsychiatry"
+   },
+   "rel": {
+    "subfield": [
+     "Theology and Medicine"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology and Literature",
+   "aliases": [
+    "Teologie și literatură",
+    "Literature and Theology"
+   ],
+   "desc": "The study of how literature draws on, questions and renews Christian themes, and of what theology can learn from it.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology and Culture"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Philosophical Theology",
+   "aliases": [
+    "Teologie filosofică",
+    "Philosophy of Christian Religion"
+   ],
+   "desc": "The philosophical examination of the concepts and arguments of Christian doctrine, such as the divine attributes, the Trinity and the Incarnation.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Fundamental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Biblical Criticism",
+   "aliases": [
+    "Critică biblică"
+   ],
+   "desc": "The scholarly study of the Bible's texts, sources, forms and history; it comprises [[Textual Criticism]] and the literary and historical criticisms of the biblical writings.",
+   "extra": "",
+   "ref": {
+    "label": "Biblical Criticism and Modern Science (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/BiblicalCriticismandModernScience"
+   },
+   "rel": {
+    "subfield": [
+     "Biblical Hermeneutics"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Textual Criticism",
+   "aliases": [
+    "Critica textuală",
+    "Critică textuală"
+   ],
+   "desc": "The study of the manuscripts and versions of the Bible, in order to establish the most probable original wording.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biblical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Biblical Archaeology",
+   "aliases": [
+    "Arheologie biblică",
+    "Geografie biblică"
+   ],
+   "desc": "The study of the material remains of the lands and peoples of the Bible, in order to illuminate the biblical texts and their world.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biblical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Hagiography",
+   "aliases": [
+    "Hagiografie",
+    "Studiul vieților sfinților"
+   ],
+   "desc": "The study of the lives and cult of the saints, and the writing of their lives (*vitae*, synaxaria).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Church History"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "World Christianity",
+   "aliases": [
+    "Creștinismul mondial",
+    "Global Christianity"
+   ],
+   "desc": "The study of Christianity as a global religion, whose majority now lives in Africa, Asia and Latin America.",
+   "extra": "",
+   "ref": {
+    "label": "World Christianity (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/WorldChristianity"
+   },
+   "rel": {
+    "subfield": [
+     "Church History",
+     "Missiology"
+    ]
+   }
+  },
+  {
+   "cat": "period",
+   "name": "Second Temple Period",
+   "aliases": [
+    "Perioada celui de-al Doilea Templu",
+    "Epoca intertestamentară",
+    "Intertestamental Period"
+   ],
+   "desc": "The period from the rebuilding of the Jerusalem Temple (c. 516 BC) to its destruction (AD 70): the setting of the late Old Testament writings, the [[Septuagint]], apocalyptic literature and the world in which Christianity arose.",
+   "extra": "",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Carolingian Period",
+   "aliases": [
+    "Perioada carolingiană",
+    "Epoca carolingiană"
+   ],
+   "desc": "The age of the Carolingian rulers in the West (c. 750–900), with Charlemagne's court revival of learning and the early disputes over the [[Filioque]] and images.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ]
+   }
+  },
+  {
+   "cat": "period",
+   "name": "High Middle Ages",
+   "aliases": [
+    "Evul Mediu înalt",
+    "Evul Mediu clasic"
+   ],
+   "desc": "The period c. 1000–1300 in the West: the rise of the universities, the papal reform, the [[Great Schism]] and the golden age of [[Scholasticism]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ]
+   }
+  },
+  {
+   "cat": "period",
+   "name": "Enlightenment Era",
+   "aliases": [
+    "Epoca Luminilor",
+    "Iluminism"
+   ],
+   "desc": "The late 17th and the 18th century, when reason, natural religion and historical criticism of the Bible reshaped Western theology, in reaction and response to [[Pietism]] and orthodoxy.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ]
+   }
+  },
+  {
+   "cat": "period",
+   "name": "Nineteenth-Century Theology",
+   "aliases": [
+    "Teologia secolului al XIX-lea"
+   ],
+   "desc": "Theology from c. 1800 to 1914: [[Liberal Theology]], the historical-critical study of the Bible, the Catholic revival and the Oxford Movement, the First Vatican Council and the Russian religious renaissance.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Baptists",
+   "aliases": [
+    "Baptiști",
+    "Baptist Churches",
+    "Biserica Baptistă"
+   ],
+   "desc": "Protestant churches that arose in 17th-century English Separatism and practise [[Believer's Baptism]] and the autonomy of the local congregation.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Quakers",
+   "aliases": [
+    "Cvakeri",
+    "Society of Friends",
+    "Religious Society of Friends"
+   ],
+   "desc": "The Religious Society of Friends, begun in 17th-century England around George Fox, which stresses the inner light and worship without fixed liturgy or ordained clergy.",
+   "extra": "",
+   "ref": {
+    "label": "Quaker Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/QuakerTheology"
+   },
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Puritanism",
+   "aliases": [
+    "Puritanism",
+    "Puritani"
+   ],
+   "desc": "The English and New England movement of the 16th and 17th centuries within Reformed Protestantism that sought a further purification of church and life.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Charismatic Movement",
+   "aliases": [
+    "Mișcarea carismatică",
+    "Charismatic Renewal"
+   ],
+   "desc": "The renewal movement, from the 1960s, that brought an emphasis on the gifts of the Spirit into the older Protestant and Catholic churches; related to [[Pentecostalism]].",
+   "extra": "",
+   "ref": {
+    "label": "Charismatic Gifts (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/CharismaticGifts"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Pentecostalism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Oxford Movement",
+   "aliases": [
+    "Mișcarea de la Oxford",
+    "Tractarianism",
+    "Tractarians"
+   ],
+   "desc": "The Anglican movement begun at Oxford in 1833 (Keble, Newman, Pusey) that recalled the Church of England to its Catholic heritage and to apostolic succession.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Theology"
+    ],
+    "movements": [
+     "Anglicanism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Counter-Reformation",
+   "aliases": [
+    "Contrareforma",
+    "Catholic Reformation",
+    "Reforma catolică"
+   ],
+   "desc": "The renewal of the Catholic Church and its response to the Reformation, shaped by the [[Council of Trent]] and by new orders such as the Jesuits.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Catholic Modernism",
+   "aliases": [
+    "Modernismul catolic",
+    "Modernism"
+   ],
+   "desc": "An early 20th-century effort to reconcile Catholic teaching with modern historical and critical scholarship; condemned by Pope Pius X in 1907.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neo-Scholasticism",
+   "aliases": [
+    "Neoscolastica",
+    "Neoscolasticism",
+    "Neo-Thomism"
+   ],
+   "desc": "The 19th- and 20th-century Catholic revival of scholastic philosophy and theology, especially of [[Thomas Aquinas]], encouraged by Leo XIII's encyclical *Aeterni Patris* (1879).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Theology",
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Thomism",
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Fundamentalism",
+   "aliases": [
+    "Fundamentalism creștin",
+    "Christian Fundamentalism"
+   ],
+   "desc": "The early 20th-century conservative Protestant movement, named after the booklets *The Fundamentals* (1910–1915), that defended [[Biblical Inerrancy]] against liberal theology.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Social Gospel",
+   "aliases": [
+    "Evanghelia socială"
+   ],
+   "desc": "The late 19th- and early 20th-century Protestant movement, associated with Walter Rauschenbusch, that applied Christian ethics to social and economic problems.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ],
+    "subfield": [
+     "Social Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Christian Realism",
+   "aliases": [
+    "Realismul creștin"
+   ],
+   "desc": "The mid-20th-century Protestant approach to ethics and politics, associated with Reinhold Niebuhr, that joins the Christian view of human sin with a concern for justice in an imperfect world.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Moral Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Radical Orthodoxy",
+   "aliases": [
+    "Ortodoxia radicală"
+   ],
+   "desc": "A late 20th-century movement, begun at Cambridge, that criticises secular reason and seeks to renew theology through a Christian Platonist account of [[Participation]].",
+   "extra": "",
+   "ref": {
+    "label": "Participation in the Christian Doctrinal and Philosophical Tradition (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Participation"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Philosophical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Narrative Theology",
+   "aliases": [
+    "Teologie narativă"
+   ],
+   "desc": "A late 20th-century approach that holds that the biblical story, more than propositions or experience, is the primary form of Christian faith and identity.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Hermeneutical Theology",
+   "aliases": [
+    "Teologie hermeneutică"
+   ],
+   "desc": "Theology that understands its task as interpretation, drawing on philosophical hermeneutics (Bultmann, Gadamer, Ricoeur).",
+   "extra": "",
+   "ref": {
+    "label": "Hermeneutical Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/HermeneuticalTheology"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Biblical Hermeneutics"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Franciscan Theology",
+   "aliases": [
+    "Teologia franciscană"
+   ],
+   "desc": "The theological tradition of the Franciscan order, from [[Bonaventure]] and [[John Duns Scotus]] on, marked by the primacy of love and of the will.",
+   "extra": "",
+   "ref": {
+    "label": "Franciscan Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/FranciscanTheology"
+   },
+   "rel": {
+    "period": [
+     "Scholastic Period"
+    ],
+    "movements": [
+     "Mendicant Orders",
+     "Scholasticism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Protestant Scholasticism",
+   "aliases": [
+    "Scolastica protestantă",
+    "Protestant Orthodoxy",
+    "Ortodoxia protestantă"
+   ],
+   "desc": "The systematic theology of the 16th- and 17th-century Lutheran and Reformed schools, which used the methods of scholasticism to teach the Reformation doctrines.",
+   "extra": "",
+   "ref": {
+    "label": "Protestant Scholasticism (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/ProtestantScholasticism"
+   },
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Christian Humanism",
+   "aliases": [
+    "Umanismul creștin",
+    "Renaissance Humanism"
+   ],
+   "desc": "The Renaissance movement of Erasmus and others that returned to the sources (*ad fontes*), the Bible and the Fathers, to renew learning and piety.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Theological Interpretation of Scripture",
+   "aliases": [
+    "Interpretarea teologică a Scripturii"
+   ],
+   "desc": "A recent movement that reads the Bible as Christian Scripture, within the Church and its rule of faith, and not only as a historical document.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Biblical Hermeneutics"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Contextual Theology",
+   "aliases": [
+    "Teologie contextuală",
+    "Contextual Theologies"
+   ],
+   "desc": "The family of theologies that deliberately start from a particular culture, social location or experience, such as [[Liberation Theology]], [[Black Theology]] or [[African Theology]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Missiology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Black Theology",
+   "aliases": [
+    "Teologie neagră",
+    "Teologia neagră"
+   ],
+   "desc": "Theology that arose in the United States in the 1960s (James Cone) from the experience of Black Americans and interprets the Gospel as liberation from oppression.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ],
+    "authors": [
+     "James Cone"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Womanist Theology",
+   "aliases": [
+    "Teologie womanistă"
+   ],
+   "desc": "Theology from the experience of Black women, which criticises both white feminist theology and male-dominated Black theology.",
+   "extra": "",
+   "ref": {
+    "label": "Womanist Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/WomanistTheology"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Queer Theology",
+   "aliases": [
+    "Teologie queer"
+   ],
+   "desc": "Theology that reads Christian faith from the experience of lesbian, gay, bisexual, transgender and queer people.",
+   "extra": "",
+   "ref": {
+    "label": "Queer Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/QueerTheology"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Disability Theology",
+   "aliases": [
+    "Teologia dizabilității"
+   ],
+   "desc": "Theology that reflects on disability, embodiment and the church's welcome of disabled people.",
+   "extra": "",
+   "ref": {
+    "label": "Disability Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/DisabilityTheology"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Minjung Theology",
+   "aliases": [
+    "Teologia minjung"
+   ],
+   "desc": "A Korean theology of the 1970s that sees God at work in the suffering and struggle of the *minjung*, the common people.",
+   "extra": "",
+   "ref": {
+    "label": "Minjung Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/MinjungTheology"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "African Theology",
+   "aliases": [
+    "Teologie africană",
+    "Theology in Africa"
+   ],
+   "desc": "Christian reflection in Africa, which seeks to express the faith in African cultures and addresses questions such as inculturation, ancestors, healing and liberation.",
+   "extra": "",
+   "ref": {
+    "label": "Theology in Africa (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyinAfrica"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Indian Christian Theology",
+   "aliases": [
+    "Teologie creștină indiană",
+    "Theology in India"
+   ],
+   "desc": "Christian reflection in India, in dialogue with Hindu thought and with the situation of the poor and the Dalits.",
+   "extra": "",
+   "ref": {
+    "label": "Theology in India (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyinIndia"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Chinese Christian Theology",
+   "aliases": [
+    "Teologie creștină chineză"
+   ],
+   "desc": "Christian reflection in China from the Jesuit mission to the present, in encounter with Confucian, Daoist and Buddhist thought.",
+   "extra": "",
+   "ref": {
+    "label": "Chinese Christian Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/ChineseChristianTheology"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Arabic Christian Theology",
+   "aliases": [
+    "Teologie creștină arabă"
+   ],
+   "desc": "The theology written in Arabic by Christians living under Islamic rule from the early Middle Ages onward, which expresses Christian doctrine in the language of its Muslim neighbours.",
+   "extra": "",
+   "ref": {
+    "label": "Arabic Christian Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/ArabicChristianTheology"
+   },
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Messianic Judaism",
+   "aliases": [
+    "Iudaismul mesianic",
+    "Messianic Jewish Theology"
+   ],
+   "desc": "The movement of Jews who believe in Jesus as Messiah and keep a Jewish identity and practice.",
+   "extra": "",
+   "ref": {
+    "label": "Messianic Jewish Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/MessianicJewishTheology"
+   },
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Coptic Orthodox Church",
+   "aliases": [
+    "Biserica Coptă Ortodoxă",
+    "Biserica Coptă",
+    "Copts"
+   ],
+   "desc": "The Oriental Orthodox church of Egypt, which traces itself to the apostle Mark and the see of Alexandria.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Oriental Orthodoxy"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Armenian Apostolic Church",
+   "aliases": [
+    "Biserica Apostolică Armeană",
+    "Biserica Armeană"
+   ],
+   "desc": "The national church of Armenia, an Oriental Orthodox church that counts Armenia as the first state to adopt Christianity (early 4th century).",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Oriental Orthodoxy"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Ethiopian Orthodox Tewahedo Church",
+   "aliases": [
+    "Biserica Ortodoxă Etiopiană",
+    "Biserica Ortodoxă Tewahedo"
+   ],
+   "desc": "The Oriental Orthodox church of Ethiopia (and Eritrea), whose name *Tewahedo* means “made one”, referring to the unity of Christ's nature.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Oriental Orthodoxy"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Syriac Orthodox Church",
+   "aliases": [
+    "Biserica Siriacă Ortodoxă",
+    "Biserica Ortodoxă Siriană",
+    "Syrian Orthodox Church"
+   ],
+   "desc": "The Oriental Orthodox church of the patriarchate of Antioch, whose liturgical language is Syriac.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Oriental Orthodoxy"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Romanian Greek Catholic Church",
+   "aliases": [
+    "Biserica Română Unită cu Roma",
+    "Biserica Greco-Catolică Română"
+   ],
+   "desc": "The Romanian Eastern Catholic church of Byzantine rite, in communion with Rome since the early 18th century in Transylvania, banned in 1948 and restored in 1990.",
+   "extra": "",
+   "rel": {
+    "movements": [
+     "Eastern Catholic Churches"
+    ],
+    "period": [
+     "Modern Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Hasidism",
+   "aliases": [
+    "Hasidism",
+    "Hasidismul"
+   ],
+   "desc": "The Jewish pietist movement that began in 18th-century Eastern Europe around the Baal Shem Tov, with a mystical and joyful devotion.",
+   "extra": "",
+   "ref": {
+    "label": "Hasidism: Its Thought and Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Judaism/Hasidism"
+   },
+   "rel": {
+    "subfield": [
+     "Jewish Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Kabbalah",
+   "aliases": [
+    "Cabala",
+    "Cabbala",
+    "Kabala"
+   ],
+   "desc": "The mystical tradition of Judaism, centred in the Middle Ages on the *Zohar*, which speaks of the hidden structure of God and creation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Jewish Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Sufism",
+   "aliases": [
+    "Sufismul",
+    "Islamic Mysticism"
+   ],
+   "desc": "The mystical tradition of Islam, which seeks the direct knowledge and love of God through spiritual discipline.",
+   "extra": "",
+   "ref": {
+    "label": "Sufism (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Islam/Sufism"
+   },
+   "rel": {
+    "subfield": [
+     "Islamic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Source Criticism",
+   "aliases": [
+    "Critica izvoarelor",
+    "Literary Criticism (Biblical)"
+   ],
+   "desc": "The study of the written sources behind a biblical book; its best-known result is the [[Documentary Hypothesis]] for the Pentateuch.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Modern Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Form Criticism",
+   "aliases": [
+    "Critica formelor",
+    "Formgeschichte"
+   ],
+   "desc": "The method that classifies the units of biblical tradition by their literary form (such as saying, parable, miracle story) and asks about their setting in life; developed by Hermann Gunkel for the Old Testament and by Dibelius and Bultmann for the Gospels.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Nineteenth-Century Theology",
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "Hermann Gunkel",
+     "Rudolf Bultmann"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Redaction Criticism",
+   "aliases": [
+    "Critica redacțională",
+    "Redaktionsgeschichte"
+   ],
+   "desc": "The method that studies how the authors of the biblical books, especially the evangelists, selected, arranged and edited their sources, in order to show their own theological aims.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Narrative Criticism",
+   "aliases": [
+    "Critica narativă"
+   ],
+   "desc": "The reading of biblical books in their final form as stories, attending to plot, characters, setting and point of view.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Rhetorical Criticism",
+   "aliases": [
+    "Critica retorică"
+   ],
+   "desc": "The study of how biblical texts are composed to persuade their audience, using the categories of ancient and modern rhetoric.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Social-Scientific Criticism",
+   "aliases": [
+    "Critica științifico-socială",
+    "Sociological Criticism"
+   ],
+   "desc": "The study of the Bible with the methods of sociology and cultural anthropology, to understand the social world of its writers and first readers.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Canonical Criticism",
+   "aliases": [
+    "Critica canonică",
+    "Canonical Approach"
+   ],
+   "desc": "The approach, associated with Brevard Childs, that reads each biblical book as part of the whole canon and in its final, received form.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Reader-Response Criticism",
+   "aliases": [
+    "Critica receptării",
+    "Critica răspunsului cititorului"
+   ],
+   "desc": "The approach that locates the meaning of a text in the encounter between text and reader, and so attends to the different readings of different communities.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Feminist Biblical Interpretation",
+   "aliases": [
+    "Interpretare biblică feministă"
+   ],
+   "desc": "The reading of the Bible that asks how its texts treat women and how patriarchal assumptions shaped them and their interpretation, and which also recovers women's stories.",
+   "extra": "",
+   "ref": {
+    "label": "Feminist Biblical Interpretation (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/FeministBiblicalInterpretation"
+   },
+   "rel": {
+    "subfield": [
+     "Biblical Criticism"
+    ],
+    "movements": [
+     "Feminist Theology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Two-Source Hypothesis",
+   "aliases": [
+    "Ipoteza celor două izvoare",
+    "Markan Priority",
+    "Two-Document Hypothesis"
+   ],
+   "desc": "The solution of the [[Synoptic Problem]] that holds that Matthew and Luke both used the Gospel of Mark and a lost collection of sayings, the [[Q Source]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "New Testament Studies",
+     "Biblical Criticism"
+    ],
+    "period": [
+     "Nineteenth-Century Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Allegorical Interpretation",
+   "aliases": [
+    "Interpretarea alegorică",
+    "Allegorical Exegesis",
+    "Alegorism"
+   ],
+   "desc": "The reading of Scripture that looks beyond the literal sense for a deeper spiritual meaning; characteristic of the [[Alexandrian School]] and of [[Origen]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Hermeneutics"
+    ],
+    "movements": [
+     "Alexandrian School"
+    ],
+    "authors": [
+     "Origen"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Fourfold Sense of Scripture",
+   "aliases": [
+    "Cele patru sensuri ale Scripturii",
+    "Quadriga",
+    "Four Senses of Scripture"
+   ],
+   "desc": "The medieval scheme that distinguishes the literal sense from three spiritual senses: the allegorical (what to believe), the moral (what to do) and the anagogical (what to hope).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Biblical Hermeneutics"
+    ],
+    "period": [
+     "Medieval Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Salvation History",
+   "aliases": [
+    "Istoria mântuirii",
+    "Heilsgeschichte",
+    "Istoria sfântă"
+   ],
+   "desc": "The view that the Bible tells of God's saving acts in history, from creation to the consummation, with Christ as its centre; developed by Oscar Cullmann and Gerhard von Rad.",
+   "extra": "",
+   "ref": {
+    "label": "Salvation in the Bible (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/SalvationintheBible"
+   },
+   "rel": {
+    "subfield": [
+     "Biblical Hermeneutics",
+     "Soteriology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "Oscar Cullmann",
+     "Gerhard von Rad"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "New Perspective on Paul",
+   "aliases": [
+    "Noua perspectivă asupra lui Pavel"
+   ],
+   "desc": "A scholarly approach, after E. P. Sanders (1977), that reads Paul's teaching on the Law and justification against the background of Second Temple Judaism and not of the Reformation debates.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "New Testament Studies"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "N. T. Wright"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Ransom Theory",
+   "aliases": [
+    "Teoria răscumpărării",
+    "Ransom Theory of Atonement"
+   ],
+   "desc": "The view, found in many Fathers, that Christ's death was a ransom that freed humanity from the power of sin, death and the devil.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ],
+    "period": [
+     "Patristic Period"
+    ],
+    "authors": [
+     "Origen"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Recapitulation",
+   "aliases": [
+    "Recapitularea",
+    "Anakephalaiosis"
+   ],
+   "desc": "[[Irenaeus of Lyon|Irenaeus]]'s teaching that Christ, the new Adam, sums up the whole history of humanity in himself and so renews and heals it.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology",
+     "Christology"
+    ],
+    "period": [
+     "Ante-Nicene Period"
+    ],
+    "authors": [
+     "Irenaeus of Lyon"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Moral Influence Theory",
+   "aliases": [
+    "Teoria influenței morale",
+    "Exemplarism",
+    "Moral Exemplar Theory"
+   ],
+   "desc": "The view, associated with [[Peter Abelard]], that Christ's life and death save by awakening love in human hearts; a theme in many later liberal accounts of the atonement.",
+   "extra": "",
+   "ref": {
+    "label": "Jesus as the Pattern of Love in Atonement (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/JesusasthePatternofLoveinAtonement"
+   },
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ],
+    "period": [
+     "High Middle Ages"
+    ],
+    "authors": [
+     "Peter Abelard"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Kenotic Christology",
+   "aliases": [
+    "Hristologia kenotică"
+   ],
+   "desc": "A Christology that, from Philippians 2:7, holds that in becoming man the Son in some way gave up or limited divine attributes; developed especially in the 19th century.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Christology"
+    ],
+    "period": [
+     "Nineteenth-Century Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Christology from Above and from Below",
+   "aliases": [
+    "Hristologia de sus și de jos",
+    "Christology from Below"
+   ],
+   "desc": "Two ways of doing Christology: from the eternal Son who became man (the approach of the Fathers and councils) or from the human Jesus of history, as Pannenberg urged.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Christology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "Wolfhart Pannenberg"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Miaphysitism",
+   "aliases": [
+    "Miaphysite Christology",
+    "Miafizitism"
+   ],
+   "desc": "The Christology of the Oriental Orthodox churches: the one incarnate nature of God the Word, which is both fully divine and fully human, in the formula of [[Cyril of Alexandria]]; they reject the [[Council of Chalcedon]]'s two-natures formula but also condemn Eutyches.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Christology"
+    ],
+    "period": [
+     "Age of the Great Councils"
+    ],
+    "movements": [
+     "Oriental Orthodoxy"
+    ],
+    "authors": [
+     "Cyril of Alexandria"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Immanent and Economic Trinity",
+   "aliases": [
+    "Treimea imanentă și economică",
+    "Economic Trinity"
+   ],
+   "desc": "The distinction between God as he is in himself (the immanent Trinity) and as he acts in creation and salvation (the economic Trinity); [[Karl Rahner]] held that they are identical.",
+   "extra": "",
+   "ref": {
+    "label": "Immanent and Economic Trinity (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/ImmanentandEconomicTrinity"
+   },
+   "rel": {
+    "subfield": [
+     "Trinitarian Theology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "Karl Rahner"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Classical Theism",
+   "aliases": [
+    "Teismul clasic"
+   ],
+   "desc": "The view of God common to the Fathers, the medieval doctors and the Reformers: God is simple, eternal, unchanging, impassible and the source of all being.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology Proper",
+     "Philosophical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Open Theism",
+   "aliases": [
+    "Teismul deschis"
+   ],
+   "desc": "A view, put forward from the 1990s, that God has real give-and-take with creatures and does not know free future acts beforehand as settled facts.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology Proper",
+     "Philosophical Theology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Analogy of Being",
+   "aliases": [
+    "Analogia entis",
+    "Analogia ființei"
+   ],
+   "desc": "The teaching that what we say of creatures and of God is neither wholly the same nor wholly different in meaning, since creatures share in God's being; central to Thomism and rejected by [[Karl Barth]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology Proper",
+     "Fundamental Theology"
+    ],
+    "movements": [
+     "Thomism"
+    ],
+    "authors": [
+     "Thomas Aquinas",
+     "Karl Barth"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Exclusivism",
+   "aliases": [
+    "Exclusivismul"
+   ],
+   "desc": "The view in the theology of religions that salvation depends on explicit faith in Jesus Christ, so that other religions do not save.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology of Religions"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Inclusivism",
+   "aliases": [
+    "Incluzivismul"
+   ],
+   "desc": "The view that salvation is made possible only through Christ but may reach people outside the visible Church or explicit faith; an example is [[Karl Rahner]]'s idea of the “anonymous Christian”.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology of Religions"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "Karl Rahner"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Religious Pluralism",
+   "aliases": [
+    "Pluralismul religios",
+    "Pluralism (Theology of Religions)"
+   ],
+   "desc": "The view, defended by John Hick, that the great religions are different and equally valid responses to the one ultimate reality.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology of Religions"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "John Hick"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Premillennialism",
+   "aliases": [
+    "Premilenarismul",
+    "Premillennialism"
+   ],
+   "desc": "The view that Christ will return before the thousand years of Revelation 20 and reign on earth for that period.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Eschatology"
+    ],
+    "period": [
+     "Patristic Period",
+     "Modern Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Postmillennialism",
+   "aliases": [
+    "Postmilenarismul"
+   ],
+   "desc": "The view that Christ will return after a golden age of the Gospel's success, the “millennium”.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Eschatology"
+    ],
+    "period": [
+     "Modern Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Amillennialism",
+   "aliases": [
+    "Amilenarismul"
+   ],
+   "desc": "The view that the thousand years of Revelation 20 are symbolic and describe the present age of the Church; it was the main view of [[Augustine of Hippo]] and of most of the later tradition.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Eschatology"
+    ],
+    "period": [
+     "Patristic Period"
+    ],
+    "authors": [
+     "Augustine of Hippo"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Annihilationism",
+   "aliases": [
+    "Anihilarea",
+    "Conditional Immortality",
+    "Anihilaționism"
+   ],
+   "desc": "The view that the lost will finally cease to exist, and will not suffer endlessly; a minority position that is debated among Christians.",
+   "extra": "",
+   "ref": {
+    "label": "Hell (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Hell"
+   },
+   "rel": {
+    "subfield": [
+     "Eschatology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Consubstantiation",
+   "aliases": [
+    "Consubstanțiere"
+   ],
+   "desc": "A term often applied to the Lutheran teaching that the body and blood of Christ are present “in, with and under” the bread and wine; Lutherans themselves speak of a “sacramental union”.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology"
+    ],
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Lutheranism"
+    ],
+    "authors": [
+     "Martin Luther"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Memorialism",
+   "aliases": [
+    "Memorialism",
+    "Memorialismul"
+   ],
+   "desc": "The view, associated with [[Huldrych Zwingli]], that the Eucharist is above all a remembrance of Christ's death, and not a presence of his body.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology"
+    ],
+    "period": [
+     "Reformation Era"
+    ],
+    "authors": [
+     "Huldrych Zwingli"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Spiritual Presence (Eucharist)",
+   "aliases": [
+    "Prezența spirituală",
+    "Calvinist Eucharistic Doctrine"
+   ],
+   "desc": "[[John Calvin]]'s teaching that Christ is truly present in the Eucharist and received by faith, through the power of the Holy Spirit.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology"
+    ],
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ],
+    "authors": [
+     "John Calvin"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Ex Opere Operato",
+   "aliases": [
+    "Ex opere operato"
+   ],
+   "desc": "The Catholic teaching that a sacrament, validly given, is effective by the action of Christ himself, and not by the holiness of the minister.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ],
+    "period": [
+     "Scholastic Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Communion Ecclesiology",
+   "aliases": [
+    "Eclesiologia de comuniune",
+    "Eclesiologia comuniunii"
+   ],
+   "desc": "The understanding of the Church as a communion (*koinonia*) with the Trinity and among believers, which became prominent in the 20th century and at the [[Second Vatican Council]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Invisible Church",
+   "aliases": [
+    "Biserica nevăzută",
+    "Visible and Invisible Church"
+   ],
+   "desc": "The Reformation distinction between the visible Church and the invisible Church known to God, the company of all the elect.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ],
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Episcopal Polity",
+   "aliases": [
+    "Guvernare episcopală",
+    "Episcopalism"
+   ],
+   "desc": "Church government by bishops in the apostolic succession, as in the Orthodox, Catholic, Oriental and Anglican churches.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Presbyterian Polity",
+   "aliases": [
+    "Guvernare prezbiteriană",
+    "Presbyterianism"
+   ],
+   "desc": "Church government by elders (presbyters) in councils: the local session, the regional presbytery and the synod; characteristic of the Reformed churches.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Congregational Polity",
+   "aliases": [
+    "Guvernare congregațională",
+    "Congregationalism"
+   ],
+   "desc": "Church government in which each local congregation governs itself, as among Baptists and Congregationalists.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Believers' Church",
+   "aliases": [
+    "Biserica credincioșilor"
+   ],
+   "desc": "The ideal, from the Radical Reformation, of a church of persons who freely confess their faith, and not of a whole population; basis of [[Believer's Baptism]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ],
+    "movements": [
+     "Anabaptism"
+    ],
+    "period": [
+     "Reformation Era"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Women's Ordination",
+   "aliases": [
+    "Hirotonia femeilor",
+    "Ordinarea femeilor"
+   ],
+   "desc": "The question whether women may be ordained to the diaconate, priesthood or episcopate; the churches answer it differently.",
+   "extra": "",
+   "ref": {
+    "label": "Ordained Ministries (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/OrdainedMinistries"
+   },
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Mimetic Theory",
+   "aliases": [
+    "Teoria mimetică",
+    "Mimetic Desire"
+   ],
+   "desc": "[[René Girard]]'s theory that human desire is imitative and generates rivalry and scapegoating, which Christ's death exposes and ends.",
+   "extra": "",
+   "ref": {
+    "label": "René Girard and Mimetic Theory (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/ReneGirardandMimeticTheory"
+   },
+   "rel": {
+    "subfield": [
+     "Theological Anthropology",
+     "Soteriology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "René Girard"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Reformed Epistemology",
+   "aliases": [
+    "Epistemologie reformată"
+   ],
+   "desc": "The view, defended by Alvin Plantinga and others, that belief in God can be rational without arguments, as a “properly basic” belief.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Philosophical Theology",
+     "Fundamental Theology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Analytic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Method of Correlation",
+   "aliases": [
+    "Metoda corelației"
+   ],
+   "desc": "[[Paul Tillich]]'s method, which correlates the questions raised by human existence with the answers of Christian revelation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Fundamental Theology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "Paul Tillich"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Two Kingdoms Doctrine",
+   "aliases": [
+    "Doctrina celor două regate",
+    "Two Realms"
+   ],
+   "desc": "[[Martin Luther]]'s teaching that God rules the world in two ways, through the Gospel in the Church (the spiritual realm) and through law and the sword in the state (the temporal realm).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Political Theology"
+    ],
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Lutheranism"
+    ],
+    "authors": [
+     "Martin Luther"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Christian Pacifism",
+   "aliases": [
+    "Pacifismul creștin",
+    "Nonviolence"
+   ],
+   "desc": "The conviction that Christ's teaching and example forbid the use of violence and war; held by many Anabaptists and Quakers and by some individuals in other churches.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Moral Theology",
+     "Political Theology"
+    ],
+    "movements": [
+     "Anabaptism",
+     "Quakers"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Just War Theory (Christian)",
+   "aliases": [
+    "Teoria războiului drept",
+    "Just War Tradition"
+   ],
+   "desc": "The tradition, shaped by [[Augustine of Hippo]] and [[Thomas Aquinas]], of the conditions under which a Christian may take part in war: a just cause, a legitimate authority, right intention, and a limit on the means used.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Moral Theology",
+     "Political Theology"
+    ],
+    "authors": [
+     "Augustine of Hippo",
+     "Thomas Aquinas"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Supersessionism",
+   "aliases": [
+    "Supersesionism",
+    "Replacement Theology"
+   ],
+   "desc": "The view that the Church has replaced or fulfilled Israel in God's plan; it is widely criticised today, especially after the Holocaust.",
+   "extra": "",
+   "ref": {
+    "label": "Israel in the Christian Bible (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/IsraelintheChristianBible"
+   },
+   "rel": {
+    "subfield": [
+     "Ecclesiology",
+     "Biblical Hermeneutics"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Post-Holocaust Theology",
+   "aliases": [
+    "Teologia post-Holocaust"
+   ],
+   "desc": "Jewish and Christian theological reflection on the Holocaust and what it means for belief in God, the covenant and the history of Christian anti-Judaism.",
+   "extra": "",
+   "ref": {
+    "label": "Post-Holocaust Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Judaism/PostHolocaustTheology"
+   },
+   "rel": {
+    "subfield": [
+     "Jewish Theology"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Theistic Evolution",
+   "aliases": [
+    "Evoluționism teist",
+    "Evolutionary Creation"
+   ],
+   "desc": "The view that God creates through the process of evolution, so that biological evolution and the Christian doctrine of creation are compatible.",
+   "extra": "",
+   "ref": {
+    "label": "Theology and Evolution (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyandEvolution"
+   },
+   "rel": {
+    "subfield": [
+     "Theology and Evolution",
+     "Doctrine of Creation"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Creationism",
+   "aliases": [
+    "Creaționism",
+    "Young-Earth Creationism"
+   ],
+   "desc": "The view that rejects or limits the evolutionary account and reads the creation narratives of Genesis literally; in its best-known form, a young earth.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Doctrine of Creation",
+     "Theology and Evolution"
+    ],
+    "movements": [
+     "Fundamentalism"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "General Revelation",
+   "aliases": [
+    "Revelația generală",
+    "Revelația naturală"
+   ],
+   "desc": "God's self-disclosure to all people through creation, conscience and history, as distinct from [[Special Revelation]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Fundamental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Special Revelation",
+   "aliases": [
+    "Revelația specială",
+    "Revelația supranaturală"
+   ],
+   "desc": "God's particular self-disclosure in the history of Israel, in Jesus Christ and in the Scriptures.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Fundamental Theology",
+     "Bibliology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Magisterium",
+   "aliases": [
+    "Magisteriul",
+    "Teaching Authority of the Church"
+   ],
+   "desc": "In Catholic teaching, the authority to interpret the word of God, exercised by the pope and the bishops in communion with him.",
+   "extra": "",
+   "ref": {
+    "label": "Magisterial Teaching of John Paul II, Benedict XVI, and Francis (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/MagisterialTeaching"
+   },
+   "rel": {
+    "subfield": [
+     "Fundamental Theology",
+     "Ecclesiology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Rule of Faith",
+   "aliases": [
+    "Regula fidei",
+    "Canonul credinței",
+    "Regula credinței"
+   ],
+   "desc": "The summary of apostolic teaching, preached and confessed in the early Church and used by [[Irenaeus of Lyon|Irenaeus]] and [[Tertullian]] as the key to the true reading of Scripture.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Fundamental Theology",
+     "History of Dogma"
+    ],
+    "period": [
+     "Ante-Nicene Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Development of Doctrine",
+   "aliases": [
+    "Dezvoltarea doctrinei",
+    "Dezvoltarea dogmelor"
+   ],
+   "desc": "The question of how Christian teaching can grow and be made explicit over time while remaining the same faith; the classic discussion is [[John Henry Newman]]'s *Essay on the Development of Christian Doctrine* (1845).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Fundamental Theology",
+     "History of Dogma"
+    ],
+    "authors": [
+     "John Henry Newman"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Lex Orandi, Lex Credendi",
+   "aliases": [
+    "Lex orandi, lex credendi",
+    "Legea rugăciunii, legea credinței"
+   ],
+   "desc": "“The law of prayer is the law of belief”: the principle that the worship of the Church is a source and norm of its doctrine.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Liturgical Theology",
+     "Fundamental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Body of Christ",
+   "aliases": [
+    "Trupul lui Hristos",
+    "Trupul tainic al lui Hristos"
+   ],
+   "desc": "The New Testament image of the Church as the body of which Christ is the head, and the baptised the members.",
+   "extra": "",
+   "ref": {
+    "label": "The Church in the Christian Bible (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheChurchintheChristianBible"
+   },
+   "rel": {
+    "subfield": [
+     "Ecclesiology",
+     "New Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Marks of the Church",
+   "aliases": [
+    "Notele Bisericii",
+    "Atributele Bisericii",
+    "One, Holy, Catholic and Apostolic"
+   ],
+   "desc": "The four marks of the Church confessed in the [[Nicene Creed]]: one, holy, catholic and apostolic; for the Reformers the true marks were the pure preaching of the Word and the right administration of the sacraments.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ordination",
+   "aliases": [
+    "Hirotonia",
+    "Hirotonie",
+    "Sfânta Taină a Preoției"
+   ],
+   "desc": "The rite by which a person is set apart for ministry as bishop, priest or deacon (in some churches, as minister), with the laying on of hands and prayer.",
+   "extra": "",
+   "ref": {
+    "label": "Ordained Ministries (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/OrdainedMinistries"
+   },
+   "rel": {
+    "subfield": [
+     "Sacramental Theology",
+     "Ecclesiology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Divine Attributes",
+   "aliases": [
+    "Atributele dumnezeiești",
+    "Atributele lui Dumnezeu"
+   ],
+   "desc": "The properties ascribed to God, such as holiness, goodness, power, knowledge, eternity and love, and the question how they relate to God's simplicity.",
+   "extra": "",
+   "ref": {
+    "label": "The Goodness, Holiness, and Love of God (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/GoodnessHolinessandLoveofGod"
+   },
+   "rel": {
+    "subfield": [
+     "Theology Proper"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Divine Sovereignty",
+   "aliases": [
+    "Suveranitatea divină",
+    "Suveranitatea lui Dumnezeu"
+   ],
+   "desc": "God's supreme rule over creation and history, and the questions it raises about human freedom, evil and political authority.",
+   "extra": "",
+   "ref": {
+    "label": "Sovereignty (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Sovereignty"
+   },
+   "rel": {
+    "subfield": [
+     "Theology Proper",
+     "Political Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Theological Language",
+   "aliases": [
+    "Limbajul teologic",
+    "Vorbirea despre Dumnezeu"
+   ],
+   "desc": "The question how human words can speak of God: literally, by analogy, by symbol or negatively.",
+   "extra": "",
+   "ref": {
+    "label": "Theological Language (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologicalLanguage"
+   },
+   "rel": {
+    "subfield": [
+     "Fundamental Theology",
+     "Philosophical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Participation",
+   "aliases": [
+    "Participare",
+    "Methexis"
+   ],
+   "desc": "The idea, from Plato and the Fathers, that creatures exist, know and are saved by sharing in the being and life of God.",
+   "extra": "",
+   "ref": {
+    "label": "Participation in the Christian Doctrinal and Philosophical Tradition (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Participation"
+   },
+   "rel": {
+    "subfield": [
+     "Philosophical Theology",
+     "Theology Proper"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Salvation",
+   "aliases": [
+    "Mântuirea",
+    "Mântuire"
+   ],
+   "desc": "The deliverance of human beings from sin and death and their union with God, through Christ; the subject of [[Soteriology]].",
+   "extra": "",
+   "ref": {
+    "label": "Salvation in the Bible (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/SalvationintheBible"
+   },
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Conversion",
+   "aliases": [
+    "Convertirea",
+    "Întoarcerea la Dumnezeu"
+   ],
+   "desc": "The turning of a person to God and to Christian faith, whether as a sudden or a gradual change.",
+   "extra": "",
+   "ref": {
+    "label": "Conversion (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Conversion"
+   },
+   "rel": {
+    "subfield": [
+     "Soteriology",
+     "Missiology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Reconciliation",
+   "aliases": [
+    "Reconcilierea",
+    "Împăcarea"
+   ],
+   "desc": "The restoration of peace between God and humanity through Christ, and among people; a New Testament image of salvation (2 Corinthians 5).",
+   "extra": "",
+   "ref": {
+    "label": "Reconciliation (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Reconciliation"
+   },
+   "rel": {
+    "subfield": [
+     "Soteriology",
+     "Social Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Imputation",
+   "aliases": [
+    "Imputarea",
+    "Imputarea dreptății"
+   ],
+   "desc": "In Protestant doctrine, the reckoning of Christ's righteousness to the believer, who is justified by faith alone.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ],
+    "movements": [
+     "Protestantism"
+    ],
+    "period": [
+     "Reformation Era"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Indulgences",
+   "aliases": [
+    "Indulgențe",
+    "Indulgențele"
+   ],
+   "desc": "In Catholic teaching, the remission before God of temporal punishment for sins already forgiven; their sale was the immediate occasion of the Reformation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology",
+     "Church History"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ],
+    "period": [
+     "Reformation Era"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Beatific Vision",
+   "aliases": [
+    "Vederea fericitoare",
+    "Viziunea beatifică"
+   ],
+   "desc": "The direct vision of God in which the blessed find their fulfilment; a central theme of Western eschatology.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Eschatology"
+    ],
+    "period": [
+     "Scholastic Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Apocalypticism",
+   "aliases": [
+    "Apocaliptica",
+    "Literatura apocaliptică"
+   ],
+   "desc": "The Jewish and Christian outlook and literature that proclaim the revealed end of the present age and God's final victory.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "New Testament Studies",
+     "Eschatology"
+    ],
+    "period": [
+     "Second Temple Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Crucifixion",
+   "aliases": [
+    "Răstignirea",
+    "Trial and Death of Jesus"
+   ],
+   "desc": "The execution of Jesus on the cross under Pontius Pilate; the centre of the Gospel narratives and of Christian teaching on [[Redemption]].",
+   "extra": "",
+   "ref": {
+    "label": "The Trial and Death of Jesus (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TrialandDeathofJesus"
+   },
+   "rel": {
+    "subfield": [
+     "New Testament Studies",
+     "Soteriology",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Exodus",
+   "aliases": [
+    "Ieșirea",
+    "Exodul",
+    "Exodus Motif"
+   ],
+   "desc": "The deliverance of Israel from Egypt, a foundational event of the Old Testament and a pattern for the New Testament's account of salvation.",
+   "extra": "",
+   "ref": {
+    "label": "The Exodus Motif in the Christian Bible (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheExodusMotifintheChristianBible"
+   },
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "New Testament Studies",
+     "Soteriology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Exile",
+   "aliases": [
+    "Exilul",
+    "Exilul babilonian",
+    "Babylonian Exile"
+   ],
+   "desc": "The deportation of Judah to Babylon (6th century BC) and the theological crisis and renewal that followed.",
+   "extra": "",
+   "ref": {
+    "label": "Exile: History, Interpretation, and Theology (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/ExileHistoryInterpretationandTheology"
+   },
+   "rel": {
+    "subfield": [
+     "Old Testament Studies"
+    ],
+    "period": [
+     "Second Temple Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Temple",
+   "aliases": [
+    "Templul",
+    "Templul din Ierusalim"
+   ],
+   "desc": "The Jerusalem Temple as the place of God's dwelling and worship, and its meaning for the New Testament's reading of Christ and the Church.",
+   "extra": "",
+   "ref": {
+    "label": "The Temple in the Christian Bible (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheTempleintheChristianBible"
+   },
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "New Testament Studies"
+    ],
+    "period": [
+     "Second Temple Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Law (Biblical)",
+   "aliases": [
+    "Legea",
+    "Legea lui Moise",
+    "Mosaic Law"
+   ],
+   "desc": "The Law given to Israel through Moses (*Torah*), and the New Testament's discussion of its place in the new covenant.",
+   "extra": "",
+   "ref": {
+    "label": "Law in the Old Testament (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/LawintheOldTestament"
+   },
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "New Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "New Creation",
+   "aliases": [
+    "Creația cea nouă",
+    "Noua creație"
+   ],
+   "desc": "The New Testament theme that in Christ God makes all things new: the believer, the Church and finally the whole cosmos.",
+   "extra": "",
+   "ref": {
+    "label": "New Creation in the Christian Scriptures and Tradition (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/NewCreationintheChristianScripturesandTradition"
+   },
+   "rel": {
+    "subfield": [
+     "Eschatology",
+     "Doctrine of Creation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Q Source",
+   "aliases": [
+    "Izvorul Q",
+    "Q",
+    "Sursa Q"
+   ],
+   "desc": "The hypothetical collection of Jesus' sayings, now lost, that scholars infer from the material shared by Matthew and Luke but absent from Mark.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "New Testament Studies",
+     "Biblical Criticism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Dead Sea Scrolls",
+   "aliases": [
+    "Manuscrisele de la Marea Moartă",
+    "Manuscrisele de la Qumran",
+    "Qumran"
+   ],
+   "desc": "The manuscripts found from 1947 in caves near Qumran, from the 3rd century BC to the 1st century AD, among them the oldest copies of books of the Hebrew Bible.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "Textual Criticism"
+    ],
+    "period": [
+     "Second Temple Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Nag Hammadi Library",
+   "aliases": [
+    "Biblioteca de la Nag Hammadi",
+    "Manuscrisele de la Nag Hammadi"
+   ],
+   "desc": "Thirteen codices found in Egypt in 1945 with Coptic translations of Gnostic and other early Christian writings, among them the Gospel of Thomas.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Patrology",
+     "New Testament Studies"
+    ],
+    "theories": [
+     "Gnosticism"
+    ],
+    "period": [
+     "Ante-Nicene Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Apostolic Fathers",
+   "aliases": [
+    "Părinții apostolici",
+    "Bărbații apostolici"
+   ],
+   "desc": "The earliest Christian writers after the New Testament, such as [[Clement of Rome]], [[Ignatius of Antioch]] and [[Polycarp of Smyrna]], and the *Didache*.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Patrology"
+    ],
+    "period": [
+     "Apostolic Age",
+     "Ante-Nicene Period"
+    ],
+    "authors": [
+     "Clement of Rome",
+     "Ignatius of Antioch",
+     "Polycarp of Smyrna"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Book of Genesis",
+   "aliases": [
+    "Cartea Facerii",
+    "Facerea",
+    "Geneza"
+   ],
+   "desc": "The first book of the Bible: the creation, the fall, the flood and the stories of the patriarchs.",
+   "extra": "",
+   "ref": {
+    "label": "Creation in the Old Testament (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/CreationintheOldTestament"
+   },
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "Doctrine of Creation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Deuteronomistic History",
+   "aliases": [
+    "Istoria deuteronomistă",
+    "Istoria deuteronomistică"
+   ],
+   "desc": "The books from Joshua to Kings, which since Martin Noth (1943) are often seen as one work, shaped by the theology of Deuteronomy.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "Biblical Criticism"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Gospel of John",
+   "aliases": [
+    "Evanghelia după Ioan",
+    "Evanghelia a patra",
+    "Fourth Gospel"
+   ],
+   "desc": "The fourth Gospel, which differs from the [[Synoptic Gospels]] in structure and language and begins with the prologue on the [[Logos (Theology)|Logos]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "New Testament Studies",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Epistle to the Romans",
+   "aliases": [
+    "Epistola către Romani",
+    "Romans"
+   ],
+   "desc": "[[Paul the Apostle|Paul]]'s letter on sin, grace, faith and [[Justification (Theology)|justification]], of great influence on Augustine, Luther and Barth.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "New Testament Studies",
+     "Soteriology"
+    ],
+    "authors": [
+     "Paul the Apostle"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Apostles' Creed",
+   "aliases": [
+    "Simbolul apostolic",
+    "Crezul apostolic"
+   ],
+   "desc": "The short baptismal creed of the Western Church, which developed from the old Roman baptismal confession; it is not used in the Eastern liturgy.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Dogmatic Theology",
+     "History of Dogma"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Book of Common Prayer",
+   "aliases": [
+    "Cartea de rugăciuni comune",
+    "Book of Common Prayer"
+   ],
+   "desc": "The liturgical book of the Church of England, first compiled by Thomas Cranmer (1549) and in its standard form of 1662, which formed Anglican worship and doctrine.",
+   "extra": "",
+   "ref": {
+    "label": "The Theology of the Book of Common Prayer (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheTheologyoftheBookofCommonPrayer"
+   },
+   "rel": {
+    "subfield": [
+     "Liturgical Theology"
+    ],
+    "movements": [
+     "Anglicanism"
+    ],
+    "period": [
+     "Reformation Era"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Augsburg Confession",
+   "aliases": [
+    "Confesiunea de la Augsburg"
+   ],
+   "desc": "The basic confession of the Lutheran churches, written by [[Philip Melanchthon]] and presented to Emperor Charles V in 1530.",
+   "extra": "",
+   "ref": {
+    "label": "Lutheran Confessionalism (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/LutheranConfessionalism"
+   },
+   "rel": {
+    "subfield": [
+     "Confessional Studies"
+    ],
+    "movements": [
+     "Lutheranism"
+    ],
+    "period": [
+     "Reformation Era"
+    ],
+    "authors": [
+     "Philip Melanchthon"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Summa Theologiae",
+   "aliases": [
+    "Summa theologiae",
+    "Summa Theologica",
+    "Suma teologică"
+   ],
+   "desc": "[[Thomas Aquinas]]'s unfinished main work (1265/66–1274), a systematic account of God, creation, human action and Christ, which became the model of scholastic theology.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Dogmatic Theology"
+    ],
+    "period": [
+     "Scholastic Period"
+    ],
+    "authors": [
+     "Thomas Aquinas"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Institutes of the Christian Religion",
+   "aliases": [
+    "Instituția religiei creștine",
+    "Institutio"
+   ],
+   "desc": "[[John Calvin]]'s systematic exposition of Reformed doctrine, first published in 1536 and in its final form in 1559.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Dogmatic Theology"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ],
+    "period": [
+     "Reformation Era"
+    ],
+    "authors": [
+     "John Calvin"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Church Dogmatics",
+   "aliases": [
+    "Dogmatica Bisericii",
+    "Kirchliche Dogmatik"
+   ],
+   "desc": "[[Karl Barth]]'s unfinished systematic theology (1932–1967), organised around the Word of God and the person of Jesus Christ.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Dogmatic Theology"
+    ],
+    "movements": [
+     "Neo-Orthodoxy"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ],
+    "authors": [
+     "Karl Barth"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Edict of Milan",
+   "aliases": [
+    "Edictul de la Milan"
+   ],
+   "desc": "The agreement (313) between Constantine and Licinius that granted religious toleration in the Roman Empire and so ended the persecution of Christians.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Church History"
+    ],
+    "period": [
+     "Age of the Great Councils"
+    ],
+    "authors": [
+     "Constantine the Great"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Council of Jerusalem",
+   "aliases": [
+    "Sinodul apostolic",
+    "Sinodul de la Ierusalim",
+    "Apostolic Council"
+   ],
+   "desc": "The meeting of the apostles and elders recorded in Acts 15 (c. AD 49), which decided that Gentile Christians need not be circumcised or keep the whole Law.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Church History",
+     "Canon Law"
+    ],
+    "period": [
+     "Apostolic Age"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Fall of Constantinople",
+   "aliases": [
+    "Căderea Constantinopolului",
+    "Căderea Constantinopolului (1453)"
+   ],
+   "desc": "The capture of Constantinople by the Ottomans in 1453, which ended the Byzantine Empire and began the Orthodox Church's long period under Muslim rule.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Church History",
+     "Byzantine Studies"
+    ],
+    "period": [
+     "Late Byzantine Period",
+     "Post-Byzantine Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ninety-Five Theses",
+   "aliases": [
+    "Cele nouăzeci și cinci de teze",
+    "95 de teze"
+   ],
+   "desc": "The propositions on indulgences that [[Martin Luther]] published at Wittenberg in 1517, the usual starting-point of the Reformation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Church History"
+    ],
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Lutheranism"
+    ],
+    "authors": [
+     "Martin Luther"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "First Vatican Council",
+   "aliases": [
+    "Conciliul Vatican I",
+    "Vatican I"
+   ],
+   "desc": "The council of 1869–1870, which defined the primacy and the infallibility of the pope in the constitution *Pastor Aeternus*.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Church History",
+     "History of Dogma"
+    ],
+    "period": [
+     "Nineteenth-Century Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ],
+    "theories": [
+     "Papal Infallibility",
+     "Papal Primacy"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "World Council of Churches",
+   "aliases": [
+    "Consiliul Mondial al Bisericilor",
+    "CMB"
+   ],
+   "desc": "The fellowship of churches founded in Amsterdam in 1948; the main institutional form of the [[Ecumenical Movement]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecumenical Theology"
+    ],
+    "movements": [
+     "Ecumenical Movement"
+    ],
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Infant Baptism",
+   "aliases": [
+    "Botezul pruncilor",
+    "Pedobaptism"
+   ],
+   "desc": "The baptism of infants, practised by the Orthodox, Catholic, Anglican, Lutheran and Reformed churches.",
+   "extra": "",
+   "ref": {
+    "label": "Baptism (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Baptism"
+   },
+   "rel": {
+    "subfield": [
+     "Sacramental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Believer's Baptism",
+   "aliases": [
+    "Botezul credincioșilor",
+    "Credobaptism",
+    "Believers' Baptism"
+   ],
+   "desc": "The baptism only of those who confess their faith, practised by Baptists, Anabaptists and many Pentecostals.",
+   "extra": "",
+   "ref": {
+    "label": "Baptism (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/Baptism"
+   },
+   "rel": {
+    "subfield": [
+     "Sacramental Theology"
+    ],
+    "movements": [
+     "Anabaptism",
+     "Baptists"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Natural Law",
+   "aliases": [
+    "Legea naturală",
+    "Lex naturalis"
+   ],
+   "desc": "The moral law that can be known by reason, written into human nature; central in Catholic moral theology since [[Thomas Aquinas]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Moral Theology",
+     "Political Theology"
+    ],
+    "authors": [
+     "Thomas Aquinas"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Catholic Social Teaching",
+   "aliases": [
+    "Doctrina socială a Bisericii Catolice",
+    "Învățătura socială catolică"
+   ],
+   "desc": "The body of Catholic teaching on society, begun with Leo XIII's encyclical *Rerum Novarum* (1891), on human dignity, work, justice and the common good.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Social Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ],
+    "authors": [
+     "Pope Leo XIII"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Preferential Option for the Poor",
+   "aliases": [
+    "Opțiunea preferențială pentru cei săraci"
+   ],
+   "desc": "The principle, taken up by Latin American bishops and [[Liberation Theology]], that the Church and society must give special concern to the poor.",
+   "extra": "",
+   "ref": {
+    "label": "Theology and Poverty (St Andrews Encyclopaedia of Theology)",
+    "url": "https://www.saet.ac.uk/Christianity/TheologyandPoverty"
+   },
+   "rel": {
+    "subfield": [
+     "Social Theology",
+     "Moral Theology"
+    ],
+    "movements": [
+     "Liberation Theology"
+    ],
+    "authors": [
+     "Gustavo Gutiérrez"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Inculturation",
+   "aliases": [
+    "Inculturarea"
+   ],
+   "desc": "The process by which the Gospel is expressed in the forms of a culture and in turn renews it.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Missiology"
+    ],
+    "movements": [
+     "Contextual Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Constantine the Great",
+   "aliases": [
+    "Constantin cel Mare",
+    "Sfântul Constantin"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Age of the Great Councils"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Francis of Assisi",
+   "aliases": [
+    "Francisc din Assisi",
+    "Sfântul Francisc"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "High Middle Ages"
+    ],
+    "movements": [
+     "Mendicant Orders",
+     "Franciscan Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Meister Eckhart",
+   "aliases": [
+    "Maestrul Eckhart",
+    "Eckhart von Hochheim"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Scholastic Period"
+    ],
+    "movements": [
+     "Scholasticism"
+    ],
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Joachim of Fiore",
+   "aliases": [
+    "Ioachim de Fiore"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "High Middle Ages"
+    ],
+    "subfield": [
+     "Eschatology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Peter Abelard",
+   "aliases": [
+    "Petru Abelard",
+    "Abélard"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "High Middle Ages"
+    ],
+    "movements": [
+     "Scholasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Teresa of Ávila",
+   "aliases": [
+    "Teresa de Ávila",
+    "Sfânta Tereza de Avila"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Counter-Reformation"
+    ],
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John of the Cross",
+   "aliases": [
+    "Ioan al Crucii",
+    "Sfântul Ioan al Crucii"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Counter-Reformation"
+    ],
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Erasmus",
+   "aliases": [
+    "Erasmus din Rotterdam",
+    "Desiderius Erasmus"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Christian Humanism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jonathan Edwards",
+   "aliases": [
+    "Jonathan Edwards"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Enlightenment Era"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Søren Kierkegaard",
+   "aliases": [
+    "Soren Kierkegaard"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ferdinand Christian Baur",
+   "aliases": [
+    "F. C. Baur"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Theology"
+    ],
+    "subfield": [
+     "New Testament Studies",
+     "Church History"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Hermann Gunkel",
+   "aliases": [
+    "Hermann Gunkel"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Theology"
+    ],
+    "subfield": [
+     "Old Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Abraham Kuyper",
+   "aliases": [
+    "Abraham Kuyper"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Nineteenth-Century Theology"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Reinhold Niebuhr",
+   "aliases": [
+    "Reinhold Niebuhr"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Christian Realism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Oscar Cullmann",
+   "aliases": [
+    "Oscar Cullmann"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "New Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gerhard von Rad",
+   "aliases": [
+    "Gerhard von Rad"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Old Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Hans Küng",
+   "aliases": [
+    "Hans Küng"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Bernard Lonergan",
+   "aliases": [
+    "Bernard Lonergan"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ],
+    "subfield": [
+     "Fundamental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Teilhard de Chardin",
+   "aliases": [
+    "Pierre Teilhard de Chardin"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ],
+    "subfield": [
+     "Theology and Science"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "René Girard",
+   "aliases": [
+    "René Girard"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "James Cone",
+   "aliases": [
+    "James H. Cone"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Hick",
+   "aliases": [
+    "John Hick"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Theology of Religions"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Milbank",
+   "aliases": [
+    "John Milbank"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Radical Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Lesslie Newbigin",
+   "aliases": [
+    "Lesslie Newbigin"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Missiology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Mircea Eliade",
+   "aliases": [
+    "Mircea Eliade"
+   ],
+   "desc": "Romanian historian of religions (1907–1986).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "History and Philosophy of Religions"
     ]
    }
   }

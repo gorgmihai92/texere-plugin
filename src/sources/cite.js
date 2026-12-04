@@ -162,7 +162,7 @@ class CiteSuggest extends EditorSuggest {
       withPdf = await this.askPdf(at, hl, T);
       if (withPdf === null) { undo(); return; }
     }
-    const wait = new Notice(withPdf ? T(`Din Zotero: @${key}, cu PDF-ul și adnotările…`, `From Zotero: @${key}, with its PDF and annotations…`) : T(`Din Zotero: @${key}…`, `From Zotero: @${key}…`), 0);
+    const wait = require("../shared/wait").waitNotice(withPdf ? T(`Din Zotero: @${key}, cu PDF-ul și adnotările…`, `From Zotero: @${key}, with its PDF and annotations…`) : T(`Din Zotero: @${key}…`, `From Zotero: @${key}…`));
     try {
       const file = await S.add(x, { csl, key, stay: true, silent: true, noFreePdf: true, noZoteroPdf: !withPdf, zoteroHl: true });
       wait.hide(); if (!file) return;
@@ -769,7 +769,7 @@ const CiteStyleMixin = {
         }
         throw new Error(name);
       };
-      const wait = new Notice((en ? "Installing " : "Instalez ") + x.title + "…", 0);
+      const wait = require("../shared/wait").waitNotice((en ? "Installing " : "Instalez ") + x.title + "…");
       try {
         let xml = await get(x.name, x.dep);
         // stilul unei reviste (dependent) folosește regulile altui stil: le copiem, cu titlul revistei, ca să meargă și fără internet

@@ -101,9 +101,9 @@ class Importer {
   // pe rând, cu progresul într-un mesaj; la final: câte au intrat, ce n-a mers
   async run(jobs) {
     const T = (a, b) => this.T(a, b), made = [], failed = [];
-    const note = new Notice(T("Se importă…", "Importing…"), 0);
+    const note = require("../shared/wait").waitNotice(T("Se importă…", "Importing…"));
     for (let i = 0; i < jobs.length; i++) {
-      const j = jobs[i]; note.setMessage(T(`Import ${i + 1} din ${jobs.length}: ${j.name}`, `Importing ${i + 1} of ${jobs.length}: ${j.name}`));
+      const j = jobs[i]; note.setMessage(T(`Import ${i + 1} din ${jobs.length}: ${j.name}`, `Importing ${i + 1} of ${jobs.length}: ${j.name}`), i, jobs.length);
       try { made.push(await this.one(j)); } catch (e) { console.error("Texere: importul", j.name, e); failed.push(`${j.name} (${e.message || e})`); }
     }
     note.hide();

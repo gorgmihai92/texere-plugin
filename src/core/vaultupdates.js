@@ -87,6 +87,7 @@ class VaultUpdates {
   // o dată la pornire (și după fiecare actualizare): pașii noi
   run() { if (!this.busy) this.busy = this._run().finally(() => { this.busy = null; }); return this.busy; }
   async _run() {
+    await this.fixMaps();
     const st = this.st, fresh = this.steps.filter(s => s?.id && !st.done.includes(s.id) && !st.pending.includes(s.id) && !st.later.includes(s.id));
     if (!fresh.length) return { applied: 0, offered: 0 };
     let applied = 0, offered = 0;
@@ -101,6 +102,22 @@ class VaultUpdates {
     await this.P.save();
     if (applied || offered) { try { this.P.notify?.(); } catch (e) {} }
     return { applied, offered };
+  }
+  // 0.5.12 credea că o hartă e în seif dacă găsea o notă cu același nume oriunde (ex. o notă a ta „Leonardo da Vinci”), așa că o
+  // trecea între hărțile tale și o anunța. O dată: hărțile noi alese așa, dar care nu sunt în seif, ies din alegere, iar pagina de
+  // pornire ți le propune din nou (nimic nu se șterge, nimic nu se creează)
+  async fixMaps() {
+    const st = this.st; if (st.mapsFix1) return;
+    const P = this.P, f = P.settings.fields || {}, ids = { theology: "map-theology-1", art: "map-art-1", anthropology: "map-anthropology-1" };
+    for (const [id, step] of Object.entries(ids)) {
+      const m = (P.maps?.() || []).find(x => x.id === id); if (!m) continue;
+      let have = 1; try { have = (await P.mapStatus(m)).have; } catch (e) { continue; }
+      if (have || (f.declined || []).includes(id)) continue;
+      if ((f.chosen || []).includes(id)) f.chosen = f.chosen.filter(x => x !== id);
+      try { const t = P.sourcesApi?.()?.template?.(); if (t?.maps?.includes(id)) { t.maps = t.maps.filter(x => x !== id); await P.sourcesApi()?.save?.(); } } catch (e) {}
+      for (const k of ["done", "pending", "later"]) st[k] = (st[k] || []).filter(x => x !== step);
+    }
+    st.mapsFix1 = true; await P.save();
   }
   // ce e de propus: { offer: true }; doar setările lipsă ale lui Texere se aplică direct
   async check(s) {

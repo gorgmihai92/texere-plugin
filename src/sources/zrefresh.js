@@ -136,8 +136,8 @@ class RefreshModal extends Modal {
 // pornit din comandă (toate referințele) sau din bara de jos a unei note de lectură (doar ea)
 async function run(S, file) {
   const T = (a, b) => S.T(a, b);
-  const wait = new Notice(T("Compar referințele cu Zotero…", "Comparing your references with Zotero…"), 0);
-  let res; try { res = await scan(S, file ? [file] : null, (i, n) => { if (n > 20 && i % 10 === 0) wait.setMessage?.(T(`Compar referințele cu Zotero… ${i}/${n}`, `Comparing your references with Zotero… ${i}/${n}`)); }); }
+  const wait = require("../shared/wait").waitNotice(T("Compar referințele cu Zotero…", "Comparing your references with Zotero…"));
+  let res; try { res = await scan(S, file ? [file] : null, (i, n) => { if (n > 1) wait.setMessage(n > 20 ? T(`Compar referințele cu Zotero… ${i}/${n}`, `Comparing your references with Zotero… ${i}/${n}`) : null, i, n); }); }
   catch (e) { wait.hide(); console.error("Texere: actualizarea din Zotero", e); new Notice(T("Nu am putut citi Zotero: ", "Couldn't read Zotero: ") + (e?.message || e), 8000); return; }
   wait.hide();
   if (res.off) { new Notice(T("Zotero nu răspunde. Deschide Zotero (sau adaugă cheia Zotero în Settings → Texere → Referințe → Zotero) și încearcă din nou.", "Zotero isn't answering. Open Zotero (or add your Zotero key in Settings → Texere → References → Zotero) and try again."), 9000); return; }
