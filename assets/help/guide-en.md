@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.14"
-date: "Version 0.5.14 · 4 December 2026"
+version: "0.5.15"
+date: "Version 0.5.15 · 4 December 2026"
 ---
 
 ## 1. Start
@@ -228,7 +228,7 @@ Besides the debate map, Insights helps you in three more ways:
 - **Patterns**: you see what you read but don't use in your writing, the topics that keep coming back and the concepts that appear together without being linked.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/concept.mp4" title="The concept panel: linking a mention and reading the definitions" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
-The **Writing** tab shows how much and how you write, and **Check this draft**, in the **Writing companion** (right-click on a note and **Texere**), shows what each paragraph does and what is still missing, following Texere's writing guides.
+The **Writing** tab shows how much and how you write. The big number is only what you type. Separately you see what you paste, the passages from highlights, what AI or other tools generate and what you delete, for 1D, 1W, 1M, 3M, 6M, 1Y or All. Below, and **Check this draft**, in the **Writing companion** (right-click on a note and **Texere**), shows what each paragraph does and what is still missing, following Texere's writing guides.
 
 **Why it helps**: in a folder of Word documents, the link between a text read two years ago and today's idea depends on memory. In Texere, the passages you highlighted about the same concept gather by themselves from all your readings, and a new article can start straight from them.
 
@@ -266,6 +266,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.15** · 4 December 2026
+- **Writing statistics, corrected.** The big number and the year calendar show only what you type. Pasting, passages from highlights and what AI or other tools generate are shown separately. The periods are 1D, 1W, 1M, 3M, 6M, 1Y and All.
 
 **0.5.14** · 4 December 2026
 - **New maps take one line** on the home page. **View** opens the list, with what each map contains and its buttons.

@@ -675,7 +675,7 @@ const VoiceMixin = {
   // cât din notă ai scris tu (din numărătoare): { t, p, x } de când se numără, sau doar în ultimele zile
   ownership(path, days) {
     const from = days ? X_dayKey(new Date(Date.now() - days * 864e5)) : "", o = { t: 0, p: 0, x: 0 };
-    for (const [k, D] of Object.entries(this.merged())) { if (from && k < from) continue; const v = D.n?.[path]; if (v) { o.t += v.t || 0; o.p += v.p || 0; o.x += v.x || 0; } }
+    for (const [k, D] of Object.entries(this.merged())) { if (from && k < from) continue; const v = D.n?.[path]; if (v) { o.t += v.t || 0; o.p += (v.p || 0) + (v.e || 0); o.x += v.x || 0; } }   // pasajele din evidențieri: tot ale altcuiva
     return o;
   },
   // notele în care ai scris tu în ultimele zile (mai mult scris decât lipit sau inserat), cu proză destulă

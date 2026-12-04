@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.14"
-date: "Versiunea 0.5.14 · 4 decembrie 2026"
+version: "0.5.15"
+date: "Versiunea 0.5.15 · 4 decembrie 2026"
 ---
 
 ## 1. Început
@@ -228,7 +228,7 @@ Pe lângă harta dezbaterii, Insights te mai ajută în trei feluri:
 - **Tipare**: vezi ce citești, dar nu folosești în scris, subiectele care revin des și conceptele care apar împreună fără să fie legate.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/concept.mp4" title="Panoul conceptului: legi o mențiune și citești definițiile" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
-În fila **Scrisul** vezi cât scrii și cum scrii, iar **Verifică ciorna**, din **Însoțitorul scrisului** (clic dreapta pe notă și **Texere**), îți arată ce face fiecare paragraf și ce mai lipsește, după ghidurile de scris din Texere.
+În fila **Scrisul** vezi cât scrii și cum scrii. Numărul mare e doar ce tastezi tu. Separat vezi ce lipești, pasajele din evidențieri, ce generează AI-ul sau alte unelte și ce ștergi, pentru 1Z, 1S, 1L, 3L, 6L, 1A sau tot. Mai jos, iar **Verifică ciorna**, din **Însoțitorul scrisului** (clic dreapta pe notă și **Texere**), îți arată ce face fiecare paragraf și ce mai lipsește, după ghidurile de scris din Texere.
 
 **Avantaje**: într-un folder cu documente Word, legătura dintre un text citit acum doi ani și ideea de azi depinde de memorie. În Texere, pasajele subliniate despre același concept se adună singure din toate lecturile, iar un articol nou poate porni direct de la ele.
 
@@ -266,6 +266,9 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.15** · 4 decembrie 2026
+- **Statistica scrisului, corectată.** Numărul mare și calendarul anului arată doar ce scrii tu. Lipitul, pasajele din evidențieri și ce generează AI-ul sau alte unelte apar separat. Perioadele sunt 1Z, 1S, 1L, 3L, 6L, 1A și Tot.
 
 **0.5.14** · 4 decembrie 2026
 - **Hărțile noi ocupă un singur rând** în pagina de pornire. **Vezi** deschide lista, cu ce conține fiecare hartă și butoanele ei.
