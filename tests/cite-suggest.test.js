@@ -1,0 +1,7 @@
+const Mod = require("module"), fs = require("fs"), f = require("path").join(__dirname, "../src/") + "sources/cite.js"; const m = new Mod(f, module); m.filename = f; m.paths = Mod._nodeModulePaths(require("path").join(__dirname, "../src/") + "sources").concat(process.env.NODE_PATH); m._compile(fs.readFileSync(f, "utf8") + "\nmodule.exports.CiteSuggest = CiteSuggest;", f); const C = m.exports; const K = C.CiteSuggest || Object.values(C).find(v => v?.prototype?.fromZotero);
+const items = new Map(); const mk = (k, fam, title, y) => items.set(k, { title, year: y, authors: [{ family: fam }], zotero: { key: k, mode: "local", csl: { title } } });
+for (let i = 0; i < 3000; i++) mk("K" + i, "Author" + i, "Some title about things " + i, 2000 + i % 20);
+mk("M1", "Marin", "Sharing (Mis) Information on Social Networks", 2021); mk("M2", "Marin", "A Place of Very Arduous Interfaces", 2024); mk("V1", "Voinea", "Digital Slot Machines", 2024);
+const s = Object.create(K.prototype); s.limit = 10; s.load = async () => [];
+s.plugin = { sources: { zotero: { index: () => ({ rev: 1, items }), fresh: async () => ({ rev: 1, items }), state: {} }, library: () => ({ find: x => x.zotero.key === "V1" }) } };
+(async () => { for (const q of ["sharing", "marin", "mrin", "sharng informaton"]) { const t = performance.now(); const r = await s.getSuggestions({ query: q }); console.log(q, (performance.now() - t).toFixed(1) + "ms", r.map(x => x.who + " " + x.year).join(" | ")); } })();
