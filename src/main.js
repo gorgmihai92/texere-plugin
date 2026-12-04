@@ -131,6 +131,8 @@ module.exports = class Texere extends Plugin {
     this.app.workspace.onLayoutReady(() => { this.start().catch(e => console.error("Texere: configurarea", e)); });
     // actualizările, din release-urile GitHub ale pluginului (core/updater.js): „Ce e nou” după o actualizare; verificări la pornire, la fiecare oră și când deschizi pagina de pornire
     this.app.workspace.onLayoutReady(() => { try { this.updater = new Updater(this); this.updater.start(); } catch (e) { console.error("Texere: actualizările", e); } });
+    // anulează ștergerea: 10 secunde, „Anulează” pune la loc nota, fișierul sau folderul șters
+    try { const { Undo } = require("./core/undo"); this.undo = new Undo(this); } catch (e) { console.error("Texere: anularea ștergerii", e); }
     // modul concentrare: doar fișierele deschise (și cele puse unul lângă altul); aceeași scurtătură le readuce pe toate
     { const { Focus } = require("./core/focus"); this.focus = new Focus(this); this.register(() => this.focus.unload());
       this.coreCommand({ id: "focus-mode", name: this.T("Mod concentrare: doar fișierele deschise", "Focus mode: only the open files"), icon: "maximize", hotkeys: [{ modifiers: ["Mod", "Shift"], key: "d" }], callback: () => this.focus.toggle() }); }
@@ -1163,6 +1165,9 @@ class TexereSettingTab extends PluginSettingTab {
       .addDropdown(d => d.addOption("ro", "Română").addOption("en", "English").setValue(P.en ? "en" : "ro").onChange(v => { this.app.saveLocalStorage(LANG, v); this.display(); }));
     new Setting(body).setName(T("Configurarea", "Setup")).setDesc(T("Câțiva pași scurți; vede ce e deja făcut.", "A few short steps; it sees what's already done."))
       .addButton(b => b.setButtonText(T("Rulează configurarea din nou", "Run the setup again")).onClick(() => { this.app.setting.close?.(); P.onboard(true); }));
+    new Setting(body).setName(T("Anulează ștergerea", "Undo delete"))
+      .setDesc(T("După ce ștergi o notă, un fișier, o imagine sau un folder, 10 secunde ai în dreapta sus „Anulează”, care îl pune la loc.", "After you delete a note, a file, an image or a folder, for 10 seconds there's “Undo” at the top right, which puts it back."))
+      .addToggle(t => t.setValue(P.settings.undoDelete !== false).onChange(async v => { P.settings.undoDelete = v; await P.save(); }));
     // 2b. actualizările: Texere doar caută (dacă vrei); instalarea e la clicul tău; înapoi la versiunea dinainte
     {
       const U = P.updater, c = (P.settings.updates = P.settings.updates || {});

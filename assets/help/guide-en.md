@@ -269,6 +269,7 @@ Texere looks for new versions by itself. When there is one, the home page shows 
 
 **0.5.13** · 4 December 2026
 - **General maps.** Theology (665 notes), art (677) and anthropology (651) now cover each whole field, after its reference works, and include every discipline taught at the University of Bucharest.
+- **Undo delete.** After you delete a note, a file, an image or a folder, for 10 seconds there's **Undo** at the top right, which puts it back. Turn it off in **Settings → Texere → General**.
 - **A progress bar** in the notices at the top right while you look for a PDF, add a reference or a map, bring something from Zotero or import.
 - New maps no longer show up as added when you have a note with the same name (for example “Leonardo da Vinci”). Only the home page offers them.
 

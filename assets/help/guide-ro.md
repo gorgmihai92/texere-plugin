@@ -269,6 +269,7 @@ Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o ar
 
 **0.5.13** · 4 decembrie 2026
 - **Hărți generale.** Teologia (665 de note), arta (677) și antropologia (651) acoperă acum fiecare domeniu întreg, după enciclopediile lui, și includ toate disciplinele de la Universitatea din București.
+- **Anulează ștergerea.** După ce ștergi o notă, un fișier, o imagine sau un folder, 10 secunde ai în dreapta sus **Anulează**, care îl pune la loc. Îl oprești din **Settings → Texere → General**.
 - **O bară de progres** în notificările din dreapta sus, cât timp cauți un PDF, adaugi o referință sau o hartă, aduci din Zotero sau imporți.
 - Hărțile noi nu mai apar ca adăugate dacă ai o notă cu același nume (de exemplu „Leonardo da Vinci”). Ți le propune doar pagina de pornire.
 
