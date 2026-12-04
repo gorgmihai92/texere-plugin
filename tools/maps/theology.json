@@ -1,0 +1,4330 @@
+{
+ "id": "theology",
+ "root": "Theology",
+ "date": "2026-12-03",
+ "version": 1,
+ "rootAliases": [
+  "Teologie",
+  "Christian Theology",
+  "Teologie creștină"
+ ],
+ "rootBody": "Theology is the study of [[God]] and of his relation to the world. This map covers Christian theology, as it is taught in faculties of theology, across the Orthodox, Catholic and Protestant traditions.\n\nIts metadata lists every branch, discipline, period, tradition, doctrine, concept and author in this map. Each has its own note, with a short definition, that links back here. Open **Graph view**, or the **Backlinks** of any note, to explore the connections.\n\n## How the map is organised\n\n| Metadata | What it contains | Folder |\n| --- | --- | --- |\n| branch | the four departments of theology, such as [[Systematic Theology]] | Branches |\n| subfield | the disciplines within a department, such as [[Christology]] or [[Patrology]] | Subfields |\n| period | the periods of the history of theology, such as [[Patristic Period]] | Periods |\n| movements | traditions and schools, such as [[Eastern Orthodoxy]] or [[Hesychasm]] | Movements |\n| theories | doctrines, positions and controversies, such as [[Arianism]] or [[Filioque]] | Theories |\n| concepts | key notions, such as [[Grace]] or [[Theosis]] | Concepts |\n| authors | theologians and Church Fathers, such as [[Basil the Great]] | Authors |\n\nUse the same metadata in your reading notes (for example **subfield:** [[Christology]]); then the **Backlinks** of [[Christology]] list everything you read in that discipline.\n\nSome notes (such as [[God]], [[Faith]], [[Thomism]], [[Thomas Aquinas]] or [[Augustine of Hippo]]) are also in the map of philosophy. If you have both maps, each such note exists once and belongs to both.\n\n## References\n\n- The four departments (exegetical or biblical, historical, systematic and practical theology): [Outline of Christian theology](https://en.wikipedia.org/wiki/Outline_of_Christian_theology).\n- The loci of systematic theology: [Systematic theology](https://en.wikipedia.org/wiki/Systematic_theology).\n- The disciplines and their Romanian names: the curricula of the [Faculty of Orthodox Theology, University of Bucharest](https://unibuc.ro/studii/facultati/facultatea-de-teologie-ortodoxa/) and of the [Faculty of Orthodox Theology, Babeș-Bolyai University](https://ot.ubbcluj.ro/wp-content/uploads/2026/07/Teologie-Ortodoxa-Pastorala-.pdf).\n- Fuller definitions: [Encyclopaedia Britannica](https://www.britannica.com), linked from every note.\n",
+ "readMore": {
+  "label": "Encyclopaedia Britannica",
+  "search": "https://www.britannica.com/search?query={q}"
+ },
+ "entities": [
+  {
+   "cat": "branch",
+   "name": "Biblical Theology",
+   "aliases": [
+    "Exegetical Theology",
+    "Biblical Studies",
+    "Teologie biblică",
+    "Studii biblice"
+   ],
+   "desc": "The study of [[Holy Scripture]]: its languages, texts, history and interpretation; in the classical fourfold division of theology, exegetical theology.",
+   "extra": "**Key questions**\n- What does a text say and mean in its own context?\n- How are the Old and the New Testament related?\n- How should Scripture be read in the Church today?",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Historical Theology",
+   "aliases": [
+    "Teologie istorică"
+   ],
+   "desc": "The study of the history of the Church and of Christian doctrine: the [[Church Fathers]], the [[Ecumenical Councils|councils]], the controversies and the traditions they produced.",
+   "extra": "**Key questions**\n- How did Christian doctrine develop?\n- What did the councils decide, and why?\n- How and why did the churches divide?",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Systematic Theology",
+   "aliases": [
+    "Dogmatics",
+    "Teologie sistematică"
+   ],
+   "desc": "The ordered exposition of Christian belief, topic by topic (God, Christ, the Holy Spirit, salvation, the [[Church]], the last things), together with moral theology and apologetics.",
+   "extra": "**Key questions**\n- Who is God, and who is Christ?\n- What is salvation, and how do humans share in it?\n- How should a Christian live?",
+   "rel": {}
+  },
+  {
+   "cat": "branch",
+   "name": "Practical Theology",
+   "aliases": [
+    "Teologie practică"
+   ],
+   "desc": "Theology in the life and ministry of the [[Church]]: worship, preaching, teaching, pastoral care, mission and church order.",
+   "extra": "**Key questions**\n- How should the Church worship, preach and teach?\n- How is the faith handed on?\n- How should the Church care for people?",
+   "rel": {}
+  },
+  {
+   "cat": "subfield",
+   "name": "Old Testament Studies",
+   "aliases": [
+    "Studiul Vechiului Testament",
+    "Hebrew Bible Studies"
+   ],
+   "desc": "The books of the Old Testament (the Hebrew Bible and, in the Orthodox and Catholic [[Canon of Scripture|canons]], the deuterocanonical books): their languages, history, literary forms and theology.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biblical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "New Testament Studies",
+   "aliases": [
+    "Studiul Noului Testament"
+   ],
+   "desc": "The 27 books of the New Testament (the [[Gospel|Gospels]], Acts, the Epistles and Revelation): their Greek text, setting and theology.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biblical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Biblical Hermeneutics",
+   "aliases": [
+    "Ermineutică biblică",
+    "Hermeneutică biblică"
+   ],
+   "desc": "The principles of interpreting Scripture, from the allegorical reading of the [[Alexandrian School]] and the literal-historical reading of the [[Antiochene School]] to the [[Historical-Critical Method|historical-critical method]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biblical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Biblical Exegesis",
+   "aliases": [
+    "Exegeză biblică"
+   ],
+   "desc": "The detailed interpretation of particular biblical texts, in their language and context.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biblical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Biblical Languages",
+   "aliases": [
+    "Limbi biblice",
+    "Ebraică biblică",
+    "Greacă biblică"
+   ],
+   "desc": "Biblical Hebrew and Aramaic (the Old Testament) and Koine Greek (the New Testament and the [[Septuagint]]), studied in order to read the texts in the original.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Biblical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Church History",
+   "aliases": [
+    "Istoria Bisericească Universală",
+    "Istorie bisericească"
+   ],
+   "desc": "The history of the Christian [[Church]] from the [[Apostolic Age]] to the present: its spread, institutions, councils and divisions.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Historical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "History of the Romanian Orthodox Church",
+   "aliases": [
+    "Istoria Bisericii Ortodoxe Române",
+    "Istoria BOR"
+   ],
+   "desc": "The history of Christianity on the territory of present-day Romania, from the early Christian communities of Scythia Minor (today's Dobruja) to the Romanian Orthodox Church today.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Historical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Patrology",
+   "aliases": [
+    "Patrologie",
+    "Patristică",
+    "Patristic Studies"
+   ],
+   "desc": "The study of the [[Church Fathers]]: their lives, writings and teaching, from the Apostolic Fathers to (in the East) [[John of Damascus]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Historical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "History of Dogma",
+   "aliases": [
+    "Istoria dogmelor",
+    "History of Doctrine"
+   ],
+   "desc": "How the doctrines of the Church were formulated and defined over time, especially at the [[Ecumenical Councils]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Historical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Byzantine Studies",
+   "aliases": [
+    "Bizantinologie"
+   ],
+   "desc": "The history, culture, art and theology of the Byzantine Empire (330–1453) and of its legacy in the Orthodox world.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Historical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "History and Philosophy of Religions",
+   "aliases": [
+    "Istoria și filosofia religiilor",
+    "Istoria religiilor",
+    "History of Religions"
+   ],
+   "desc": "The historical and comparative study of the world's religions, and philosophical reflection on religion.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Historical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Dogmatic Theology",
+   "aliases": [
+    "Teologie dogmatică",
+    "Dogmatică"
+   ],
+   "desc": "The systematic exposition of the [[Dogma|dogmas]] of the Church, the truths of faith defined by the councils and handed down in [[Holy Tradition]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theology Proper",
+   "aliases": [
+    "Doctrine of God",
+    "Doctrina despre Dumnezeu"
+   ],
+   "desc": "The doctrine of [[God]]: his existence, attributes and relation to the world.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Trinitarian Theology",
+   "aliases": [
+    "Triadology",
+    "Triadologie",
+    "Teologie trinitară"
+   ],
+   "desc": "The doctrine of the [[Holy Trinity]]: one God in three persons, Father, Son and Holy Spirit.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Christology",
+   "aliases": [
+    "Hristologie"
+   ],
+   "desc": "The doctrine of the person and work of Jesus Christ, true God and true man, as defined by the councils of Nicaea (325) and Chalcedon (451).",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Pneumatology",
+   "aliases": [
+    "Pnevmatologie"
+   ],
+   "desc": "The doctrine of the Holy Spirit: his divinity, his procession from the Father and his work in creation, the Church and the believer.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Soteriology",
+   "aliases": [
+    "Soteriologie",
+    "Doctrine of Salvation"
+   ],
+   "desc": "The doctrine of salvation: what it is, how Christ accomplishes it and how humans share in it ([[Grace|grace]], [[Faith|faith]], [[Theosis|deification]]).",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ecclesiology",
+   "aliases": [
+    "Eclesiologie"
+   ],
+   "desc": "The doctrine of the [[Church]]: its nature, its marks (one, holy, catholic and apostolic), structure and ministry.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Eschatology",
+   "aliases": [
+    "Eshatologie"
+   ],
+   "desc": "The doctrine of the last things: death, the [[Second Coming]], the [[Resurrection|resurrection]], the [[Last Judgment]] and the [[Kingdom of God]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Theological Anthropology",
+   "aliases": [
+    "Antropologie teologică",
+    "Antropologie creștină",
+    "Christian Anthropology"
+   ],
+   "desc": "The doctrine of the human being, created in the [[Image of God|image and likeness of God]], fallen, and called to communion with God.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Hamartiology",
+   "aliases": [
+    "Hamartiologie",
+    "Doctrine of Sin"
+   ],
+   "desc": "The doctrine of [[Sin|sin]]: its nature, origin and consequences, including [[Original Sin|original sin]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Angelology",
+   "aliases": [
+    "Angelologie"
+   ],
+   "desc": "The doctrine of angels, and of the fallen angels (demonology).",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Mariology",
+   "aliases": [
+    "Mariologie"
+   ],
+   "desc": "The doctrine of Mary, the mother of Jesus, honoured as [[Theotokos]] (Mother of God).",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Sacramental Theology",
+   "aliases": [
+    "Teologia Sfintelor Taine",
+    "Sacramentology"
+   ],
+   "desc": "The doctrine of the [[Sacrament|sacraments]] (in Orthodox usage, the holy Mysteries), such as [[Baptism]] and the [[Eucharist]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Doctrine of Creation",
+   "aliases": [
+    "Protology",
+    "Protologie",
+    "Doctrina despre creație"
+   ],
+   "desc": "The doctrine that God created the world [[Creation ex nihilo|out of nothing]] and sustains it by his [[Providence|providence]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Bibliology",
+   "aliases": [
+    "Doctrine of Scripture",
+    "Bibliologie"
+   ],
+   "desc": "The doctrine of Scripture: its [[Divine Revelation|revelation]], inspiration and authority, and its relation to [[Holy Tradition|Tradition]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Moral Theology",
+   "aliases": [
+    "Christian Ethics",
+    "Teologie morală",
+    "Morală creștină"
+   ],
+   "desc": "Christian life and conduct in the light of faith: [[Love|love]], the commandments and the virtues, [[Sin|sin]] and [[Repentance|repentance]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Fundamental Theology",
+   "aliases": [
+    "Apologetics",
+    "Teologie fundamentală",
+    "Apologetică"
+   ],
+   "desc": "The foundations of theology: [[Divine Revelation|revelation]], [[Faith|faith]] and its credibility, and the defence of the faith against objections.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ascetic and Mystical Theology",
+   "aliases": [
+    "Spirituality",
+    "Spiritualitate ortodoxă",
+    "Ascetica și Mistica",
+    "Ascetică și mistică"
+   ],
+   "desc": "The spiritual life: the struggle against the [[Passions|passions]] (ascetics) and union with God in [[Prayer|prayer]] (mystics).",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Ecumenical Theology",
+   "aliases": [
+    "Ecumenism",
+    "Teologie ecumenică"
+   ],
+   "desc": "The relations between the Christian churches and the search for their unity (see [[Ecumenical Movement]]).",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Systematic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Pastoral Theology",
+   "aliases": [
+    "Teologie pastorală",
+    "Pastorală"
+   ],
+   "desc": "The theology of pastoral ministry: the priest's care for the community, confession, counselling and spiritual guidance.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Liturgical Theology",
+   "aliases": [
+    "Liturgics",
+    "Liturgică",
+    "Teologie liturgică"
+   ],
+   "desc": "Christian worship, its history, forms and meaning, from the [[Divine Liturgy]] to the daily services and the liturgical year.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Homiletics",
+   "aliases": [
+    "Omiletică"
+   ],
+   "desc": "The theory and practice of preaching.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Catechetics",
+   "aliases": [
+    "Catehetică"
+   ],
+   "desc": "Teaching the faith to children, to adults and to those preparing for [[Baptism|baptism]].",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Missiology",
+   "aliases": [
+    "Misiologie"
+   ],
+   "desc": "The study of the Church's [[Mission|mission]]: how the [[Gospel]] is proclaimed and takes root among peoples and cultures.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Canon Law",
+   "aliases": [
+    "Drept canonic",
+    "Drept bisericesc",
+    "Teologie canonică"
+   ],
+   "desc": "The canons (rules) of the councils and the Church Fathers, and the law by which the Church is organised and governed.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Church Music",
+   "aliases": [
+    "Muzică bisericească",
+    "Muzică psaltică",
+    "Liturgical Chant"
+   ],
+   "desc": "Liturgical chant and its theory; in the Orthodox Church, especially Byzantine (psaltic) chant.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "subfield",
+   "name": "Sacred Art",
+   "aliases": [
+    "Artă sacră",
+    "Iconografie",
+    "Christian Art"
+   ],
+   "desc": "Art in the service of worship, especially the painting of [[Icon|icons]] and church architecture.",
+   "extra": "",
+   "rel": {
+    "branch": [
+     "Practical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "period",
+   "name": "Apostolic Age",
+   "aliases": [
+    "Epoca apostolică",
+    "Apostolic Period"
+   ],
+   "desc": "The age of the apostles (c. 30–100), from Pentecost to the death of the last apostles: the time of the New Testament writings.",
+   "extra": "## Key works\n- The books of the New Testament (c. 50–100)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Patristic Period",
+   "aliases": [
+    "Epoca patristică",
+    "Patristic Era",
+    "Age of the Church Fathers"
+   ],
+   "desc": "The age of the [[Church Fathers]] (c. 100–750), from the Apostolic Fathers to [[John of Damascus]]: the time of the seven [[Ecumenical Councils]].",
+   "extra": "## Sub-periods\n- **Ante-Nicene** (to 325): the Apostolic Fathers, the apologists, the first theologians (Irenaeus, Origen, Tertullian).\n- **Nicene and post-Nicene** (325–451): the Trinitarian and Christological controversies, the [[Cappadocian Fathers]], Augustine.\n- **Late patristic** (after 451): Maximus the Confessor, the defence of icons, John of Damascus.\n\n## Key works\n- [[Irenaeus of Lyon|Irenaeus]], *Against Heresies* (c. 180)\n- [[Athanasius of Alexandria|Athanasius]], *On the Incarnation* (4th century)\n- [[Augustine of Hippo|Augustine]], *Confessions* (397–400) and *The City of God* (413–426)\n- [[John of Damascus|John of Damascus]], *An Exact Exposition of the Orthodox Faith* (8th century)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Medieval Theology",
+   "aliases": [
+    "Teologia medievală",
+    "Middle Ages",
+    "Ev Mediu",
+    "Byzantine Theology"
+   ],
+   "desc": "Theology from c. 750 to c. 1500: Byzantine theology in the East and [[Scholasticism]] in the West, divided after the [[Great Schism]] (1054).",
+   "extra": "## Key works\n- [[Anselm of Canterbury|Anselm]], *Why God Became Man* (*Cur Deus Homo*, 1098)\n- [[Peter Lombard|Peter Lombard]], *Sentences* (c. 1150)\n- [[Thomas Aquinas|Thomas Aquinas]], *Summa Theologiae* (1265–1274)\n- [[Gregory Palamas|Gregory Palamas]], *Triads in Defence of the Holy Hesychasts* (c. 1338–1341)\n- [[Nicholas Cabasilas|Nicholas Cabasilas]], *The Life in Christ* (14th century)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Reformation Era",
+   "aliases": [
+    "Reforma",
+    "Epoca Reformei",
+    "Reformation and Counter-Reformation"
+   ],
+   "desc": "The 16th and early 17th centuries (c. 1517–1648): the Protestant Reformation, the Catholic response at the Council of Trent (1545–1563), and the Orthodox confessions of faith.",
+   "extra": "## Key works\n- [[Martin Luther|Martin Luther]], *Ninety-five Theses* (1517)\n- The Augsburg Confession (1530)\n- [[John Calvin|John Calvin]], *Institutes of the Christian Religion* (1536; final edition 1559)\n- The decrees of the Council of Trent (1545–1563)\n- [[Peter Mogila|Peter Mogila]], *The Orthodox Confession* (approved at the Synod of Iași, 1642)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Modern Theology",
+   "aliases": [
+    "Teologia modernă"
+   ],
+   "desc": "Theology from c. 1650 to the First World War: [[Pietism]], the Enlightenment critique of religion, [[Liberal Theology|liberal theology]] and the [[Historical-Critical Method|historical-critical]] study of the Bible in the West, and the [[Philokalic Revival|philokalic revival]] in the Orthodox world.",
+   "extra": "## Key works\n- [[Nicodemus the Hagiorite|Nicodemus the Hagiorite]] and Macarius of Corinth, *Philokalia* (Venice, 1782)\n- [[Friedrich Schleiermacher|Friedrich Schleiermacher]], *The Christian Faith* (1821–1822)\n- [[John Henry Newman|John Henry Newman]], *An Essay on the Development of Christian Doctrine* (1845)\n- [[Adolf von Harnack|Adolf von Harnack]], *What Is Christianity?* (1900)",
+   "rel": {}
+  },
+  {
+   "cat": "period",
+   "name": "Contemporary Theology",
+   "aliases": [
+    "Teologia contemporană"
+   ],
+   "desc": "Theology since the First World War: [[Neo-Orthodoxy|neo-orthodoxy]], the [[Neo-Patristic Synthesis|neo-patristic synthesis]], [[Ressourcement]] and the Second Vatican Council (1962–1965), the [[Ecumenical Movement|ecumenical movement]], and [[Liberation Theology|liberation theology]].",
+   "extra": "## Key works\n- [[Karl Barth|Karl Barth]], *The Epistle to the Romans* (1919; 2nd edition 1922) and *Church Dogmatics* (1932–1967)\n- [[Vladimir Lossky|Vladimir Lossky]], *The Mystical Theology of the Eastern Church* (1944)\n- [[Gustavo Gutiérrez|Gustavo Gutiérrez]], *A Theology of Liberation* (1971)\n- [[Dumitru Stăniloae|Dumitru Stăniloae]], *Teologia dogmatică ortodoxă* (1978)",
+   "rel": {}
+  },
+  {
+   "cat": "movements",
+   "name": "Eastern Orthodoxy",
+   "aliases": [
+    "Ortodoxie",
+    "Orthodox Church",
+    "Biserica Ortodoxă"
+   ],
+   "desc": "The communion of self-governing Orthodox churches (among them the Romanian Orthodox Church) that keep the faith of the seven [[Ecumenical Councils]] and the tradition of the [[Church Fathers]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology",
+     "Reformation Era",
+     "Modern Theology",
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Roman Catholicism",
+   "aliases": [
+    "Catolicism",
+    "Catholic Church",
+    "Biserica Romano-Catolică"
+   ],
+   "desc": "The Church in communion with the Bishop of Rome (the Pope), the largest Christian church.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology",
+     "Reformation Era",
+     "Modern Theology",
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Oriental Orthodoxy",
+   "aliases": [
+    "Biserici ortodoxe orientale",
+    "Biserici necalcedoniene",
+    "Non-Chalcedonian Churches"
+   ],
+   "desc": "The Coptic, Syriac, Armenian, Ethiopian, Eritrean and Malankara churches, which did not accept the Council of Chalcedon (451).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period",
+     "Contemporary Theology"
+    ],
+    "theories": [
+     "Monophysitism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Protestantism",
+   "aliases": [
+    "Protestantism"
+   ],
+   "desc": "The churches that came out of the 16th-century [[Reformation Era|Reformation]], marked by [[Sola Scriptura|Scripture alone]] and [[Justification by Faith|justification by faith]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era",
+     "Modern Theology",
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Lutheranism",
+   "aliases": [
+    "Luteranism"
+   ],
+   "desc": "The Protestant tradition that follows [[Martin Luther]], set out in the Augsburg Confession (1530) and the Book of Concord (1580).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Reformed Theology",
+   "aliases": [
+    "Calvinism",
+    "Teologie reformată"
+   ],
+   "desc": "The Protestant tradition of [[Huldrych Zwingli|Zwingli]] and [[John Calvin|Calvin]], which stresses the sovereignty of God and [[Predestination|predestination]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Anglicanism",
+   "aliases": [
+    "Anglicanism",
+    "Church of England"
+   ],
+   "desc": "The tradition of the Church of England and of the Anglican Communion, which keeps the historic episcopate together with the teaching of the Reformation.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era",
+     "Modern Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Anabaptism",
+   "aliases": [
+    "Anabaptism",
+    "Radical Reformation"
+   ],
+   "desc": "The radical wing of the Reformation, which baptised only believers who professed their faith; its heirs include the Mennonites and the Amish.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Methodism",
+   "aliases": [
+    "Metodism"
+   ],
+   "desc": "The movement begun by [[John Wesley]] in 18th-century England, which stresses personal conversion and holiness of life.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Pentecostalism",
+   "aliases": [
+    "Penticostalism"
+   ],
+   "desc": "The 20th-century movement, begun in the United States in the early 1900s, that stresses the gifts of the Holy Spirit.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Alexandrian School",
+   "aliases": [
+    "Școala alexandrină"
+   ],
+   "desc": "The theological tradition of Alexandria, known for the allegorical interpretation of Scripture and for stressing the divinity and unity of Christ.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Biblical Hermeneutics",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Antiochene School",
+   "aliases": [
+    "Școala antiohiană"
+   ],
+   "desc": "The theological tradition of Antioch, known for the literal-historical interpretation of Scripture and for stressing the full humanity of Christ.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Biblical Hermeneutics",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Cappadocian Fathers",
+   "aliases": [
+    "Părinții capadocieni"
+   ],
+   "desc": "Basil the Great, Gregory of Nazianzus and Gregory of Nyssa, who in the 4th century gave the classic form of the doctrine of the [[Holy Trinity|Trinity]]: one essence, three persons ([[Hypostasis|hypostases]]).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Trinitarian Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Desert Fathers",
+   "aliases": [
+    "Părinții pustiei",
+    "Părinții deșertului"
+   ],
+   "desc": "The early Christian hermits and monks of the Egyptian desert (from the 3rd and 4th centuries), such as [[Anthony the Great]], whose sayings shaped [[Monasticism|monasticism]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Monasticism",
+   "aliases": [
+    "Monahism"
+   ],
+   "desc": "The life of monks and nuns given to prayer, [[Asceticism|asceticism]] and obedience, alone or in community.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period",
+     "Medieval Theology",
+     "Modern Theology",
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Hesychasm",
+   "aliases": [
+    "Isihasm",
+    "Palamism"
+   ],
+   "desc": "The Orthodox tradition of inner stillness (hesychia) and unceasing prayer of the heart (the [[Jesus Prayer]]), defended by [[Gregory Palamas]] in the 14th century.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology",
+     "Modern Theology",
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Scholasticism",
+   "aliases": [
+    "Scolastică"
+   ],
+   "desc": "The method of the Western medieval schools and universities, which used logical analysis and disputation to set out and reconcile Christian doctrine.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Thomism",
+   "aliases": [
+    "Tomism"
+   ],
+   "desc": "The theology and philosophy of [[Thomas Aquinas]] and his followers.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology",
+     "Modern Theology",
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Scholasticism",
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Pietism",
+   "aliases": [
+    "Pietism"
+   ],
+   "desc": "A 17th- and 18th-century Lutheran movement that stressed personal devotion and holy living.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Lutheranism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Philokalic Revival",
+   "aliases": [
+    "Renașterea filocalică",
+    "Mișcarea paisiană",
+    "Paisianism"
+   ],
+   "desc": "The 18th-century renewal of [[Hesychasm|hesychast]] prayer, around the *Philokalia* (1782) of [[Nicodemus the Hagiorite]] and Macarius of Corinth and the monasteries of [[Paisius Velichkovsky]] in Moldavia (Dragomirna, Secu, Neamț).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Hesychasm",
+     "Eastern Orthodoxy"
+    ],
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Liberal Theology",
+   "aliases": [
+    "Liberal Protestantism",
+    "Teologie liberală"
+   ],
+   "desc": "The 19th- and early 20th-century Protestant theology that sought to reconcile faith with modern science, history and culture, centred on religious experience and ethics.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neo-Orthodoxy",
+   "aliases": [
+    "Dialectical Theology",
+    "Neo-ortodoxie",
+    "Teologie dialectică"
+   ],
+   "desc": "The Protestant reaction to liberal theology after the First World War, led by [[Karl Barth]], which stresses God's sovereign revelation in Christ.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Neo-Patristic Synthesis",
+   "aliases": [
+    "Sinteza neopatristică"
+   ],
+   "desc": "The 20th-century Orthodox programme, named by [[Georges Florovsky]], of returning to the mind of the [[Church Fathers]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Sophiology",
+   "aliases": [
+    "Sofiologie"
+   ],
+   "desc": "Teaching about divine Wisdom (Sophia) in Russian religious thought, controversial within Orthodox theology in the 1930s.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology",
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Ressourcement",
+   "aliases": [
+    "Nouvelle Théologie"
+   ],
+   "desc": "The 20th-century Catholic movement of return to the sources (Scripture and the Church Fathers), which shaped the Second Vatican Council.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Liberation Theology",
+   "aliases": [
+    "Teologia eliberării"
+   ],
+   "desc": "Latin American theology from the late 1960s that reads the Gospel from the standpoint of the poor and calls for social justice.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ],
+    "subfield": [
+     "Moral Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Feminist Theology",
+   "aliases": [
+    "Teologie feministă"
+   ],
+   "desc": "Theology that re-examines the tradition from the experience of women and criticises patriarchal interpretations.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Process Theology",
+   "aliases": [
+    "Teologia procesului"
+   ],
+   "desc": "Theology based on Alfred North Whitehead's process philosophy, in which God is in relation with a world in becoming.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Theology Proper"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Ecumenical Movement",
+   "aliases": [
+    "Mișcarea ecumenică"
+   ],
+   "desc": "The 20th-century movement for Christian unity, expressed above all in the World Council of Churches (founded 1948).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Ecumenical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "movements",
+   "name": "Burning Bush Movement",
+   "aliases": [
+    "Rugul Aprins"
+   ],
+   "desc": "A Romanian Orthodox movement of prayer and spiritual renewal at Antim Monastery in Bucharest (1945–1958), which brought together monks and intellectuals around the [[Jesus Prayer]]; its members were arrested by the communist regime in 1958.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Hesychasm",
+     "Eastern Orthodoxy"
+    ],
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Gnosticism",
+   "aliases": [
+    "Gnosticism"
+   ],
+   "desc": "A family of 2nd-century movements that taught salvation through secret knowledge (gnosis) and set the spiritual world against the material one; opposed by [[Irenaeus of Lyon]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Doctrine of Creation",
+     "Soteriology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Marcionism",
+   "aliases": [
+    "Marcionism"
+   ],
+   "desc": "[[Marcion]]'s 2nd-century teaching that the God of the Old Testament is not the Father of Jesus; he rejected the Old Testament and kept a shortened canon.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Bibliology"
+    ],
+    "authors": [
+     "Marcion"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Docetism",
+   "aliases": [
+    "Docetism"
+   ],
+   "desc": "The view that Christ only seemed (Greek *dokein*) to have a human body and to suffer.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Montanism",
+   "aliases": [
+    "Montanism"
+   ],
+   "desc": "A 2nd-century prophetic movement from Phrygia that claimed new revelations of the Holy Spirit.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Pneumatology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Modalism",
+   "aliases": [
+    "Sabellianism",
+    "Sabelianism",
+    "Modalism"
+   ],
+   "desc": "The view that Father, Son and Holy Spirit are three modes or manifestations of one God, not three distinct persons.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Trinitarian Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Adoptionism",
+   "aliases": [
+    "Adopționism"
+   ],
+   "desc": "The view that Jesus was a man adopted as Son of God (at his baptism or resurrection), not the eternal Son.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Arianism",
+   "aliases": [
+    "Arianism"
+   ],
+   "desc": "[[Arius]]'s teaching that the Son is a creature, not eternal and not of the same essence as the Father; condemned at Nicaea (325).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Trinitarian Theology",
+     "Christology"
+    ],
+    "authors": [
+     "Arius"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Apollinarianism",
+   "aliases": [
+    "Apolinarism"
+   ],
+   "desc": "The view of Apollinaris of Laodicea that in Christ the divine [[Logos (Theology)|Logos]] took the place of a human mind; condemned at Constantinople (381).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Nestorianism",
+   "aliases": [
+    "Nestorianism"
+   ],
+   "desc": "The teaching associated with [[Nestorius]], which divided the divine and the human in Christ and rejected the title [[Theotokos]]; condemned at Ephesus (431).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Christology",
+     "Mariology"
+    ],
+    "authors": [
+     "Nestorius"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Monophysitism",
+   "aliases": [
+    "Monofizitism",
+    "Miaphysitism",
+    "Miafizitism"
+   ],
+   "desc": "The view that after the union Christ has a single nature; rejected at Chalcedon (451). The [[Oriental Orthodoxy|Oriental Orthodox]] churches call their position miaphysite (one united nature) and reject the label.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Monothelitism",
+   "aliases": [
+    "Monotelism"
+   ],
+   "desc": "The 7th-century view that Christ has only one will; opposed by [[Maximus the Confessor]] and condemned at Constantinople (680–681).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Iconoclasm",
+   "aliases": [
+    "Iconoclasm",
+    "Iconoclasmul"
+   ],
+   "desc": "The rejection and destruction of [[Icon|icons]] in the Byzantine Empire (726–787 and 815–843); answered at the Second Council of Nicaea (787) and ended in 843 (the Triumph of Orthodoxy).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period",
+     "Medieval Theology"
+    ],
+    "subfield": [
+     "Sacred Art",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Pelagianism",
+   "aliases": [
+    "Pelagianism"
+   ],
+   "desc": "[[Pelagius]]'s teaching that humans can avoid sin and be saved by their own free will, without the help of [[Grace|grace]]; opposed by Augustine and condemned at Carthage (418).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Soteriology",
+     "Hamartiology"
+    ],
+    "authors": [
+     "Pelagius"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Donatism",
+   "aliases": [
+    "Donatism"
+   ],
+   "desc": "A North African schism (4th and 5th centuries) holding that sacraments given by unworthy clergy are invalid; opposed by Augustine.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Sacramental Theology",
+     "Ecclesiology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Origenism",
+   "aliases": [
+    "Origenism"
+   ],
+   "desc": "Teachings associated with [[Origen]], such as the pre-existence of souls, condemned in the 6th century (Constantinople, 553).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Theological Anthropology",
+     "Eschatology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Chalcedonian Christology",
+   "aliases": [
+    "Hristologia calcedoniană",
+    "Chalcedonian Definition"
+   ],
+   "desc": "The definition of Chalcedon (451): Christ is one person in two natures, divine and human, united without confusion, without change, without division and without separation.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Essence–Energies Distinction",
+   "aliases": [
+    "Palamite Theology",
+    "Distincția ființă–energii",
+    "Energiile necreate"
+   ],
+   "desc": "The Orthodox teaching, set out by [[Gregory Palamas]], that God is unknowable in his essence but truly shares himself through his uncreated energies.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "subfield": [
+     "Theology Proper"
+    ],
+    "movements": [
+     "Hesychasm"
+    ],
+    "authors": [
+     "Gregory Palamas"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Apophatic Theology",
+   "aliases": [
+    "Negative Theology",
+    "Via Negativa",
+    "Teologie apofatică"
+   ],
+   "desc": "Theology that speaks of God by negation, saying what God is not, because he surpasses every concept.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period",
+     "Medieval Theology"
+    ],
+    "subfield": [
+     "Theology Proper"
+    ],
+    "authors": [
+     "Pseudo-Dionysius the Areopagite"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Cataphatic Theology",
+   "aliases": [
+    "Teologie catafatică",
+    "Via Positiva"
+   ],
+   "desc": "Theology that speaks of God by affirmation, through names and attributes known from creation and revelation.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period",
+     "Medieval Theology"
+    ],
+    "subfield": [
+     "Theology Proper"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Filioque",
+   "aliases": [
+    "Filioque"
+   ],
+   "desc": "The Latin addition “and the Son” to the [[Nicene Creed]]'s statement that the Holy Spirit proceeds from the Father; a main point of dispute between East and West.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "subfield": [
+     "Pneumatology",
+     "Trinitarian Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Transubstantiation",
+   "aliases": [
+    "Transsubstanțiere"
+   ],
+   "desc": "The Catholic doctrine that in the [[Eucharist]] the substance of the bread and wine becomes the body and blood of Christ (Lateran IV, 1215; Trent).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology",
+     "Reformation Era"
+    ],
+    "subfield": [
+     "Sacramental Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Sola Scriptura",
+   "aliases": [
+    "Scripture Alone",
+    "Numai Scriptura"
+   ],
+   "desc": "The Reformation principle that Scripture alone is the supreme authority in matters of faith.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "subfield": [
+     "Bibliology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Justification by Faith",
+   "aliases": [
+    "Sola Fide",
+    "Îndreptarea prin credință"
+   ],
+   "desc": "The Reformation doctrine that the sinner is justified before God by grace, through faith alone.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "subfield": [
+     "Soteriology"
+    ],
+    "movements": [
+     "Protestantism"
+    ],
+    "authors": [
+     "Martin Luther"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Predestination",
+   "aliases": [
+    "Predestinare"
+   ],
+   "desc": "The doctrine that God has chosen beforehand those who will be saved; in [[Reformed Theology|Calvinism]], double predestination (to salvation and to damnation).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "subfield": [
+     "Soteriology"
+    ],
+    "authors": [
+     "John Calvin"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Arminianism",
+   "aliases": [
+    "Arminianism"
+   ],
+   "desc": "The teaching of Jacobus Arminius and the Remonstrants that election depends on foreseen faith and that grace can be resisted; rejected at the Synod of Dort (1618–1619).",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "subfield": [
+     "Soteriology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Synergism",
+   "aliases": [
+    "Sinergie",
+    "Sinergism"
+   ],
+   "desc": "The view that salvation is the work of divine grace together with human freedom, as taught in the Orthodox tradition.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Monergism",
+   "aliases": [
+    "Monergism"
+   ],
+   "desc": "The view that salvation is the work of God alone, without human cooperation, as in Augustinian and Reformed theology.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Satisfaction Theory",
+   "aliases": [
+    "Satisfaction Theory of Atonement",
+    "Teoria satisfacției"
+   ],
+   "desc": "[[Anselm of Canterbury|Anselm]]'s account (*Cur Deus Homo*, 1098) that Christ's death makes satisfaction for the offence that sin causes to God's honour.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "subfield": [
+     "Soteriology"
+    ],
+    "authors": [
+     "Anselm of Canterbury"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Penal Substitution",
+   "aliases": [
+    "Substituție penală"
+   ],
+   "desc": "The view, developed in the Reformation, that Christ bore in our place the punishment due for sin.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "subfield": [
+     "Soteriology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Christus Victor",
+   "aliases": [
+    "Christus Victor"
+   ],
+   "desc": "The view, named by [[Gustaf Aulén]] (1930), that by his death and resurrection Christ triumphs over sin, death and the devil; Aulén traced it to the Church Fathers.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Soteriology"
+    ],
+    "authors": [
+     "Gustaf Aulén"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Apokatastasis",
+   "aliases": [
+    "Universalism",
+    "Apocatastază"
+   ],
+   "desc": "The hope or teaching that all creation, all humans included, will finally be restored to God; associated with [[Origen]] and [[Gregory of Nyssa]].",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "subfield": [
+     "Eschatology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Millenarianism",
+   "aliases": [
+    "Chiliasm",
+    "Hiliasm",
+    "Millennialism"
+   ],
+   "desc": "The belief in a thousand-year reign of Christ on earth before the end (Revelation 20), held by some early writers and rejected by most of the Church.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Eschatology"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Papal Infallibility",
+   "aliases": [
+    "Infailibilitate papală"
+   ],
+   "desc": "The Catholic dogma, defined at the First Vatican Council (1870), that the Pope is preserved from error when he defines a doctrine of faith or morals ex cathedra.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "subfield": [
+     "Ecclesiology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "theories",
+   "name": "Historical-Critical Method",
+   "aliases": [
+    "Higher Criticism",
+    "Metoda istorico-critică"
+   ],
+   "desc": "The study of the Bible as historical texts, their sources, authors, dates and settings, developed from the 18th and 19th centuries.",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology",
+     "Contemporary Theology"
+    ],
+    "subfield": [
+     "Biblical Hermeneutics"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "God",
+   "aliases": [
+    "Dumnezeu"
+   ],
+   "desc": "In Christian faith, the one eternal Creator of all, revealed as the [[Holy Trinity]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology Proper"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Holy Trinity",
+   "aliases": [
+    "Trinity",
+    "Sfânta Treime",
+    "Treime"
+   ],
+   "desc": "One God in three persons ([[Hypostasis|hypostases]]), Father, Son and Holy Spirit, of one essence ([[Homoousios]]).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Trinitarian Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Hypostasis",
+   "aliases": [
+    "Person",
+    "Ipostas",
+    "Ipostază"
+   ],
+   "desc": "A concrete, personal mode of existence; in the doctrine of the Trinity and in Christology, a “person”, distinguished from essence (ousia).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Trinitarian Theology",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Homoousios",
+   "aliases": [
+    "Consubstantial",
+    "Of One Essence",
+    "Deoființă",
+    "De o ființă"
+   ],
+   "desc": "“Of the same essence”: the term of the Nicene Creed (325) for the Son's relation to the Father.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Trinitarian Theology"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Perichoresis",
+   "aliases": [
+    "Perihoreză",
+    "Întrepătrundere"
+   ],
+   "desc": "The mutual indwelling of the persons of the Trinity, and, in Christology, of Christ's two natures.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Trinitarian Theology",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Logos (Theology)",
+   "aliases": [
+    "Logos",
+    "The Word",
+    "Cuvântul",
+    "Logosul"
+   ],
+   "desc": "The Word of God (John 1:1), the eternal Son, who became flesh in Jesus Christ.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Incarnation",
+   "aliases": [
+    "Întruparea"
+   ],
+   "desc": "The Son of God becoming human in Jesus Christ, born of the Virgin Mary, without ceasing to be God.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Hypostatic Union",
+   "aliases": [
+    "Unirea ipostatică"
+   ],
+   "desc": "The union of the divine and human natures in the one [[Hypostasis|person]] of Christ.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Kenosis",
+   "aliases": [
+    "Chenoză",
+    "Golire de sine"
+   ],
+   "desc": "The self-emptying of the Son in becoming human (Philippians 2:7).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Theotokos",
+   "aliases": [
+    "Mother of God",
+    "Născătoare de Dumnezeu",
+    "Maica Domnului"
+   ],
+   "desc": "“God-bearer”: the title of Mary affirmed at the Council of Ephesus (431).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Mariology",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Resurrection",
+   "aliases": [
+    "Învierea"
+   ],
+   "desc": "The rising of Christ from the dead on the third day, and the general resurrection of the dead at the end of time.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Christology",
+     "Eschatology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Redemption",
+   "aliases": [
+    "Atonement",
+    "Răscumpărarea"
+   ],
+   "desc": "The reconciliation of humanity with God through the life, death and resurrection of Christ.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Grace",
+   "aliases": [
+    "Harul"
+   ],
+   "desc": "God's free, unmerited gift; in Orthodox theology, God's uncreated energy given to humans.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Faith",
+   "aliases": [
+    "Credința"
+   ],
+   "desc": "Trust in God and assent to what he has revealed.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology",
+     "Fundamental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Theosis",
+   "aliases": [
+    "Deification",
+    "Divinization",
+    "Îndumnezeirea"
+   ],
+   "desc": "Union with God by grace, the goal of human life in Orthodox theology: God became man so that man might become god (Athanasius).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology",
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Image of God",
+   "aliases": [
+    "Imago Dei",
+    "Chipul lui Dumnezeu",
+    "Chipul și asemănarea"
+   ],
+   "desc": "The human being created “in the image and likeness” of God (Genesis 1:26).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sin",
+   "aliases": [
+    "Păcatul"
+   ],
+   "desc": "Turning away from God in thought, word or deed; a break in communion with God.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Hamartiology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Original Sin",
+   "aliases": [
+    "Ancestral Sin",
+    "Păcatul strămoșesc",
+    "Păcatul originar"
+   ],
+   "desc": "The fall of Adam and Eve and its consequences for all humans; Orthodox theology speaks of ancestral sin, Western theology after Augustine also of inherited guilt.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Hamartiology",
+     "Theological Anthropology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Justification (Theology)",
+   "aliases": [
+    "Justification",
+    "Îndreptarea"
+   ],
+   "desc": "Being made or declared righteous before God.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sanctification",
+   "aliases": [
+    "Sfințirea"
+   ],
+   "desc": "Growth in holiness through the work of the Holy Spirit.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Soteriology",
+     "Pneumatology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Repentance",
+   "aliases": [
+    "Metanoia",
+    "Pocăința"
+   ],
+   "desc": "A change of mind and heart (Greek *metanoia*): turning from sin back to God.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Moral Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Love",
+   "aliases": [
+    "Agape",
+    "Iubirea"
+   ],
+   "desc": "Self-giving love (agape), which the New Testament identifies with God himself (1 John 4:8).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Moral Theology",
+     "Theology Proper"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Holiness",
+   "aliases": [
+    "Sfințenia"
+   ],
+   "desc": "Belonging to God and sharing in his life; the saints are those in whom it shows.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Moral Theology",
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Prayer",
+   "aliases": [
+    "Rugăciunea"
+   ],
+   "desc": "Communion with God in words, in silence and in the attention of the heart, personal and liturgical.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ascetic and Mystical Theology",
+     "Liturgical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Jesus Prayer",
+   "aliases": [
+    "Prayer of the Heart",
+    "Rugăciunea lui Iisus",
+    "Rugăciunea inimii"
+   ],
+   "desc": "The short prayer “Lord Jesus Christ, Son of God, have mercy on me”, said continually in [[Hesychasm|hesychast]] practice.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Nepsis",
+   "aliases": [
+    "Watchfulness",
+    "Trezvia"
+   ],
+   "desc": "Spiritual watchfulness: guarding the heart and mind against harmful thoughts.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Passions",
+   "aliases": [
+    "Patimile"
+   ],
+   "desc": "In ascetic theology, disordered desires and habits that enslave the soul, healed through [[Asceticism|asceticism]] and grace.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ascetic and Mystical Theology",
+     "Moral Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Asceticism",
+   "aliases": [
+    "Asceza",
+    "Nevoința"
+   ],
+   "desc": "Spiritual discipline (fasting, vigil, prayer, obedience) for freedom from the passions and openness to grace.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Uncreated Light",
+   "aliases": [
+    "Taboric Light",
+    "Lumina necreată",
+    "Lumina taborică"
+   ],
+   "desc": "The divine light seen by the apostles at the Transfiguration on Mount Tabor, which the hesychasts held to be an uncreated energy of God.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ascetic and Mystical Theology",
+     "Theology Proper"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Church",
+   "aliases": [
+    "Biserica"
+   ],
+   "desc": "The community of believers, the Body of Christ, confessed in the Creed as one, holy, catholic and apostolic.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sobornost",
+   "aliases": [
+    "Conciliarity",
+    "Sobornicitate"
+   ],
+   "desc": "The catholicity of the Church understood as communion in freedom and love; a term developed by [[Aleksey Khomyakov]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Apostolic Succession",
+   "aliases": [
+    "Succesiunea apostolică"
+   ],
+   "desc": "The unbroken line of bishops from the apostles, handed down through ordination.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Ecclesiology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Sacrament",
+   "aliases": [
+    "Mystery",
+    "Taina",
+    "Sfintele Taine"
+   ],
+   "desc": "A sacred rite through which God's grace is given; the Orthodox and Catholic churches count seven.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Baptism",
+   "aliases": [
+    "Botezul"
+   ],
+   "desc": "The sacrament of entry into the Church, by immersion in water in the name of the Trinity.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Eucharist",
+   "aliases": [
+    "Holy Communion",
+    "Euharistia",
+    "Împărtășania"
+   ],
+   "desc": "The sacrament of the body and blood of Christ, celebrated at the [[Divine Liturgy]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology",
+     "Liturgical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Priesthood",
+   "aliases": [
+    "Holy Orders",
+    "Preoția"
+   ],
+   "desc": "The ordained ministry of bishops, priests and deacons.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacramental Theology",
+     "Pastoral Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Divine Liturgy",
+   "aliases": [
+    "Mass",
+    "Sfânta Liturghie"
+   ],
+   "desc": "The Eucharistic service of the Orthodox and Eastern Catholic churches, most often that of [[John Chrysostom]]; in the West, the Mass.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Liturgical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Icon",
+   "aliases": [
+    "Icoana"
+   ],
+   "desc": "A sacred image of Christ, the Mother of God or the saints, venerated (not worshipped), as defined at the Second Council of Nicaea (787).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Sacred Art",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Divine Revelation",
+   "aliases": [
+    "Revelation",
+    "Revelația",
+    "Descoperirea dumnezeiască"
+   ],
+   "desc": "God making himself known, handed down in [[Holy Scripture]] and [[Holy Tradition]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Fundamental Theology",
+     "Bibliology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Holy Scripture",
+   "aliases": [
+    "Bible",
+    "Biblia",
+    "Sfânta Scriptură"
+   ],
+   "desc": "The books of the Old and the New Testament, received by the Church as inspired by God.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Bibliology",
+     "Old Testament Studies",
+     "New Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Holy Tradition",
+   "aliases": [
+    "Tradition",
+    "Sfânta Tradiție"
+   ],
+   "desc": "The faith and life handed down in the Church from the apostles: Scripture, the Creed, the councils, the Fathers and the liturgy.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Bibliology",
+     "Fundamental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Canon of Scripture",
+   "aliases": [
+    "Biblical Canon",
+    "Canonul biblic"
+   ],
+   "desc": "The list of books the Church recognises as Scripture; the Orthodox, Catholic and Protestant canons differ in the Old Testament.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Bibliology",
+     "Old Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Septuagint",
+   "aliases": [
+    "LXX",
+    "Septuaginta"
+   ],
+   "desc": "The Greek translation of the Hebrew Scriptures (3rd–2nd centuries BC), the Old Testament of the early Church and of the Orthodox Church.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "Biblical Languages"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Gospel",
+   "aliases": [
+    "Evanghelia"
+   ],
+   "desc": "The “good news” of salvation in Jesus Christ; also the four books (Matthew, Mark, Luke, John) that tell his life.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "New Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Church Fathers",
+   "aliases": [
+    "Fathers of the Church",
+    "Sfinții Părinți",
+    "Părinții Bisericii"
+   ],
+   "desc": "The early Christian writers recognised for their holiness and orthodox teaching, whose works are a witness of [[Holy Tradition]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Patrology"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Ecumenical Councils",
+   "aliases": [
+    "Sinoadele ecumenice"
+   ],
+   "desc": "The councils of bishops of the whole Church that defined doctrine; the Orthodox Church recognises seven, from Nicaea I (325) to Nicaea II (787).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "History of Dogma",
+     "Canon Law"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Nicene Creed",
+   "aliases": [
+    "Niceno-Constantinopolitan Creed",
+    "Crezul",
+    "Simbolul de credință"
+   ],
+   "desc": "The statement of faith adopted at Nicaea (325) and completed at Constantinople (381), confessed in the liturgy.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Dogmatic Theology",
+     "History of Dogma"
+    ],
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Dogma",
+   "aliases": [
+    "Dogma"
+   ],
+   "desc": "A truth of faith that the Church has defined as binding, especially at an Ecumenical Council.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Dogmatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Heresy",
+   "aliases": [
+    "Erezia"
+   ],
+   "desc": "A teaching that the Church rejects as contrary to the faith it has received.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "History of Dogma"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Great Schism",
+   "aliases": [
+    "East–West Schism",
+    "Marea Schismă",
+    "Schisma cea mare"
+   ],
+   "desc": "The break of communion between the Church of Rome and the Church of Constantinople, conventionally dated 1054.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Church History",
+     "Ecumenical Theology"
+    ],
+    "period": [
+     "Medieval Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Covenant",
+   "aliases": [
+    "Legământul"
+   ],
+   "desc": "The bond God makes with his people: with Noah, Abraham and Moses (the Old Covenant), and in Christ (the New Covenant).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "New Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Messiah",
+   "aliases": [
+    "Mesia",
+    "Christ"
+   ],
+   "desc": "“The anointed one” (Hebrew *mashiach*, Greek *christos*): the saviour promised in the Old Testament, whom Christians recognise in Jesus.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Old Testament Studies",
+     "Christology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Kingdom of God",
+   "aliases": [
+    "Kingdom of Heaven",
+    "Împărăția lui Dumnezeu",
+    "Împărăția cerurilor"
+   ],
+   "desc": "God's reign, proclaimed by Jesus as already present and still to come.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Eschatology",
+     "New Testament Studies"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Second Coming",
+   "aliases": [
+    "Parousia",
+    "Parusia",
+    "A doua venire"
+   ],
+   "desc": "The return of Christ in glory at the end of time.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Eschatology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Last Judgment",
+   "aliases": [
+    "Judecata de apoi"
+   ],
+   "desc": "The final judgment of all humans by Christ at his [[Second Coming]].",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Eschatology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Creation ex nihilo",
+   "aliases": [
+    "Creation out of Nothing",
+    "Creația din nimic"
+   ],
+   "desc": "The doctrine that God created the world freely and from nothing, not from pre-existing matter.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Doctrine of Creation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Providence",
+   "aliases": [
+    "Pronia",
+    "Providența"
+   ],
+   "desc": "God's continuing care for and governance of creation.",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Doctrine of Creation"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Theodicy",
+   "aliases": [
+    "Teodicee"
+   ],
+   "desc": "The attempt to show that God's goodness and power are compatible with the existence of evil; the term is Leibniz's (1710).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Theology Proper",
+     "Fundamental Theology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Mission",
+   "aliases": [
+    "Misiunea"
+   ],
+   "desc": "The Church's sending to proclaim the Gospel to all nations (Matthew 28:19).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Missiology"
+    ]
+   }
+  },
+  {
+   "cat": "concepts",
+   "name": "Martyrdom",
+   "aliases": [
+    "Martiriul",
+    "Mucenicia"
+   ],
+   "desc": "Witness to Christ even unto death (Greek *martys*, “witness”).",
+   "extra": "",
+   "rel": {
+    "subfield": [
+     "Church History",
+     "Ascetic and Mystical Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Paul the Apostle",
+   "aliases": [
+    "Saint Paul",
+    "Sfântul Apostol Pavel"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Apostolic Age"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Clement of Rome",
+   "aliases": [
+    "Clement Romanul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ignatius of Antioch",
+   "aliases": [
+    "Ignatie al Antiohiei",
+    "Ignatie Teoforul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Polycarp of Smyrna",
+   "aliases": [
+    "Policarp al Smirnei"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Justin Martyr",
+   "aliases": [
+    "Iustin Martirul și Filosoful"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Marcion",
+   "aliases": [
+    "Marcion of Sinope"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "theories": [
+     "Marcionism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Irenaeus of Lyon",
+   "aliases": [
+    "Irineu de Lyon",
+    "Irineu al Lugdunumului"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Tertullian",
+   "aliases": [
+    "Tertulian"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Clement of Alexandria",
+   "aliases": [
+    "Clement Alexandrinul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Alexandrian School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Origen",
+   "aliases": [
+    "Origen"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Alexandrian School"
+    ],
+    "theories": [
+     "Origenism",
+     "Apokatastasis"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Cyprian of Carthage",
+   "aliases": [
+    "Ciprian al Cartaginei"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Arius",
+   "aliases": [
+    "Arie"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "theories": [
+     "Arianism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Athanasius of Alexandria",
+   "aliases": [
+    "Atanasie cel Mare"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Alexandrian School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Anthony the Great",
+   "aliases": [
+    "Antonie cel Mare"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Desert Fathers",
+     "Monasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Basil the Great",
+   "aliases": [
+    "Vasile cel Mare"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Cappadocian Fathers",
+     "Monasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gregory of Nazianzus",
+   "aliases": [
+    "Grigorie de Nazianz",
+    "Grigorie Teologul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Cappadocian Fathers"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gregory of Nyssa",
+   "aliases": [
+    "Grigorie de Nyssa"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Cappadocian Fathers"
+    ],
+    "theories": [
+     "Apokatastasis"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ephrem the Syrian",
+   "aliases": [
+    "Efrem Sirul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Evagrius Ponticus",
+   "aliases": [
+    "Evagrie Ponticul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Desert Fathers",
+     "Monasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Chrysostom",
+   "aliases": [
+    "Ioan Gură de Aur"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Antiochene School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Theodore of Mopsuestia",
+   "aliases": [
+    "Teodor de Mopsuestia"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Antiochene School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ambrose of Milan",
+   "aliases": [
+    "Ambrozie al Milanului"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jerome",
+   "aliases": [
+    "Ieronim"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Augustine of Hippo",
+   "aliases": [
+    "Fericitul Augustin",
+    "Augustin"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pelagius",
+   "aliases": [
+    "Pelagius"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "theories": [
+     "Pelagianism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Cassian",
+   "aliases": [
+    "Ioan Casian"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Monasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Nestorius",
+   "aliases": [
+    "Nestorie"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "theories": [
+     "Nestorianism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Cyril of Alexandria",
+   "aliases": [
+    "Chiril al Alexandriei"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "movements": [
+     "Alexandrian School"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Dionysius Exiguus",
+   "aliases": [
+    "Dionisie cel Mic",
+    "Dionisie Exiguul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pseudo-Dionysius the Areopagite",
+   "aliases": [
+    "Dionysius the Areopagite",
+    "Dionisie Areopagitul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ],
+    "theories": [
+     "Apophatic Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gregory the Great",
+   "aliases": [
+    "Grigorie cel Mare",
+    "Grigorie Dialogul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Maximus the Confessor",
+   "aliases": [
+    "Maxim Mărturisitorul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John of Damascus",
+   "aliases": [
+    "Ioan Damaschin"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Patristic Period"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Theodore the Studite",
+   "aliases": [
+    "Teodor Studitul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Monasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Photios I of Constantinople",
+   "aliases": [
+    "Photius",
+    "Fotie cel Mare"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Symeon the New Theologian",
+   "aliases": [
+    "Simeon Noul Teolog"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Monasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Anselm of Canterbury",
+   "aliases": [
+    "Anselm de Canterbury"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Scholasticism"
+    ],
+    "theories": [
+     "Satisfaction Theory"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Bernard of Clairvaux",
+   "aliases": [
+    "Bernard de Clairvaux"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Monasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Peter Lombard",
+   "aliases": [
+    "Petru Lombardul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Scholasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Thomas Aquinas",
+   "aliases": [
+    "Toma d'Aquino"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Scholasticism",
+     "Thomism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Bonaventure",
+   "aliases": [
+    "Bonaventura"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Scholasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Duns Scotus",
+   "aliases": [
+    "Ioan Duns Scotus"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Scholasticism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gregory Palamas",
+   "aliases": [
+    "Grigorie Palama"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ],
+    "movements": [
+     "Hesychasm"
+    ],
+    "theories": [
+     "Essence–Energies Distinction"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Nicholas Cabasilas",
+   "aliases": [
+    "Nicolae Cabasila"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Medieval Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Martin Luther",
+   "aliases": [
+    "Martin Luther"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Lutheranism"
+    ],
+    "theories": [
+     "Justification by Faith"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Huldrych Zwingli",
+   "aliases": [
+    "Ulrich Zwingli"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Philip Melanchthon",
+   "aliases": [
+    "Filip Melanchthon"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Lutheranism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Calvin",
+   "aliases": [
+    "Jean Calvin",
+    "Ioan Calvin"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Reformed Theology"
+    ],
+    "theories": [
+     "Predestination"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Menno Simons",
+   "aliases": [
+    "Menno Simons"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Anabaptism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Ignatius of Loyola",
+   "aliases": [
+    "Ignațiu de Loyola"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Peter Mogila",
+   "aliases": [
+    "Petru Movilă",
+    "Petro Mohyla"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Reformation Era"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Philipp Jakob Spener",
+   "aliases": [
+    "Philipp Jakob Spener"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Pietism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Wesley",
+   "aliases": [
+    "John Wesley"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Methodism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Paisius Velichkovsky",
+   "aliases": [
+    "Paisie Velicikovski",
+    "Paisie de la Neamț"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Philokalic Revival",
+     "Hesychasm"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Nicodemus the Hagiorite",
+   "aliases": [
+    "Nicodim Aghioritul"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Philokalic Revival",
+     "Hesychasm"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Friedrich Schleiermacher",
+   "aliases": [
+    "Friedrich Schleiermacher"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Liberal Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Henry Newman",
+   "aliases": [
+    "John Henry Newman"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Roman Catholicism",
+     "Anglicanism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Aleksey Khomyakov",
+   "aliases": [
+    "Alexei Homiakov",
+    "Alexei Khomiakov"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Andrei Șaguna",
+   "aliases": [
+    "Andrei Saguna"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Albrecht Ritschl",
+   "aliases": [
+    "Albrecht Ritschl"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Liberal Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Adolf von Harnack",
+   "aliases": [
+    "Adolf von Harnack"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Liberal Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Vladimir Solovyov",
+   "aliases": [
+    "Vladimir Soloviov"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Modern Theology"
+    ],
+    "movements": [
+     "Sophiology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Pavel Florensky",
+   "aliases": [
+    "Pavel Florenski"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Sophiology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Sergei Bulgakov",
+   "aliases": [
+    "Serghei Bulgakov"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Sophiology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Karl Barth",
+   "aliases": [
+    "Karl Barth"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Neo-Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Rudolf Bultmann",
+   "aliases": [
+    "Rudolf Bultmann"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Paul Tillich",
+   "aliases": [
+    "Paul Tillich"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Dietrich Bonhoeffer",
+   "aliases": [
+    "Dietrich Bonhoeffer"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Lutheranism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gustaf Aulén",
+   "aliases": [
+    "Gustaf Aulén"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Lutheranism"
+    ],
+    "theories": [
+     "Christus Victor"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Karl Rahner",
+   "aliases": [
+    "Karl Rahner"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Henri de Lubac",
+   "aliases": [
+    "Henri de Lubac"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Ressourcement"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Yves Congar",
+   "aliases": [
+    "Yves Congar"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Ressourcement",
+     "Ecumenical Movement"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Hans Urs von Balthasar",
+   "aliases": [
+    "Hans Urs von Balthasar"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Ressourcement"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Joseph Ratzinger",
+   "aliases": [
+    "Benedict XVI",
+    "Benedict al XVI-lea"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Roman Catholicism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Jürgen Moltmann",
+   "aliases": [
+    "Jürgen Moltmann"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Protestantism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Wolfhart Pannenberg",
+   "aliases": [
+    "Wolfhart Pannenberg"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Lutheranism"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Gustavo Gutiérrez",
+   "aliases": [
+    "Gustavo Gutiérrez"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Liberation Theology"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Georges Florovsky",
+   "aliases": [
+    "Gheorghe Florovski"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Neo-Patristic Synthesis"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Vladimir Lossky",
+   "aliases": [
+    "Vladimir Lossky"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Neo-Patristic Synthesis"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Alexander Schmemann",
+   "aliases": [
+    "Alexander Schmemann"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Meyendorff",
+   "aliases": [
+    "Ioan Meyendorff"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Neo-Patristic Synthesis"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "John Zizioulas",
+   "aliases": [
+    "Ioannis Zizioulas",
+    "Ioan Zizioulas"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Kallistos Ware",
+   "aliases": [
+    "Timothy Ware"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Eastern Orthodoxy"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "Dumitru Stăniloae",
+   "aliases": [
+    "Dumitru Staniloae",
+    "Părintele Stăniloae"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Neo-Patristic Synthesis",
+     "Burning Bush Movement"
+    ]
+   }
+  },
+  {
+   "cat": "authors",
+   "name": "André Scrima",
+   "aliases": [
+    "Andrei Scrima"
+   ],
+   "desc": "",
+   "extra": "",
+   "rel": {
+    "period": [
+     "Contemporary Theology"
+    ],
+    "movements": [
+     "Burning Bush Movement",
+     "Ecumenical Movement"
+    ]
+   }
+  }
+ ]
+}

@@ -161,7 +161,7 @@ const DEFAULT = {
 // câmpurile unei hărți a disciplinei (aceleași nume ca proprietățile notelor ei): intră în șablon doar odată cu harta
 // (aceleași nume în toate hărțile: o notă de lectură de teologie și una de filosofie au aceleași proprietăți)
 const FIELDS_ = ["discipline", "branch", "subfield", "period", "movements", "theories", "concepts"];
-const MAP_FIELDS = { philosophy: FIELDS_, theology: FIELDS_ };
+const MAP_FIELDS = { philosophy: FIELDS_, theology: FIELDS_, art: FIELDS_, anthropology: FIELDS_ };
 const mapField = name => ({ name, template: "[]", enabled: true });
 // eticheta: „literature_note, #literature_note” → o singură etichetă (Obsidian le socotește la fel)
 function tags(tag) {

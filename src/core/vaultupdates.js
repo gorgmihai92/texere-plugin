@@ -36,6 +36,9 @@ const STEPS = [
     run: async P => { const n = await require("./graphcolors").apply(P); return n ? P.T(`Am adăugat ${n} culori în grafic.`, `Added ${n} colours to the graph.`) : P.T("Culorile erau deja în grafic.", "The colours were already in the graph."); } },
   // 0.5.11: harta teologiei. Doar propusă, celor care au configurat deja Texere (cei noi o aleg la configurare); „Nu acum” o lasă în setări
   mapOffer("theology", "map-theology-1"),
+  // 0.5.12: hărțile artei și antropologiei, la fel
+  mapOffer("art", "map-art-1"),
+  mapOffer("anthropology", "map-anthropology-1"),
 ];
 // o hartă nouă a unei discipline: propusă în pagina de pornire, niciodată adăugată singură
 function mapOffer(id, stepId) {
@@ -43,8 +46,7 @@ function mapOffer(id, stepId) {
   return { id: stepId, kind: "fn",
     ready: async P => { if (!map(P)) return false; if (P.settings.onboarded || f(P).asked) return true; for (const m of P.maps()) { try { if ((await P.mapStatus(m)).have) return true; } catch (e) {} } return false; },
     need: async P => { const m = map(P); if (!m || (f(P).chosen || []).includes(id) || (f(P).declined || []).includes(id)) return false; try { return !(await P.mapStatus(m)).have; } catch (e) { return false; } },
-    text: { ro: "Hartă nouă: Teologia. O notă „Theology”, cu cele patru ramuri (teologia biblică, istorică, sistematică și practică), disciplinele (Hristologie, Patrologie, Liturgică…), conceptele, doctrinele, tradițiile, perioadele și autorii, ca harta filosofiei. O adaugi doar dacă îți trebuie.",
-            en: "New map: Theology. A “Theology” note, with the four branches (biblical, historical, systematic and practical theology), the disciplines (Christology, Patrology, Liturgics…), concepts, doctrines, traditions, periods and authors, like the map of philosophy. Add it only if you need it." },
+    text: P => { const m = map(P); return { ro: `Hartă nouă: ${m.ro}. ${m.desc.ro} O adaugi doar dacă îți trebuie.`, en: `New map: ${m.en}. ${m.desc.en} Add it only if you need it.` }; },
     yes: { ro: "Adaugă harta", en: "Add the map" },
     run: async P => { const m = map(P); await P.chooseField(id); const n = await P.createMap(m); const st = await P.mapStatus(m).catch(() => null); return P.T(`Am creat ${n} note în ${st?.folder || m.folder}.`, `Created ${n} notes in ${st?.folder || m.folder}.`); } };
 }
@@ -152,7 +154,7 @@ class VaultUpdates {
       }
       return { id, text: T(`Câmp nou pentru notele de lectură: ${s.name}${why}`, `New field for reading notes: ${s.name}${why}`), yes: T("Adaugă", "Add"), run: () => this.addFieldToTemplate(s) };
     }
-    if (s.kind === "fn") return { id, text: this.name(s.text), yes: this.name(s.yes) || T("Adaugă", "Add"), run: () => s.run(this.P, this) };
+    if (s.kind === "fn") return { id, text: this.name(typeof s.text === "function" ? s.text(this.P) : s.text), yes: this.name(s.yes) || T("Adaugă", "Add"), run: () => s.run(this.P, this) };
     if (s.kind === "plugin-setting") {
       const nm = this.app.plugins?.manifests?.[s.plugin]?.name || s.plugin;
       if (!this.app.plugins?.plugins?.[s.plugin]) return { id, text: T(`${nm}: ${this.name(s.why)} (pornește-l întâi)`, `${nm}: ${this.name(s.why)} (turn it on first)`), wait: true };

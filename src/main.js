@@ -97,6 +97,12 @@ const MAPS = [
   { id: "theology", folder: "Theology", ro: "Teologie", en: "Theology", of: { ro: "teologiei", en: "theology" }, load: () => require("../assets/theology.json"),
     desc: { ro: "O notă „Theology”, din care pornesc cele patru ramuri (teologia biblică, istorică, sistematică și practică), apoi disciplinele (Hristologie, Patrologie, Liturgică…), conceptele, doctrinele, tradițiile, perioadele și autorii, toate legate între ele. Numele sunt în engleză, cu aliasuri în română.",
             en: "A “Theology” note, from which the four branches start (biblical, historical, systematic and practical theology), then the disciplines (Christology, Patrology, Liturgics…), concepts, doctrines, traditions, periods and authors, all linked together. Names in English, with Romanian aliases." } },
+  { id: "art", folder: "Art", ro: "Artă", en: "Art", of: { ro: "artei", en: "art" }, load: () => require("../assets/art.json"),
+    desc: { ro: "O notă „Art”, din care pornesc domeniile artei (pictură, sculptură, grafică, fotografie, arhitectură, arte decorative și design, istoria și teoria artei…), apoi genurile și tehnicile, perioadele, curentele, teoriile, conceptele și artiștii, toate legate între ele. Numele sunt în engleză, cu aliasuri în română.",
+            en: "An “Art” note, from which the fields of art start (painting, sculpture, graphic arts, photography, architecture, decorative arts and design, art history and theory…), then the genres and techniques, periods, movements, theories, concepts and artists, all linked together. Names in English, with Romanian aliases." } },
+  { id: "anthropology", folder: "Anthropology", ro: "Antropologie", en: "Anthropology", of: { ro: "antropologiei", en: "anthropology" }, load: () => require("../assets/anthropology.json"),
+    desc: { ro: "O notă „Anthropology”, din care pornesc ramurile antropologiei (socială și culturală, biologică, arheologia, lingvistică, aplicată), apoi subdomeniile, școlile, teoriile, conceptele, perioadele și antropologii, toate legate între ele. Numele sunt în engleză, cu aliasuri în română.",
+            en: "An “Anthropology” note, from which the branches of anthropology start (social and cultural, biological, archaeology, linguistic, applied), then the subfields, schools, theories, concepts, periods and anthropologists, all linked together. Names in English, with Romanian aliases." } },
 ];
 
 module.exports = class Texere extends Plugin {
@@ -376,6 +382,10 @@ module.exports = class Texere extends Plugin {
   }
   // numele de note pe care harta le are în comun cu celelalte hărți
   async mapShared(m) {
+    const memo = (this._mapShared = this._mapShared || {}); if (memo[m.id]) return memo[m.id];
+    return (memo[m.id] = await this.mapSharedNow(m));
+  }
+  async mapSharedNow(m) {
     const name = p => p.split("/").pop(), mine = new Set(Object.keys((await this.mapData(m)).files).map(name)), out = new Set();
     for (const x of MAPS) if (x !== m) { try { for (const p of Object.keys((await this.mapData(x)).files)) if (mine.has(name(p))) out.add(name(p)); } catch (e) {} }
     return out;
