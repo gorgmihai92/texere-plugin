@@ -443,7 +443,7 @@ const ResearchMixin = {
     return items;
   },
   // ideile tale: conceptele cu cel mai mult material din lectură (pasaje, surse, poziții, notițele tale), pentru Acasă și fila Idei.
-  // „gata de scris”: cel puțin 3 surse, un dezacord sau o întrebare și 2 notițe de-ale tale
+  // (etichetele: ideaTags, din faptele fiecărei idei)
   ideas(n = 12) {
     const at = this.scanCache?.at || 0; if (this._ideas?.at === at && this._ideas.n >= n) return this._ideas.list.slice(0, n);
     const out = [];
