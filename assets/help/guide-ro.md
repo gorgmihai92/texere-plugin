@@ -228,7 +228,7 @@ Pe lângă harta dezbaterii, Insights te mai ajută în trei feluri:
 - **Tipare**: vezi ce citești, dar nu folosești în scris, subiectele care revin des și conceptele care apar împreună fără să fie legate.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/concept.mp4" title="Panoul conceptului: legi o mențiune și citești definițiile" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
-În fila **Scrisul** vezi cât scrii și cum scrii. Numărul mare e doar ce tastezi tu. Separat vezi ce lipești, pasajele din evidențieri, ce generează AI-ul sau alte unelte și ce ștergi, pentru 1Z, 1S, 1L, 3L, 6L, 1A sau tot. Mai jos, iar **Verifică ciorna**, din **Însoțitorul scrisului** (clic dreapta pe notă și **Texere**), îți arată ce face fiecare paragraf și ce mai lipsește, după ghidurile de scris din Texere.
+În fila **Scrisul** vezi cât scrii și cum scrii. Numărul mare e doar ce tastezi tu. Separat vezi ce lipești, pasajele din evidențieri, ce generează AI-ul sau alte unelte și ce ștergi, pentru 1Z, 1S, 1L, 3L, 6L, 1A sau tot. iar **Verifică ciorna**, din **Însoțitorul scrisului** (clic dreapta pe notă și **Texere**), îți arată ce face fiecare paragraf și ce mai lipsește, după ghidurile de scris din Texere.
 
 **Avantaje**: într-un folder cu documente Word, legătura dintre un text citit acum doi ani și ideea de azi depinde de memorie. În Texere, pasajele subliniate despre același concept se adună singure din toate lecturile, iar un articol nou poate porni direct de la ele.
 
