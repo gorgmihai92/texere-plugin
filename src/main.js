@@ -983,6 +983,7 @@ module.exports = class Texere extends Plugin {
     const items = [
       { label: T("Notă nouă", "New note"), onClick: () => this.newNote(leaf) },
       src && { label: T("Adaugă o referință", "Add a reference"), onClick: () => this.goPage(leaf, "sources") },   // pagina Referințe, în tab-ul acesta
+      this.mod("insights") && { label: T("Începe o dezbatere", "Start a debate"), onClick: () => { const I = this.mod("insights"); I._insTab = "ideas"; this.goPage(leaf, "insights"); } },   // Insights → Idei: alegi conceptul, apoi harta
       typeof X?.importFiles === "function" && { label: T("Importă documente…", "Import documents…"), onClick: () => X.importFiles() },
       typeof X?.importFolder === "function" && { label: T("Importă un folder…", "Import a folder…"), onClick: () => X.importFolder() },
     ];

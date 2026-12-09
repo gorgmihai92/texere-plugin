@@ -2,6 +2,11 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.19 (9 December 2026)
+
+- **Tags that say what's left to do**, instead of “ready to write”: *not written yet* (none of your notes talks about it, with at least 2 sources), *N open questions* (#question passages from sources you haven't cited), *N without your notes* (at least 3 passages with nothing of yours under them), *one source*. At most two per concept (`research.js → ideaTags`).
+- **(+) → Start a debate** on the home page opens Insights on the Ideas tab.
+
 ## 0.5.18 (9 December 2026)
 
 - **Your ideas, first.** The home page's Insights block now leads with “Your ideas”: the three concepts with the most material from your reading (passages, sources, disagreements and questions, your notes), each opening its debate map; the words written today drop to a small line under them. Insights opens on a new **Ideas** tab with the full list (`research.js → ideas`, `ideaMeta`; `ui.js → ideasSec`). A concept is **ready to write** with at least 3 sources, a disagreement or a question, and 2 notes of your own.

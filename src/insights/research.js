@@ -452,13 +452,23 @@ const ResearchMixin = {
       if (!this.app.vault.getAbstractFileByPath(path) || AMBIG.has(X.fold(this.termOf(path)))) continue;
       const items = this.mapData(path); if (!items.length) continue;
       const src = new Set(items.map(it => it.path)).size, st = { disagree: 0, agree: 0, question: 0 }; let notes = 0;
-      for (const it of items) { if (st[it.stance] !== undefined) st[it.stance]++; if ((it.h.n || []).length) notes++; }
-      const own = new Set(E.own.map(o => o.path)).size, ready = src >= 3 && st.disagree + st.question >= 1 && notes >= 2;
-      out.push({ path, name: this.termOf(path), n: items.length, src, ...st, notes, own, ready, score: items.length + 2 * src + 3 * (st.disagree + st.question) + notes });
+      let openQ = 0;
+      for (const it of items) { if (st[it.stance] !== undefined) st[it.stance]++; if ((it.h.n || []).length) notes++; if (it.stance === "question" && !this.citedWhere(it.info.id, it.h.p)) openQ++; }
+      const own = new Set(E.own.map(o => o.path)).size;
+      out.push({ path, name: this.termOf(path), n: items.length, src, ...st, notes, own, openQ, score: items.length + 2 * src + 3 * (st.disagree + st.question) + notes });
     }
     out.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
     this._ideas = { at, n: Math.max(n, 50), list: out.slice(0, Math.max(n, 50)) };
     return out.slice(0, n);
+  },
+  // etichetele unei idei: ce e de făcut, din faptele ei (cel mult două): nescrisă încă, întrebări deschise, pasaje fără notițele tale, o singură sursă
+  ideaTags(x) {
+    const T = (a, b) => this.T(a, b), out = [];
+    if (!x.own && x.src >= 2) out.push({ k: "unwritten", t: T("nescrisă încă", "not written yet"), tip: T("Nicio notă de-a ta nu vorbește încă despre ea", "None of your notes talks about it yet") });
+    if (x.openQ) out.push({ k: "questions", t: T(`${x.openQ} ${x.openQ === 1 ? "întrebare deschisă" : "întrebări deschise"}`, `${x.openQ} open ${x.openQ === 1 ? "question" : "questions"}`), tip: T("Pasaje #question din surse pe care nu le-ai citat încă", "#question passages from sources you haven't cited yet") });
+    const bare = x.n - x.notes; if (bare >= 3) out.push({ k: "bare", t: T(`${bare} fără notițele tale`, `${bare} without your notes`), tip: T("Pasaje sub care n-ai scris încă nimic", "Passages you haven't written anything under yet") });
+    if (x.src === 1) out.push({ k: "one", t: T("o singură sursă", "one source"), tip: T("Tot ce ai despre ea vine dintr-o singură referință", "All you have on it comes from one reference") });
+    return out.slice(0, 2);
   },
   // un rând despre o idee: „14 pasaje din 5 surse · 3 dezacorduri · 2 întrebări”
   ideaMeta(x) {

@@ -63,7 +63,7 @@ const UiMixin = {
     for (const x of ideas) {
       const r = box.createDiv("txh-ins-row txh-idea"); r.title = T("Harta dezbaterii", "Debate map");
       r.createEl("b", { text: x.name }); r.createSpan({ cls: "txh-idea-m", text: this.ideaMeta(x) });
-      if (x.ready) r.createSpan({ cls: "txi-ready", text: T("gata de scris", "ready to write") });
+      for (const g of this.ideaTags(x)) r.createSpan({ cls: "txi-itag is-" + g.k, text: g.t }).title = g.tip;
       r.addEventListener("click", () => this.openMap(x.path));
     }
     if (!ideas.length) { const r = box.createDiv("txh-ins-row txh-idea is-empty"); r.createSpan({ text: T("Când evidențiezi pasaje despre un concept, aici apare harta lui: ce spun toate lecturile tale despre el.", "When you highlight passages about a concept, its map shows up here: what all your readings say about it.") }); }
@@ -287,14 +287,14 @@ class InsightsView extends ItemView {
   ideasSec(w) {
     const P = this.P, T = (a, b) => P.T(a, b), list = P.ideas?.(30) || [];
     const s = this.sec(w, T("Ideile tale", "Your ideas"), T("Ce ai adunat despre fiecare concept, din toate lecturile. Un clic: harta dezbaterii lui.", "What you gathered on each concept, across all your readings. One click: its debate map."),
-      T("Ordinea: câte pasaje, din câte surse, câte dezacorduri și întrebări, câte notițe de-ale tale. „Gata de scris”: cel puțin 3 surse, un dezacord sau o întrebare și 2 notițe.", "Order: how many passages, from how many sources, how many disagreements and questions, how many notes of yours. “Ready to write”: at least 3 sources, a disagreement or a question, and 2 notes."),
+      T("Ordinea: câte pasaje, din câte surse, câte dezacorduri și întrebări, câte notițe de-ale tale. Etichetele spun ce mai e de făcut: nescrisă încă, întrebări deschise, pasaje fără notițele tale, o singură sursă.", "Order: how many passages, from how many sources, how many disagreements and questions, how many notes of yours. The tags say what's left to do: not written yet, open questions, passages without your notes, one source."),
       [P.debateMap ? { cta: true, text: T("Harta dezbaterii…", "Debate map…"), title: T("Alege un concept sau mai multe", "Pick one or more concepts"), onClick: () => P.debateMap() } : null]);
     const c = s.createDiv("txi-card txi-ideas");
     if (!list.length) { el(c, "p", "txi-empty", T("Ideile apar aici când evidențiezi în PDF pasaje despre un concept: pasaje care îl numesc (sau un alias al lui) ori stau sub un titlu despre el. Fiecare devine o hartă.", "Ideas show up here once you highlight passages about a concept in a PDF: passages that name it (or one of its aliases) or sit under a heading about it. Each becomes a map.")); return; }
     const l = c.createDiv("txi-list");
     for (const x of list) {
       const r = this.row(l, x.name, P.ideaMeta(x), () => P.openMap(x.path));
-      if (x.ready) { const b = createSpan({ cls: "txi-ready", text: T("gata de scris", "ready to write") }); r.querySelector(".txi-name")?.appendChild(b); }
+      for (const g of P.ideaTags(x)) { const b = createSpan({ cls: "txi-itag is-" + g.k, text: g.t }); b.title = g.tip; r.querySelector(".txi-name")?.appendChild(b); }
       if (x.own) r.title = T(`Apare deja în ${x.own} ${x.own === 1 ? "notă" : "note"} de-ale tale`, `Already in ${x.own} of your notes`);
     }
   }

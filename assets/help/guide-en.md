@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.18"
-date: "Version 0.5.18 · 9 December 2026"
+version: "0.5.19"
+date: "Version 0.5.19 · 9 December 2026"
 ---
 
 ## 1. Start
@@ -217,7 +217,7 @@ Insights reads the notes in your vault and shows you how your ideas link togethe
 For research, the most useful part is the **Debate map**. You choose a concept, for example *Happiness*, and see on a single page every passage you highlighted about it, across all your readings. Each passage has its citation, page and your note, and the passages are grouped by the author or chapter they come from.
 
 How it works:
-1. Open the map from **Your ideas**, on the home page or in Insights' first tab, from the top line of the concept's note, or with a right-click on a link to the concept. **Ready to write** shows next to a concept once you have at least 3 sources, a disagreement or a question, and 2 notes of your own.
+1. Open the map from **Your ideas**, on the home page or in Insights' first tab, from the top line of the concept's note, or with a right-click on a link to the concept. Next to a concept, tags say what's left to do: **not written yet**, **open questions**, **without your notes** or **one source**. From (+) on the home page, **Start a debate** takes you to your ideas.
 2. Filter by tags (#disagree, #claim…) and by sources, and with **+ Concept** put several concepts on the same map. **Together** shows only the passages about all of them.
 3. Click **Start a note from these…**, and Texere creates the draft of a new text with the passages you chose, grouped by kind, with the citations already in place and a line for your answer under each one.
 
@@ -267,8 +267,12 @@ If the setup couldn't do a step, you do it yourself, by hand:
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
 
+**0.5.19** · 9 December 2026
+- **Tags that say what's left to do** next to each idea: not written yet, open questions, passages without your notes, one source.
+- **(+) → Start a debate** opens your ideas.
+
 **0.5.18** · 9 December 2026
-- **Your ideas, first.** The home page and Insights start with the concepts you have the most material on, each with its map, and some are marked **ready to write**.
+- **Your ideas, first.** The home page and Insights start with the concepts you have the most material on, each with its map, with tags that say what's left to do.
 - **The debate map from anywhere a concept is:** from its note, with a right-click on a link to it, or with the **Debate map** command.
 - **A flexible map:** filter by tags and sources, and put several concepts on the same map.
 

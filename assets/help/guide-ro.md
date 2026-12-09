@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.18"
-date: "Versiunea 0.5.18 · 9 decembrie 2026"
+version: "0.5.19"
+date: "Versiunea 0.5.19 · 9 decembrie 2026"
 ---
 
 ## 1. Început
@@ -217,7 +217,7 @@ Insights citește notele din seif și îți arată cum se leagă ideile tale. An
 Pentru cercetare, partea cea mai utilă este **Harta dezbaterii**. Alegi un concept, de exemplu *Happiness*, și vezi pe o singură pagină toate pasajele pe care le-ai subliniat despre el în toate lecturile. Fiecare pasaj are citarea, pagina și notița ta, iar pasajele sunt grupate după autorul sau capitolul din care provin.
 
 Cum funcționează:
-1. Deschizi harta din **Ideile tale**, pe pagina de pornire sau în prima filă din Insights, din rândul de sus al notei conceptului sau cu clic dreapta pe un link spre concept. Lângă un concept apare **gata de scris** când ai cel puțin 3 surse, un dezacord sau o întrebare și 2 notițe de-ale tale.
+1. Deschizi harta din **Ideile tale**, pe pagina de pornire sau în prima filă din Insights, din rândul de sus al notei conceptului sau cu clic dreapta pe un link spre concept. Lângă un concept, etichetele spun ce mai e de făcut: **nescrisă încă**, **întrebări deschise**, **fără notițele tale** sau **o singură sursă**. Din (+) pe pagina de pornire, **Începe o dezbatere** te duce la ideile tale.
 2. Filtrezi după etichete (#disagree, #claim…) și după surse, iar cu **+ Concept** pui mai multe concepte pe aceeași hartă. **Împreună** arată doar pasajele care țin de toate.
 3. Apeși **Începe o notă din cele…**, iar Texere creează schița unui text nou cu pasajele alese, grupate pe tipuri, cu citările deja puse și cu un rând pentru răspunsul tău sub fiecare.
 
@@ -266,6 +266,10 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.19** · 9 decembrie 2026
+- **Etichete care spun ce e de făcut** lângă fiecare idee: nescrisă încă, întrebări deschise, pasaje fără notițele tale, o singură sursă.
+- **(+) → Începe o dezbatere** deschide ideile tale.
 
 **0.5.18** · 9 decembrie 2026
 - **Ideile tale, primele.** Pagina de pornire și Insights încep cu conceptele despre care ai cel mai mult material, fiecare cu harta lui, iar unele primesc **gata de scris**.
