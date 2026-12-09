@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.17 (9 December 2026)
+
+- **(+) → Add a reference** opens the References page in the same tab, not a separate window.
+
 ## 0.5.16 (9 December 2026)
 
 - **Add a reference: a start screen that guides.** Before you type, the search shows examples you can click (an author, a title, a DOI, an ISBN), four concepts from your discipline maps to search for, and, while you have fewer than five references, what happens after you pick a result (the reading note with the citation, the free PDF, highlights going into the note).

@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.16"
-date: "Version 0.5.16 · 9 December 2026"
+version: "0.5.17"
+date: "Version 0.5.17 · 9 December 2026"
 ---
 
 ## 1. Start
@@ -266,6 +266,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.17** · 9 December 2026
+- **(+) → Add a reference** opens the References page in the same tab.
 
 **0.5.16** · 9 December 2026
 - **Add a reference guides you.** Before you type, you see examples you can click, concepts from your maps and what happens after you pick a result.
