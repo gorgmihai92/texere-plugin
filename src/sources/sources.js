@@ -1771,19 +1771,19 @@ class SearchModal extends Modal {
     const mod = /Mac|iPhone|iPad/.test(navigator.platform || "") ? "⌘" : "Ctrl+";
     [["search", T("Caută", "Search"), T("Caută în cataloage după titlu, autor sau un identificator (DOI, ISBN, link…)", "Search catalogs by title, author or an identifier (DOI, ISBN, link…)")],
      ...(S.zotero && S.ZoteroPane && !this.pdf ? [["zotero", "Zotero", T("Biblioteca ta din Zotero: colecțiile tale, cu PDF-urile și adnotările", "Your Zotero library: your collections, with their PDFs and annotations")]] : []),
-     ["bibtex", T("Lipește", "Paste"), T("Ai deja referința: o citare, BibTeX, RIS, un DOI sau un link. Una sau mai multe deodată.", "You already have the reference: a citation, BibTeX, RIS, a DOI or a link. One or several at once.")],
      ["manual", T("Introdu manual", "Enter manually"), T("Referința nu e în niciun catalog: completezi tu datele.", "The reference isn't in any catalog: you fill in the details.")]].forEach(([m, label, tip], i) => {
       const b = sw.createSpan({ cls: "ts-mode", text: label }); b.title = `${tip}  (${mod}${i + 1})`;
       this.modeBtns[m] = b; b.addEventListener("click", () => this.setMode(m));
       try { this.scope?.register(["Mod"], String(i + 1), e => { e.preventDefault?.(); this.setMode(m); return false; }); } catch (e) {}
     });
+    // „Lipește” nu mai e o filă: o referință (sau mai multe) lipită în câmpul de căutare ajunge singură aici
     this.panes = { search: this.contentEl.createDiv("ts-pane"), bibtex: this.contentEl.createDiv("ts-pane"), manual: this.contentEl.createDiv("ts-pane") };
     if (this.modeBtns.zotero) this.panes.zotero = this.contentEl.createDiv("ts-pane");
     const c = this.panes.search;
     const qb = c.createDiv("ts-q"); try { setIcon(qb.createSpan(), "search"); } catch (e) {}
     const clr = qb.createEl("button", { cls: "ts-clear" }); try { setIcon(clr, "x"); } catch (e) { clr.textContent = "✕"; }
     clr.title = T("Golește căutarea", "Clear the search"); clr.hide();
-    const inp = this.inp = qb.createEl("input", { type: "text", placeholder: T("Titlu, autor sau un identificator: DOI, ISBN, arXiv, link, PMID, PMCID…", "Title, author or an identifier: DOI, ISBN, arXiv, link, PMID, PMCID…") }); inp.value = this.q0;
+    const inp = this.inp = qb.createEl("input", { type: "text", placeholder: T("Titlu, autor, DOI, ISBN, link sau o citare întreagă…", "Title, author, DOI, ISBN, link or a full citation…") }); inp.value = this.q0;
     // un singur rând discret: tipul (file) în stânga; anii, ordinea și sursele în dreapta
     const fl = c.createDiv("ts-filters");
     const tabs = fl.createDiv("ts-tabs");
@@ -1858,7 +1858,8 @@ class SearchModal extends Modal {
   setMode(m) {
     this.mode = m;
     for (const [k, el] of Object.entries(this.panes)) el.toggle(!!(k === m));
-    for (const [k, b] of Object.entries(this.modeBtns)) b.toggleClass("on", k === m);
+    for (const [k, b] of Object.entries(this.modeBtns)) b.toggleClass("on", k === m || (m === "bibtex" && k === "search"));
+    if (m === "bibtex" && !this.panes.bibtex.querySelector(".ts-back")) { const a = createEl("a", { cls: "ts-back tx-pointer", text: this.src.T("← Înapoi la căutare", "← Back to search") }); a.addEventListener("click", () => this.setMode("search")); this.panes.bibtex.prepend(a); }
     if (m === "search") this.modalEl.toggleClass("is-loading", Object.values(this.status || {}).includes("busy"));
     const p = this.panes[m];
     if (m === "zotero" && !p.childElementCount) {
@@ -1994,8 +1995,25 @@ class SearchModal extends Modal {
     if (this.mode === "search") this.setFoot("search");
     if (q.length < 3) {
       const st = this.list.createDiv("ts-start");
-      // ce scrii în câmp e explicat de câmp; aici, un rând: ce se întâmplă când lipești o referință întreagă
-      st.createDiv({ cls: "ts-start-alt", text: T("Poți lipi și o citare întreagă, un BibTeX sau un DOI.", "You can also paste a full citation, BibTeX or a DOI.") });
+      // cum începi: exemple pe care le apeși (umplu câmpul și caută), conceptele din hărțile tale, apoi ce urmează după ce alegi
+      const tryQ = v => { this.inp.value = v; this.inp.dispatchEvent(new window.Event("input")); this.run(); this.inp.focus(); };
+      const chips = (label, list) => { if (!list.length) return; const r = st.createDiv("ts-start-row"); r.createSpan({ cls: "ts-start-lbl", text: label });
+        for (const [text, q, tip] of list) { const c = r.createEl("button", { cls: "ts-chip", text }); if (tip) c.title = tip; c.addEventListener("click", () => tryQ(q)); } };
+      chips(T("Încearcă:", "Try:"), [["Hannah Arendt", "Hannah Arendt", T("un autor", "an author")], ["The Human Condition", "The Human Condition", T("un titlu", "a title")],
+        ["DOI 10.1093/mind/LIX.236.433", "10.1093/mind/LIX.236.433", T("un DOI: Turing, „Computing Machinery and Intelligence”", "a DOI: Turing, “Computing Machinery and Intelligence”")], ["ISBN 9780226025988", "9780226025988", T("un ISBN", "an ISBN")]]);
+      if (this._concepts === undefined) { try {
+        const cs = this.app.vault.getMarkdownFiles().filter(f => /\/Concepts\//.test("/" + f.path) && this.app.metadataCache.getFileCache(f)?.frontmatter?.discipline).map(f => f.basename);
+        for (let i = cs.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [cs[i], cs[j]] = [cs[j], cs[i]]; }
+        this._concepts = cs.slice(0, 4); } catch (e) { this._concepts = []; } }
+      chips(T("Din disciplinele tale:", "From your disciplines:"), this._concepts.map(c => [c, c, T("un concept din harta ta: caută ce s-a scris despre el", "a concept from your map: find what has been written about it")]));
+      st.createDiv({ cls: "ts-start-alt", text: T("Poți lipi aici și o citare întreagă, un BibTeX sau mai multe referințe deodată: Texere le recunoaște.", "You can also paste a full citation, BibTeX or several references at once here: Texere recognises them.") });
+      if ((this.lib?.keys?.size || 0) < 5) {   // la început: ce se întâmplă după ce alegi un rezultat
+        const nx = st.createDiv("ts-start-next"); nx.createDiv({ cls: "ts-start-lbl", text: T("Ce urmează:", "What happens next:") });
+        const ol = nx.createEl("ol");
+        for (const li of [T("Alegi rezultatul potrivit, iar Texere creează nota de lectură, cu citarea gata.", "You pick the right result, and Texere creates the reading note, with the citation ready."),
+          T("Dacă PDF-ul e gratuit, îl aduce și îl atașează notei.", "If the PDF is free, it fetches it and attaches it to the note."),
+          T("Evidențiezi în PDF, iar pasajele ajung în notă. Sub fiecare scrii ce crezi tu.", "You highlight in the PDF, and the passages go into the note. Under each one you write what you think.")]) ol.createEl("li", { text: li });
+      }
       // PDF-urile din vault care n-au încă o sursă (numărate o dată pe fereastră)
       if (this._unc === undefined) { try { this._unc = S.uncatalogedFiles().length; } catch (e) { this._unc = 0; } }
       if (this._unc) { const a = st.createEl("a", { cls: "ts-start-unc", href: "#", text: T(`PDF-uri fără referință (${this._unc})`, `PDFs without a reference (${this._unc})`) }); a.addEventListener("click", e => { e.preventDefault(); this.close(); S.uncataloged(); }); }

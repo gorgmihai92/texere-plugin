@@ -755,6 +755,12 @@ section.cover .cv-bottom { font-size: ${sz + 1}pt; line-height: 1.5; }
     try { if (typeof this.app.openWithDefaultApp === "function") return this.app.openWithDefaultApp(path); } catch (e) {}
     try { const { shell } = node("electron") || {}; shell.openPath(this.app.vault.adapter.getFullPath(path)); } catch (e) { const f = this.app.vault.getAbstractFileByPath(path); if (f instanceof TFile) this.app.workspace.getLeaf("tab").openFile(f); }
   }
+  showFile(path) {
+    try { const full = isAbsDir(path) ? path : this.app.vault.adapter.getFullPath(path); node("electron").shell.showItemInFolder(full); }
+    catch (e) { const f = this.app.vault.getAbstractFileByPath(path); if (f) { try { this.app.internalPlugins?.getPluginById?.("file-explorer")?.instance?.revealInFolder?.(f); } catch (e2) {} } }
+  }
+  // folderul exportului, cu calea întreagă (pentru fereastra de salvare a tipăririi)
+  exportDirFull() { const c = this.conf(), f = String(c.folder || DEFAULTS.folder).replace(/[\\/]+$/, ""); if (isAbsDir(f)) return homeDir(f); try { return this.app.vault.adapter.getFullPath(f); } catch (e) { return f; } }
   open(file) { if (!(file instanceof TFile) || file.extension !== "md") { new Notice(this.T("Deschide nota pe care vrei s-o exporți.", "Open the note you want to export.")); return; } new ExportModal(this, file).open(); }
   pick() { new ExportPicker(this).open(); }
   // lista notelor și apoi exportul, desenate într-o pagină (tab-ul nou) în loc de ferestre
@@ -970,14 +976,19 @@ class ExportModal extends Modal {
     const T = (a, b) => this.T(a, b), X = this.X; this.go.disabled = true; const old = this.go.getText(); this.go.setText(T("Se exportă…", "Exporting…"));
     try {
       const path = await X.export(this.file, this.format, { built: this.built || undefined, style: this.style, preset: this.preset });
-      const frag = document.createDocumentFragment(); frag.append(T("Exportat: ", "Exported: ") + path.split(/[\\/]/).pop() + (isAbsDir(path) ? T(" (în afara seifului)", " (outside the vault)") : "") + " · ");
-      const a = document.createElement("a"); a.textContent = T("Deschide", "Open"); a.href = "#"; frag.append(a);
-      const n = new Notice(frag, 10000); a.addEventListener("click", e => { e.preventDefault(); n.hide(); X.openFile(path); });
+      // unde a ajuns, ca să nu-l cauți: numele, folderul și „Arată în folder”
+      const parts = path.split(/[\\/]/), name = parts.pop(), folder = parts.join(isAbsDir(path) ? (path.includes("\\") ? "\\" : "/") : "/");
+      const frag = document.createDocumentFragment(); frag.append(T(`Exportat: ${name}\nîn ${folder}${isAbsDir(path) ? " (în afara seifului)" : ""}`, `Exported: ${name}\nin ${folder}${isAbsDir(path) ? " (outside the vault)" : ""}`), document.createElement("br"));
+      const a = document.createElement("a"); a.textContent = T("Deschide", "Open"); a.href = "#"; frag.append(a, " · ");
+      const sh = document.createElement("a"); sh.textContent = T("Arată în folder", "Show in folder"); sh.href = "#"; frag.append(sh);
+      const n = new Notice(frag, 12000); a.addEventListener("click", e => { e.preventDefault(); n.hide(); X.openFile(path); });
+      sh.addEventListener("click", e => { e.preventDefault(); n.hide(); X.showFile(path); });
       this.close();
     } catch (e) {
       if (e.cancelled) return;
       console.error("Texere Export", e);
-      if (e.noPrint && this.frame?.contentWindow) { new Notice(T("Obsidian nu poate salva PDF-ul direct aici: în fereastra de tipărire alege „Salvează ca PDF”.", "Obsidian can't save the PDF directly here: in the print window choose “Save as PDF”."), 10000); this.frame.contentWindow.postMessage({ texere: "print" }, "*"); }
+      if (e.noPrint && this.frame?.contentWindow) { const dir = X.exportDirFull(); try { navigator.clipboard.writeText(dir); } catch (e2) {}
+        new Notice(T(`Obsidian nu poate salva PDF-ul direct aici. În fereastra de tipărire alege „Salvează ca PDF” și salvează-l în folderul exportului:\n${dir}\n(calea e copiată, o poți lipi în fereastra de salvare)`, `Obsidian can't save the PDF directly here. In the print window choose “Save as PDF” and save it in the export folder:\n${dir}\n(the path is copied, you can paste it in the save window)`), 20000); this.frame.contentWindow.postMessage({ texere: "print" }, "*"); }
       else new Notice(T("Exportul nu a mers: ", "The export didn't work: ") + e.message, 10000);
     } finally { this.go.disabled = false; this.go.setText(old); }
   }

@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.15"
-date: "Versiunea 0.5.15 · 4 decembrie 2026"
+version: "0.5.16"
+date: "Versiunea 0.5.16 · 9 decembrie 2026"
 ---
 
 ## 1. Început
@@ -55,7 +55,7 @@ Obsidian lucrează cu fișiere text de pe calculatorul tău, fără cont și fă
 | **Alt + U** | într-un PDF: subliniezi în loc să evidențiezi, și înapoi |
 | **H** | într-un PDF: pointerul, ca să selectezi text fără să-l copiezi în notă |
 | **Ctrl/Cmd + Shift + D** | rămân la vedere doar notele deschise, iar a doua oară revine totul |
-| **Ctrl/Cmd + 1** … **4** | în fereastra în care adaugi o referință: Caută, Zotero, Lipește și Introdu manual |
+| **Ctrl/Cmd + 1** … **3** | în fereastra în care adaugi o referință: Caută, Zotero și Introdu manual |
 | **Ctrl/Cmd + Enter** | în Distilează salvează ce ai scris, iar în Tăieturi pune pasajul înapoi în notă |
 | **Ctrl + Cmd + ← →** pe Mac, **Ctrl + Alt + Shift + ← →** pe Windows | în modul Editare: treci prin variante |
 | **Ctrl + Cmd + ↑ ↓** pe Mac, **Ctrl + Alt + Shift + ↑ ↓** pe Windows | în modul Editare: următorul loc cu variante |
@@ -266,6 +266,11 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.16** · 9 decembrie 2026
+- **Adaugă o referință te ghidează.** Înainte să scrii, vezi exemple pe care le apeși, concepte din hărțile tale și ce urmează după ce alegi un rezultat.
+- **Fără fila Lipește.** Lipești direct în câmpul de căutare o citare, un BibTeX sau mai multe referințe deodată.
+- **Exportul îți spune unde a ajuns fișierul**, cu **Deschide** și **Arată în folder**.
 
 **0.5.15** · 4 decembrie 2026
 - **Statistica scrisului, corectată.** Numărul mare și calendarul anului arată doar ce scrii tu. Lipitul, pasajele din evidențieri și ce generează AI-ul sau alte unelte apar separat. Perioadele sunt 1Z, 1S, 1L, 3L, 6L, 1A și Tot.

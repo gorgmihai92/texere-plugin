@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.15"
-date: "Version 0.5.15 · 4 December 2026"
+version: "0.5.16"
+date: "Version 0.5.16 · 9 December 2026"
 ---
 
 ## 1. Start
@@ -55,7 +55,7 @@ Obsidian works with text files on your computer, with no account and no cloud. E
 | **Alt + U** | in a PDF: underline instead of highlight, and back |
 | **H** | in a PDF: the pointer, to select text without copying it into the note |
 | **Ctrl/Cmd + Shift + D** | only your open notes stay in view, and the second time everything comes back |
-| **Ctrl/Cmd + 1** … **4** | in the window for adding a reference: Search, Zotero, Paste and Enter manually |
+| **Ctrl/Cmd + 1** … **3** | in the window for adding a reference: Search, Zotero and Enter manually |
 | **Ctrl/Cmd + Enter** | in Distil, saves what you wrote, and in Cuts, puts the passage back in the note |
 | **Ctrl + Cmd + ← →** on a Mac, **Ctrl + Alt + Shift + ← →** on Windows | in Edit mode: goes through the versions |
 | **Ctrl + Cmd + ↑ ↓** on a Mac, **Ctrl + Alt + Shift + ↑ ↓** on Windows | in Edit mode: the next place with versions |
@@ -266,6 +266,11 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.16** · 9 December 2026
+- **Add a reference guides you.** Before you type, you see examples you can click, concepts from your maps and what happens after you pick a result.
+- **No more Paste tab.** Paste a citation, BibTeX or several references at once straight into the search field.
+- **Export tells you where the file went**, with **Open** and **Show in folder**.
 
 **0.5.15** · 4 December 2026
 - **Writing statistics, corrected.** The big number and the year calendar show only what you type. Pasting, passages from highlights and what AI or other tools generate are shown separately. The periods are 1D, 1W, 1M, 3M, 6M, 1Y and All.
