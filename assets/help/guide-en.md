@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.21"
-date: "Version 0.5.21 · 9 December 2026"
+version: "0.5.22"
+date: "Version 0.5.22 · 9 December 2026"
 ---
 
 ## 1. Start
@@ -266,6 +266,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.22** · 9 December 2026
+- On the map, elements show only their name.
 
 **0.5.21** · 9 December 2026
 - **Anything on one map:** any number of concepts, authors, theories or disciplines, with the passages about any of them, where at least two meet, or about all of them. Each such map keeps its own tab.

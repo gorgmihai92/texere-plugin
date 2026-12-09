@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.22 (9 December 2026)
+
+- The elements on a debate map show only their name; their kind (author, concept…) appears on hover.
+
 ## 0.5.21 (9 December 2026)
 
 - **A map of anything, together.** The debate map takes any number of elements of any kind: concepts, authors, theories, movements, disciplines (“On this map:”, each with its kind; **+ Add** picks from all of them, with their kind). Modes: **Any**, **At least two** (from three elements up: passages where at least two meet) and **All**. “Nearby maps” is now “Often alongside”. A map with several elements keeps its own tab: opening another map doesn't replace it.

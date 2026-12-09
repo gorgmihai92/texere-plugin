@@ -670,7 +670,7 @@ class MapView extends ItemView {
     const redraw = () => { this.reset(); this.render(); try { this.leaf.updateHeader?.(); } catch (e) {} };
     // ce e pe hartă: concepte, autori, teorii, discipline, oricâte; le scoți cu ×, adaugi cu „+ Adaugă”
     const cr = head.createDiv("txr-chips"); cr.createSpan({ cls: "txr-chips-l", text: T("Pe hartă:", "On this map:") });
-    for (const c of cs) { const x = cr.createSpan({ cls: "txr-chip is-on" }); x.createSpan({ cls: "txr-lk", text: P.termOf(c) }); const k = kindOf(P, c); if (k) x.createEl("i", { text: k });
+    for (const c of cs) { const x = cr.createSpan({ cls: "txr-chip is-on" }); x.createSpan({ cls: "txr-lk", text: P.termOf(c) }); const k = kindOf(P, c); if (k) x.title = k;   // doar numele; felul, la trecerea mouse-ului
       if (cs.length > 1) { const rm = x.createSpan({ cls: "txr-chip-x", text: "×" }); rm.title = T("Scoate-l de pe hartă", "Remove it from the map"); rm.addEventListener("click", () => { this.concepts = cs.filter(y => y !== c); if (this.mode === "two" && this.concepts.length < 3) this.mode = "all"; redraw(); }); } }
     const add = cr.createSpan({ cls: "txr-chip is-click txr-chip-add", text: T("+ Adaugă", "+ Add") }); add.title = T("Pune pe aceeași hartă un concept, un autor, o teorie sau o disciplină", "Put a concept, an author, a theory or a discipline on the same map");
     add.addEventListener("click", () => new ConceptPicker(P, p => { if (!this.concepts.includes(p)) { this.concepts = [...this.concepts, p]; redraw(); } }, cs).open());

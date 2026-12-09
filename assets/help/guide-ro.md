@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.21"
-date: "Versiunea 0.5.21 · 9 decembrie 2026"
+version: "0.5.22"
+date: "Versiunea 0.5.22 · 9 decembrie 2026"
 ---
 
 ## 1. Început
@@ -266,6 +266,9 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.22** · 9 decembrie 2026
+- Pe hartă, elementele arată doar numele.
 
 **0.5.21** · 9 decembrie 2026
 - **Pe aceeași hartă, orice:** concepte, autori, teorii, discipline, oricâte, cu pasajele despre oricare, unde se întâlnesc cel puțin două sau despre toate. Fiecare astfel de hartă rămâne în fila ei.
