@@ -2,6 +2,12 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.20 (9 December 2026)
+
+- **From the map straight into writing.** “Start a note from these” opens the draft in Edit mode, and Edit mode now opens the Writing companion beside the note (the cursor stays in the note). For the paragraph you're in, the companion adds the map of its concepts, one click each, and “together” when there are several.
+- **✎ on drafts**: on a note with `status: draft` or `type: essay`, the Edit mode button shows with its label, in the accent colour.
+- **Insights, tidier.** No more tags next to ideas (the facts line stays). The Links tab is gone: tidying links lives on the home page and in the concept panel; Hidden patterns and Worth rereading move to the Ideas tab. An unlinked pair has a visible **On one map** button, which opens both concepts with **Together**. Worth rereading says what it will show when it's still empty. `openMapMany(paths, mode)`.
+
 ## 0.5.19 (9 December 2026)
 
 - **Tags that say what's left to do**, instead of “ready to write”: *not written yet* (none of your notes talks about it, with at least 2 sources), *N open questions* (#question passages from sources you haven't cited), *N without your notes* (at least 3 passages with nothing of yours under them), *one source*. At most two per concept (`research.js → ideaTags`).

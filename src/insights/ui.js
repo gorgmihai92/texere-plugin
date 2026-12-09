@@ -63,7 +63,6 @@ const UiMixin = {
     for (const x of ideas) {
       const r = box.createDiv("txh-ins-row txh-idea"); r.title = T("Harta dezbaterii", "Debate map");
       r.createEl("b", { text: x.name }); r.createSpan({ cls: "txh-idea-m", text: this.ideaMeta(x) });
-      for (const g of this.ideaTags(x)) r.createSpan({ cls: "txi-itag is-" + g.k, text: g.t }).title = g.tip;
       r.addEventListener("click", () => this.openMap(x.path));
     }
     if (!ideas.length) { const r = box.createDiv("txh-ins-row txh-idea is-empty"); r.createSpan({ text: T("Când evidențiezi pasaje despre un concept, aici apare harta lui: ce spun toate lecturile tale despre el.", "When you highlight passages about a concept, its map shows up here: what all your readings say about it.") }); }
@@ -213,16 +212,16 @@ class InsightsView extends ItemView {
     // patru file în loc de o pagină lungă: Azi · Scrisul · Linkuri · Proiecte
     // câte o întrebare pe tab: cât și cum scrii · ce citești · ce se leagă · unde ești cu proiectele
     // întâi ideile (ce știi despre fiecare concept, cu harta lui), apoi lectura, proiectele, ritmul scrisului și ordinea linkurilor
-    const TABS = [["ideas", T("Idei", "Ideas")], ["reading", T("Lectura", "Reading")], ["projects", T("Proiecte", "Projects")], ["writing", T("Scrisul", "Writing")], ["links", T("Linkuri", "Links")]];
+    // (curățenia linkurilor e pe pagina de pornire și în panoul conceptului: întreținere, nu idei)
+    const TABS = [["ideas", T("Idei", "Ideas")], ["reading", T("Lectura", "Reading")], ["projects", T("Proiecte", "Projects")], ["writing", T("Scrisul", "Writing")]];
     if (this.tab === "today") this.tab = "ideas";
     if (!TABS.some(([id]) => id === this.tab)) this.tab = "ideas";
     const nav = w.createDiv("txi-pnav");
     for (const [id, l] of TABS) { const b = nav.createEl("button", { cls: "txi-pnav-b" + (this.tab === id ? " on" : ""), text: l }); b.addEventListener("click", () => { if (this.tab === id) return; this.tab = id; c.scrollTop = 0; this.render(); }); }
     const parts = {
-      ideas: [() => this.ideasSec(w)],
+      ideas: [() => this.ideasSec(w), () => this.patterns(w), () => this.forgotten(w)],
       writing: [() => this.writing(w), () => this.whileWriting(w), () => P.voiceSection?.(this, w), () => this.behaviour(w)],   // „De făcut” e pe Acasă (tab-ul nou), nu și aici
       reading: [() => this.concepts(w), () => this.sources(w), () => this.topics(w)],
-      links: [() => this.links(w), () => this.patterns(w), () => this.forgotten(w)],
       projects: [() => this.projectsSec(w)],
     }[this.tab];
     for (const f of parts) { try { await f(); } catch (e) { console.error(e); } }
@@ -287,14 +286,13 @@ class InsightsView extends ItemView {
   ideasSec(w) {
     const P = this.P, T = (a, b) => P.T(a, b), list = P.ideas?.(30) || [];
     const s = this.sec(w, T("Ideile tale", "Your ideas"), T("Ce ai adunat despre fiecare concept, din toate lecturile. Un clic: harta dezbaterii lui.", "What you gathered on each concept, across all your readings. One click: its debate map."),
-      T("Ordinea: câte pasaje, din câte surse, câte dezacorduri și întrebări, câte notițe de-ale tale. Etichetele spun ce mai e de făcut: nescrisă încă, întrebări deschise, pasaje fără notițele tale, o singură sursă.", "Order: how many passages, from how many sources, how many disagreements and questions, how many notes of yours. The tags say what's left to do: not written yet, open questions, passages without your notes, one source."),
+      T("Ordinea: câte pasaje, din câte surse, câte dezacorduri și întrebări, câte notițe de-ale tale.", "Order: how many passages, from how many sources, how many disagreements and questions, how many notes of yours."),
       [P.debateMap ? { cta: true, text: T("Harta dezbaterii…", "Debate map…"), title: T("Alege un concept sau mai multe", "Pick one or more concepts"), onClick: () => P.debateMap() } : null]);
     const c = s.createDiv("txi-card txi-ideas");
     if (!list.length) { el(c, "p", "txi-empty", T("Ideile apar aici când evidențiezi în PDF pasaje despre un concept: pasaje care îl numesc (sau un alias al lui) ori stau sub un titlu despre el. Fiecare devine o hartă.", "Ideas show up here once you highlight passages about a concept in a PDF: passages that name it (or one of its aliases) or sit under a heading about it. Each becomes a map.")); return; }
     const l = c.createDiv("txi-list");
     for (const x of list) {
       const r = this.row(l, x.name, P.ideaMeta(x), () => P.openMap(x.path));
-      for (const g of P.ideaTags(x)) { const b = createSpan({ cls: "txi-itag is-" + g.k, text: g.t }); b.title = g.tip; r.querySelector(".txi-name")?.appendChild(b); }
       if (x.own) r.title = T(`Apare deja în ${x.own} ${x.own === 1 ? "notă" : "note"} de-ale tale`, `Already in ${x.own} of your notes`);
     }
   }
@@ -369,6 +367,8 @@ class InsightsView extends ItemView {
     if (!pairs.length) el(c1, "p", "txi-empty", T("Apar când ai mai multe note și adnotări cu aceleași concepte.", "These appear once you have more notes and annotations sharing concepts."));
     for (const p of pairs) {
       const r = this.row(l1, `${p.an} + ${p.bn}`, T(`${p.count} parag. · ${p.notes.length} note`, `${p.count} para. · ${p.notes.length} notes`), e => { const m = new Menu(); m.addItem(i => i.setTitle(T("Scrie o notă care le leagă", "Write a note that connects them")).setIcon("file-plus").onClick(() => P.connectPair(p))); for (const n of p.notes.slice(0, 8)) m.addItem(i => i.setTitle(P.nameOf(n)).setIcon("file").onClick(() => P.openPath(n, true))); m.addSeparator(); m.addItem(i => i.setTitle(T("Nu sunt legate", "Not related")).setIcon("x").onClick(async () => { P.settings.ignoredPairs = [...new Set([...(P.settings.ignoredPairs || []), [p.a, p.b].sort().join("\u0000")])]; await P.saveSettings(); this.render(); })); m.showAtMouseEvent(e); });
+      // la vedere: amândouă pe aceeași hartă (doar pasajele despre ele împreună); meniul (clic pe rând) rămâne pentru nota care le leagă
+      if (P.openMapMany) { const b = r.createEl("button", { cls: "txi-row-btn", text: T("Pe aceeași hartă", "On one map") }); b.title = T("Pasajele care țin de amândouă", "The passages about both"); b.addEventListener("click", e => { e.stopPropagation(); P.openMapMany([p.a, p.b], "all"); }); }
     }
     if (!br.length) return;   // punțile: doar când există
     const c2 = this.card(g, T("Punți", "Bridges")), l2 = c2.createDiv("txi-list");
@@ -376,8 +376,8 @@ class InsightsView extends ItemView {
   }
   forgotten(w) {
     const P = this.P, T = (a, b) => P.T(a, b), rs = P.resurface(5);
-    if (!rs.length) return;   // apar după câteva zile de scris
     const s = this.sec(w, T("De recitit", "Worth rereading"), T("Note uitate care au concepte comune cu scrisul tău recent.", "Forgotten notes that share concepts with your recent writing."), T("Note neatinse de peste două luni, cu concepte comune cu scrisul tău recent.", "Notes untouched for over two months, sharing concepts with your recent writing."));
+    if (!rs.length) { el(s.createDiv("txi-card"), "p", "txi-empty", T("Aici apar notele neatinse de peste două luni care au concepte comune cu ce scrii acum. Apar după câteva săptămâni de scris.", "Notes untouched for over two months that share concepts with what you write now show up here, after a few weeks of writing.")); return; }
     const l = s.createDiv("txi-card").createDiv("txi-list");
     for (const r of rs) this.row(l, r.name, T(`${r.months} luni · ${r.shared.join(", ")}`, `${r.months} mo · ${r.shared.join(", ")}`), () => P.openPath(r.path));
   }

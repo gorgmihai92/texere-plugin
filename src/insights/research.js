@@ -405,6 +405,12 @@ const ResearchMixin = {
     if (f && this.isTarget(f.path)) return this.openMap(f.path);
     new ConceptPicker(this, p => this.openMap(p)).open();
   },
+  // mai multe concepte pe aceeași hartă; mode: "any" (oricare) sau "all" (împreună)
+  async openMapMany(paths, mode = "any") {
+    const ex = this.app.workspace.getLeavesOfType(MAP_VIEW)[0], leaf = ex || this.app.workspace.getLeaf("tab");
+    await leaf.setViewState({ type: MAP_VIEW, active: true, state: { concepts: paths, mode } });
+    this.app.workspace.revealLeaf(leaf); return leaf;
+  },
   async openMap(path) {
     const ex = this.app.workspace.getLeavesOfType(MAP_VIEW)[0], leaf = ex || this.app.workspace.getLeaf("tab");
     await leaf.setViewState({ type: MAP_VIEW, active: true, state: { concept: path } });
@@ -443,7 +449,6 @@ const ResearchMixin = {
     return items;
   },
   // ideile tale: conceptele cu cel mai mult material din lectură (pasaje, surse, poziții, notițele tale), pentru Acasă și fila Idei.
-  // (etichetele: ideaTags, din faptele fiecărei idei)
   ideas(n = 12) {
     const at = this.scanCache?.at || 0; if (this._ideas?.at === at && this._ideas.n >= n) return this._ideas.list.slice(0, n);
     const out = [];
@@ -460,15 +465,6 @@ const ResearchMixin = {
     out.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
     this._ideas = { at, n: Math.max(n, 50), list: out.slice(0, Math.max(n, 50)) };
     return out.slice(0, n);
-  },
-  // etichetele unei idei: ce e de făcut, din faptele ei (cel mult două): nescrisă încă, întrebări deschise, pasaje fără notițele tale, o singură sursă
-  ideaTags(x) {
-    const T = (a, b) => this.T(a, b), out = [];
-    if (!x.own && x.src >= 2) out.push({ k: "unwritten", t: T("nescrisă încă", "not written yet"), tip: T("Nicio notă de-a ta nu vorbește încă despre ea", "None of your notes talks about it yet") });
-    if (x.openQ) out.push({ k: "questions", t: T(`${x.openQ} ${x.openQ === 1 ? "întrebare deschisă" : "întrebări deschise"}`, `${x.openQ} open ${x.openQ === 1 ? "question" : "questions"}`), tip: T("Pasaje #question din surse pe care nu le-ai citat încă", "#question passages from sources you haven't cited yet") });
-    const bare = x.n - x.notes; if (bare >= 3) out.push({ k: "bare", t: T(`${bare} fără notițele tale`, `${bare} without your notes`), tip: T("Pasaje sub care n-ai scris încă nimic", "Passages you haven't written anything under yet") });
-    if (x.src === 1) out.push({ k: "one", t: T("o singură sursă", "one source"), tip: T("Tot ce ai despre ea vine dintr-o singură referință", "All you have on it comes from one reference") });
-    return out.slice(0, 2);
   },
   // un rând despre o idee: „14 pasaje din 5 surse · 3 dezacorduri · 2 întrebări”
   ideaMeta(x) {
@@ -501,6 +497,8 @@ const ResearchMixin = {
     }
     const f = await this.app.vault.create(path, lines.join("\n"));
     await this.app.workspace.getLeaf("tab").openFile(f);
+    // ciorna se lucrează: modul Editare pornit și Însoțitorul alături (pentru fiecare paragraf, pasajele din hartă și citările lor)
+    try { this.core?.edit?.toggle?.(f.path, true); } catch (e) {}   // (Editarea deschide și Însoțitorul)
     return f;
   },
   // lucrările citate de mai multe surse din hartă (din datele de citare OpenAlex ale articolelor cu DOI) și care nu sunt în vault
@@ -830,6 +828,10 @@ class CompanionView extends ItemView {
     const p = this.data?.paras?.[this.sel]; const h = el.createDiv("txr-sec-h"); h.createEl("b", { text: p ? T(`Pentru ¶${this.sel + 1}, din seiful tău`, `For ¶${this.sel + 1}, from your vault`) : T("Din seiful tău", "From your vault") });
     if (!p) return;
     const tok = (this._tok = (this._tok || 0) + 1), r = await P.forParagraph(p, v.file.path); if (tok !== this._tok) return;
+    // harta conceptelor din paragraf: tot ce ai citit despre ele, la un clic
+    const pcs = (p.concepts || []).filter(c => P.conceptEntry(c).hls.length).slice(0, 3);
+    if (pcs.length) { const mr = el.createDiv("txr-chips"); mr.createSpan({ cls: "txr-chips-l", text: T("Harta:", "Map:") }); for (const c of pcs) { const x = mr.createSpan({ cls: "txr-chip is-click" }); x.createSpan({ cls: "txr-lk", text: P.termOf(c) }); x.addEventListener("click", () => P.openMap(c)); }
+      if (pcs.length > 1) { const x = mr.createSpan({ cls: "txr-chip is-click", text: T("împreună", "together") }); x.addEventListener("click", () => P.openMapMany(pcs, "all")); } }
     let any = false;
     for (const d of r.defs) {
       any = true; const s = el.createDiv("txr-sug"), t = s.createDiv("txr-sug-t"); t.createSpan({ cls: "txr-lk", text: d.term }); t.createSpan({ cls: "txr-tag is-definition", text: T("nota-concept", "concept note") });

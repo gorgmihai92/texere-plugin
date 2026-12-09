@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.19"
-date: "Version 0.5.19 · 9 December 2026"
+version: "0.5.20"
+date: "Version 0.5.20 · 9 December 2026"
 ---
 
 ## 1. Start
@@ -217,9 +217,9 @@ Insights reads the notes in your vault and shows you how your ideas link togethe
 For research, the most useful part is the **Debate map**. You choose a concept, for example *Happiness*, and see on a single page every passage you highlighted about it, across all your readings. Each passage has its citation, page and your note, and the passages are grouped by the author or chapter they come from.
 
 How it works:
-1. Open the map from **Your ideas**, on the home page or in Insights' first tab, from the top line of the concept's note, or with a right-click on a link to the concept. Next to a concept, tags say what's left to do: **not written yet**, **open questions**, **without your notes** or **one source**. From (+) on the home page, **Start a debate** takes you to your ideas.
+1. Open the map from **Your ideas**, on the home page or in Insights' first tab, from the top line of the concept's note, or with a right-click on a link to the concept. From (+) on the home page, **Start a debate** takes you to your ideas.
 2. Filter by tags (#disagree, #claim…) and by sources, and with **+ Concept** put several concepts on the same map. **Together** shows only the passages about all of them.
-3. Click **Start a note from these…**, and Texere creates the draft of a new text with the passages you chose, grouped by kind, with the citations already in place and a line for your answer under each one.
+3. Click **Start a note from these…**, and Texere creates the draft of a new text with the passages you chose, grouped by kind, with the citations already in place and a line for your answer under each one. The draft opens in **Edit mode**, with the **Writing companion** beside it, showing for each paragraph the passages from your reading and the map of its concepts.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/debate-map.mp4" title="Filtering the debate map and starting a note from the passages" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
 Besides the debate map, Insights helps you in three more ways:
@@ -266,6 +266,10 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.20** · 9 December 2026
+- **From the map straight into writing.** A note started from the map opens in Edit mode, with the Writing companion beside it, and for each paragraph you see the map of its concepts.
+- **A simpler Insights:** no tags next to ideas, no Links tab (tidying links is on the home page), and pairs of concepts open on one map with a click.
 
 **0.5.19** · 9 December 2026
 - **Tags that say what's left to do** next to each idea: not written yet, open questions, passages without your notes, one source.

@@ -168,9 +168,9 @@ Insights reads the notes in your vault and shows you how your ideas link togethe
 For research, the most useful part is the **Debate map**. You choose a concept, for example *Happiness*, and see on a single page every passage you highlighted about it, across all your readings. Each passage has its citation, page and your note, and the passages are grouped by the author or chapter they come from.
 
 How it works:
-1. Open the map from **Your ideas**, on the home page or in Insights' first tab, from the top line of the concept's note, or with a right-click on a link to the concept. Next to a concept, tags say what's left to do: **not written yet**, **open questions**, **without your notes** or **one source**. From (+) on the home page, **Start a debate** takes you to your ideas.
+1. Open the map from **Your ideas**, on the home page or in Insights' first tab, from the top line of the concept's note, or with a right-click on a link to the concept. From (+) on the home page, **Start a debate** takes you to your ideas.
 2. Filter by tags (#disagree, #claim…) and by sources, and with **+ Concept** put several concepts on the same map. **Together** shows only the passages about all of them.
-3. Click **Start a note from these…**, and Texere creates the draft of a new text with the passages you chose, grouped by kind, with the citations already in place and a line for your answer under each one.
+3. Click **Start a note from these…**, and Texere creates the draft of a new text with the passages you chose, grouped by kind, with the citations already in place and a line for your answer under each one. The draft opens in **Edit mode**, with the **Writing companion** beside it, showing for each paragraph the passages from your reading and the map of its concepts.
 
 ![Filtering the debate map and starting a note from the passages](docs/clips/debate-map.gif)
 Besides the debate map, Insights helps you in three more ways:

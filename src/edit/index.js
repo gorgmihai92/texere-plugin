@@ -85,7 +85,9 @@ function install(P) {
       if (want) on.add(path); else on.delete(path);
       for (const view of mdViews()) if (view.file.path === path) { try { cmOf(view)?.dispatch({ effects: X.effects.setOn.of(want) }); } catch (e) {} }
       // Deoparte nu se deschide singur: îl deschizi din bară (butonul Deoparte); dacă e deschis, trece pe nota asta
-      if (want) { lastMd = path; const v = mdViews().find(x => x.file.path === path); v?.editor?.focus?.(); O.follow(); }
+      if (want) { lastMd = path; const v = mdViews().find(x => x.file.path === path); v?.editor?.focus?.(); O.follow();
+        // Editarea vine cu Însoțitorul scrisului alături (rolul paragrafelor, ce lipsește, pasajele din lecturi); cursorul rămâne în notă
+        setTimeout(async () => { try { const I = P.mod?.("insights"); if (I?.openCompanion && !P.app.workspace.getLeavesOfType("texere-companion").length) { await I.openCompanion(); const vv = mdViews().find(x => x.file.path === path); if (vv?.leaf) { P.app.workspace.setActiveLeaf(vv.leaf, { focus: true }); vv.editor?.focus?.(); } } } catch (e) {} }, 60); }
       else { O.hideIfOurs(); O.follow(); }
       paintActions(); status(P).refresh();
     },
@@ -118,6 +120,9 @@ function install(P) {
     for (const v of mdViews()) {
       if (!v._txEditAct && typeof v.addAction === "function") { const p = () => v.file?.path; v._txEditAct = v.addAction("pencil", T("Modul Editare", "Edit mode"), () => E.toggle(p())); v._txEditAct?.addClass?.("tx-edit-act"); acts.add(v._txEditAct); }
       const on_ = on.has(v.file.path); v._txEditAct?.toggleClass?.("is-active", on_);
+      // pe o ciornă (status: draft, type: essay sau draft) ✎ se vede cu eticheta lui: acolo e locul Editării
+      let draft = false; try { const fm = P.app.metadataCache.getFileCache(v.file)?.frontmatter; draft = !!fm && (/^draft$/i.test(String(fm.status || "")) || /^(essay|draft)$/i.test(String(fm.type || ""))); } catch (e) {}
+      v._txEditAct?.toggleClass?.("is-draft", draft && !on_); if (v._txEditAct) v._txEditAct.dataset.label = T("Editare", "Edit");
       v._txEditAct?.setAttr?.("aria-label", on_ ? T("Ieși din modul Editare", "Leave edit mode") : T("Modul Editare", "Edit mode"));
     }
   };
