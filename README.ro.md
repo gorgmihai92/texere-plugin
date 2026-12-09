@@ -169,7 +169,7 @@ Pentru cercetare, partea cea mai utilă este **Harta dezbaterii**. Alegi un conc
 
 Cum funcționează:
 1. Deschizi harta din **Ideile tale**, pe pagina de pornire sau în prima filă din Insights, din rândul de sus al notei conceptului sau cu clic dreapta pe un link spre concept. Din (+) pe pagina de pornire, **Începe o dezbatere** te duce la ideile tale.
-2. Filtrezi după etichete (#disagree, #claim…) și după surse, iar cu **+ Concept** pui mai multe concepte pe aceeași hartă. **Împreună** arată doar pasajele care țin de toate.
+2. Filtrezi după etichete (#disagree, #claim…) și după surse, iar cu **+ Adaugă** pui pe aceeași hartă oricâte concepte, autori, teorii sau discipline. Alegi apoi ce pasaje vezi: despre **Oricare** dintre ele, unde se întâlnesc **Cel puțin două** sau doar cele despre **Toate**. O hartă compusă așa rămâne în fila ei.
 3. Apeși **Începe o notă din cele…**, iar Texere creează schița unui text nou cu pasajele alese, grupate pe tipuri, cu citările deja puse și cu un rând pentru răspunsul tău sub fiecare. Schița se deschide în **modul Editare**, cu **Însoțitorul scrisului** alături, care îți arată pentru fiecare paragraf pasajele din lecturi și harta conceptelor lui.
 
 ![Filtrezi harta dezbaterii și pornești o notă din pasaje](docs/clips/debate-map.gif)

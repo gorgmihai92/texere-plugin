@@ -169,7 +169,7 @@ For research, the most useful part is the **Debate map**. You choose a concept, 
 
 How it works:
 1. Open the map from **Your ideas**, on the home page or in Insights' first tab, from the top line of the concept's note, or with a right-click on a link to the concept. From (+) on the home page, **Start a debate** takes you to your ideas.
-2. Filter by tags (#disagree, #claim…) and by sources, and with **+ Concept** put several concepts on the same map. **Together** shows only the passages about all of them.
+2. Filter by tags (#disagree, #claim…) and by sources, and with **+ Add** put any number of concepts, authors, theories or disciplines on the same map. Then choose which passages you see: about **Any** of them, where **At least two** meet, or only those about **All** of them. A map put together this way keeps its own tab.
 3. Click **Start a note from these…**, and Texere creates the draft of a new text with the passages you chose, grouped by kind, with the citations already in place and a line for your answer under each one. The draft opens in **Edit mode**, with the **Writing companion** beside it, showing for each paragraph the passages from your reading and the map of its concepts.
 
 ![Filtering the debate map and starting a note from the passages](docs/clips/debate-map.gif)

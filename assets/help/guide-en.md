@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.20"
-date: "Version 0.5.20 · 9 December 2026"
+version: "0.5.21"
+date: "Version 0.5.21 · 9 December 2026"
 ---
 
 ## 1. Start
@@ -218,7 +218,7 @@ For research, the most useful part is the **Debate map**. You choose a concept, 
 
 How it works:
 1. Open the map from **Your ideas**, on the home page or in Insights' first tab, from the top line of the concept's note, or with a right-click on a link to the concept. From (+) on the home page, **Start a debate** takes you to your ideas.
-2. Filter by tags (#disagree, #claim…) and by sources, and with **+ Concept** put several concepts on the same map. **Together** shows only the passages about all of them.
+2. Filter by tags (#disagree, #claim…) and by sources, and with **+ Add** put any number of concepts, authors, theories or disciplines on the same map. Then choose which passages you see: about **Any** of them, where **At least two** meet, or only those about **All** of them. A map put together this way keeps its own tab.
 3. Click **Start a note from these…**, and Texere creates the draft of a new text with the passages you chose, grouped by kind, with the citations already in place and a line for your answer under each one. The draft opens in **Edit mode**, with the **Writing companion** beside it, showing for each paragraph the passages from your reading and the map of its concepts.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/debate-map.mp4" title="Filtering the debate map and starting a note from the passages" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
@@ -266,6 +266,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.21** · 9 December 2026
+- **Anything on one map:** any number of concepts, authors, theories or disciplines, with the passages about any of them, where at least two meet, or about all of them. Each such map keeps its own tab.
 
 **0.5.20** · 9 December 2026
 - **From the map straight into writing.** A note started from the map opens in Edit mode, with the Writing companion beside it, and for each paragraph you see the map of its concepts.

@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.20"
-date: "Versiunea 0.5.20 · 9 decembrie 2026"
+version: "0.5.21"
+date: "Versiunea 0.5.21 · 9 decembrie 2026"
 ---
 
 ## 1. Început
@@ -218,7 +218,7 @@ Pentru cercetare, partea cea mai utilă este **Harta dezbaterii**. Alegi un conc
 
 Cum funcționează:
 1. Deschizi harta din **Ideile tale**, pe pagina de pornire sau în prima filă din Insights, din rândul de sus al notei conceptului sau cu clic dreapta pe un link spre concept. Din (+) pe pagina de pornire, **Începe o dezbatere** te duce la ideile tale.
-2. Filtrezi după etichete (#disagree, #claim…) și după surse, iar cu **+ Concept** pui mai multe concepte pe aceeași hartă. **Împreună** arată doar pasajele care țin de toate.
+2. Filtrezi după etichete (#disagree, #claim…) și după surse, iar cu **+ Adaugă** pui pe aceeași hartă oricâte concepte, autori, teorii sau discipline. Alegi apoi ce pasaje vezi: despre **Oricare** dintre ele, unde se întâlnesc **Cel puțin două** sau doar cele despre **Toate**. O hartă compusă așa rămâne în fila ei.
 3. Apeși **Începe o notă din cele…**, iar Texere creează schița unui text nou cu pasajele alese, grupate pe tipuri, cu citările deja puse și cu un rând pentru răspunsul tău sub fiecare. Schița se deschide în **modul Editare**, cu **Însoțitorul scrisului** alături, care îți arată pentru fiecare paragraf pasajele din lecturi și harta conceptelor lui.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/debate-map.mp4" title="Filtrezi harta dezbaterii și pornești o notă din pasaje" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
@@ -266,6 +266,9 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.21** · 9 decembrie 2026
+- **Pe aceeași hartă, orice:** concepte, autori, teorii, discipline, oricâte, cu pasajele despre oricare, unde se întâlnesc cel puțin două sau despre toate. Fiecare astfel de hartă rămâne în fila ei.
 
 **0.5.20** · 9 decembrie 2026
 - **De la hartă direct în scris.** Nota pornită din hartă se deschide în modul Editare, cu Însoțitorul scrisului alături, iar pentru fiecare paragraf vezi harta conceptelor lui.
