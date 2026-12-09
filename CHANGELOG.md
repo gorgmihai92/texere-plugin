@@ -2,6 +2,13 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.18 (9 December 2026)
+
+- **Your ideas, first.** The home page's Insights block now leads with “Your ideas”: the three concepts with the most material from your reading (passages, sources, disagreements and questions, your notes), each opening its debate map; the words written today drop to a small line under them. Insights opens on a new **Ideas** tab with the full list (`research.js → ideas`, `ideaMeta`; `ui.js → ideasSec`). A concept is **ready to write** with at least 3 sources, a disagreement or a question, and 2 notes of your own.
+- **The debate map from anywhere a concept is.** A command (*Debate map*), a right-click on a link to a concept, the file menu of a concept note, and the top line of every concept note: the concept panel is now on for everyone, folded to its title and the map button (`cpMap1`, once); open it with a click.
+- **A flexible map.** Filter by the actual tags (#disagree, #claim, #definition…) and by sources, several at once; with **+ Concept** put more concepts on the same map, showing passages about **any** of them or only those about all of them (**Together**). “Start a note from these” takes the concepts into the new note. Rows with a single option don't show.
+- The menu order is Home, References, Insights, Export. The Insights tabs are Ideas, Reading, Projects, Writing, Links.
+
 ## 0.5.17 (9 December 2026)
 
 - **(+) → Add a reference** opens the References page in the same tab, not a separate window.

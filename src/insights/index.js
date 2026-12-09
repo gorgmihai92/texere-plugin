@@ -30,6 +30,8 @@ module.exports = class TexereInsights extends ModuleHost {
     // valorile vechi implicite (folderele vault-ului Texere) devin „recunoscute singure”: același rezultat, și în alte vault-uri
     // panourile conceptelor: oprite de la început (nota arată doar textul tău); rămân pornite unde le-ai deschis deja
     if (this.settings.cpOn === undefined) { this.settings.cpOn = this.settings.cpOpen === true; await this.saveData(this.settings); }
+    // 0.5.18: în nota unui concept apare mereu un rând cu harta dezbaterii lui (panoul strâns: doar titlul și butonul hărții); îl deschizi cu un clic
+    if (!this.settings.cpMap1) { if (!this.settings.cpOn) { this.settings.cpOn = true; this.settings.cpOpen = false; } this.settings.cpMap1 = true; await this.saveData(this.settings); }
     if (JSON.stringify(this.settings.targetFolders) === '["Fields"]' || JSON.stringify(this.settings.targetFolders) === '["Disciplines"]') delete this.settings.targetFolders;
     if (JSON.stringify(this.settings.scanExclude) === '["Support"]') delete this.settings.scanExclude;
     // părțile modulului (în pachet; între ele, require("./text") etc.)

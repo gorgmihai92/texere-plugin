@@ -37,7 +37,7 @@ const UiMixin = {
   refreshViews() { for (const l of this.app.workspace.getLeavesOfType(VIEW)) { try { l.view.render(); } catch (e) {} } },
   review(tab) { new ReviewModal(this, tab).open(); },
   // pagina Insights, desenată în altă pagină (tab-ul nou din Texere)
-  panel(el, back, tab) { el.empty(); const v = Object.create(InsightsView.prototype); Object.assign(v, { P: this, contentEl: el, period: "1w", balScope: "", expanded: null, tab: tab || this._insTab || "writing" }); this._insTab = null; v.render(); return v; },
+  panel(el, back, tab) { el.empty(); const v = Object.create(InsightsView.prototype); Object.assign(v, { P: this, contentEl: el, period: "1w", balScope: "", expanded: null, tab: tab || this._insTab || "ideas" }); this._insTab = null; v.render(); return v; },
   openPath(path, newTab) { const f = this.app.vault.getAbstractFileByPath(path); if (f instanceof TFile) this.app.workspace.getLeaf(newTab ? "tab" : false).openFile(f); },
   // o notă nouă care leagă două concepte, cu locurile în care apar împreună
   async connectPair(p) {
@@ -57,8 +57,17 @@ const UiMixin = {
   homeSection(parent, leaf) {
     const T = (a, b) => this.T(a, b), en = this.en, d = this.totals("day"), st = this.streak(), un = this.visibleUnlinked();
     const box = parent.createDiv("txh-ins");
-    beta(el(box, "div", "txh-label", T("Insights", "Insights")));
-    const row = box.createDiv("txh-ins-row"); row.title = T("Deschide Insights", "Open Insights");
+    el(box, "div", "txh-label", T("Ideile tale", "Your ideas"));
+    // întâi ideile: cele mai bogate concepte, fiecare cu harta lui; apoi, mic, ritmul scrisului
+    const ideas = this.ideas?.(3) || [];
+    for (const x of ideas) {
+      const r = box.createDiv("txh-ins-row txh-idea"); r.title = T("Harta dezbaterii", "Debate map");
+      r.createEl("b", { text: x.name }); r.createSpan({ cls: "txh-idea-m", text: this.ideaMeta(x) });
+      if (x.ready) r.createSpan({ cls: "txi-ready", text: T("gata de scris", "ready to write") });
+      r.addEventListener("click", () => this.openMap(x.path));
+    }
+    if (!ideas.length) { const r = box.createDiv("txh-ins-row txh-idea is-empty"); r.createSpan({ text: T("Când evidențiezi pasaje despre un concept, aici apare harta lui: ce spun toate lecturile tale despre el.", "When you highlight passages about a concept, its map shows up here: what all your readings say about it.") }); }
+    const row = box.createDiv("txh-ins-row txh-ins-small"); row.title = T("Deschide Insights", "Open Insights");
     const part = (n, label) => { const s = row.createSpan(); s.createEl("b", { text: fmt(n, en) }); s.appendText(" " + label); };
     part(d.t, T("cuvinte scrise azi", "words written today"));   // lipite, inserate, șterse: în Insights
     if (st.now) row.createSpan({ cls: "txh-ins-streak", text: st.now === 1 ? T("1 zi la rând", "1-day streak") : T(`${st.now} zile la rând`, `${st.now}-day streak`) });
@@ -171,7 +180,7 @@ const UiMixin = {
 
 // ——— pagina Insights ———
 class InsightsView extends ItemView {
-  constructor(leaf, P) { super(leaf); this.P = P; this.period = "1w"; this.balScope = ""; this.expanded = null; this.tab = "writing"; }
+  constructor(leaf, P) { super(leaf); this.P = P; this.period = "1w"; this.balScope = ""; this.expanded = null; this.tab = "ideas"; }
   getViewType() { return VIEW; }
   getDisplayText() { return "Insights"; }
   getIcon() { return "lightbulb"; }
@@ -203,12 +212,14 @@ class InsightsView extends ItemView {
     }
     // patru file în loc de o pagină lungă: Azi · Scrisul · Linkuri · Proiecte
     // câte o întrebare pe tab: cât și cum scrii · ce citești · ce se leagă · unde ești cu proiectele
-    const TABS = [["writing", T("Scrisul", "Writing")], ["reading", T("Lectura", "Reading")], ["links", T("Linkuri", "Links")], ["projects", T("Proiecte", "Projects")]];
-    if (this.tab === "today") this.tab = "writing";   // „Azi” e acum la începutul tab-ului Scrisul
-    if (!TABS.some(([id]) => id === this.tab)) this.tab = "writing";
+    // întâi ideile (ce știi despre fiecare concept, cu harta lui), apoi lectura, proiectele, ritmul scrisului și ordinea linkurilor
+    const TABS = [["ideas", T("Idei", "Ideas")], ["reading", T("Lectura", "Reading")], ["projects", T("Proiecte", "Projects")], ["writing", T("Scrisul", "Writing")], ["links", T("Linkuri", "Links")]];
+    if (this.tab === "today") this.tab = "ideas";
+    if (!TABS.some(([id]) => id === this.tab)) this.tab = "ideas";
     const nav = w.createDiv("txi-pnav");
     for (const [id, l] of TABS) { const b = nav.createEl("button", { cls: "txi-pnav-b" + (this.tab === id ? " on" : ""), text: l }); b.addEventListener("click", () => { if (this.tab === id) return; this.tab = id; c.scrollTop = 0; this.render(); }); }
     const parts = {
+      ideas: [() => this.ideasSec(w)],
       writing: [() => this.writing(w), () => this.whileWriting(w), () => P.voiceSection?.(this, w), () => this.behaviour(w)],   // „De făcut” e pe Acasă (tab-ul nou), nu și aici
       reading: [() => this.concepts(w), () => this.sources(w), () => this.topics(w)],
       links: [() => this.links(w), () => this.patterns(w), () => this.forgotten(w)],
@@ -271,6 +282,21 @@ class InsightsView extends ItemView {
     const ft = c3.createDiv("txi-gh-foot"); ft.createSpan();
     const lg = ft.createDiv("txi-gh-legend"); lg.createSpan({ text: T("Mai puțin", "Less") }); for (let k = 0; k <= 4; k++) lg.createSpan({ cls: "txi-gh-sq g" + k }); lg.createSpan({ text: T("Mai mult", "More") });
     if (!total) el(c3, "p", "txi-empty", T("Se umple pe măsură ce scrii.", "It fills in as you write."));
+  }
+  // Ideile: fiecare concept despre care ai adnotat, cu cât material ai și harta lui la un clic
+  ideasSec(w) {
+    const P = this.P, T = (a, b) => P.T(a, b), list = P.ideas?.(30) || [];
+    const s = this.sec(w, T("Ideile tale", "Your ideas"), T("Ce ai adunat despre fiecare concept, din toate lecturile. Un clic: harta dezbaterii lui.", "What you gathered on each concept, across all your readings. One click: its debate map."),
+      T("Ordinea: câte pasaje, din câte surse, câte dezacorduri și întrebări, câte notițe de-ale tale. „Gata de scris”: cel puțin 3 surse, un dezacord sau o întrebare și 2 notițe.", "Order: how many passages, from how many sources, how many disagreements and questions, how many notes of yours. “Ready to write”: at least 3 sources, a disagreement or a question, and 2 notes."),
+      [P.debateMap ? { cta: true, text: T("Harta dezbaterii…", "Debate map…"), title: T("Alege un concept sau mai multe", "Pick one or more concepts"), onClick: () => P.debateMap() } : null]);
+    const c = s.createDiv("txi-card txi-ideas");
+    if (!list.length) { el(c, "p", "txi-empty", T("Ideile apar aici când evidențiezi în PDF pasaje despre un concept: pasaje care îl numesc (sau un alias al lui) ori stau sub un titlu despre el. Fiecare devine o hartă.", "Ideas show up here once you highlight passages about a concept in a PDF: passages that name it (or one of its aliases) or sit under a heading about it. Each becomes a map.")); return; }
+    const l = c.createDiv("txi-list");
+    for (const x of list) {
+      const r = this.row(l, x.name, P.ideaMeta(x), () => P.openMap(x.path));
+      if (x.ready) { const b = createSpan({ cls: "txi-ready", text: T("gata de scris", "ready to write") }); r.querySelector(".txi-name")?.appendChild(b); }
+      if (x.own) r.title = T(`Apare deja în ${x.own} ${x.own === 1 ? "notă" : "note"} de-ale tale`, `Already in ${x.own} of your notes`);
+    }
   }
   // Scrisul: ce apare în note cât scrii (pornit / oprit dintr-un clic)
   whileWriting(w) {

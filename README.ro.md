@@ -168,8 +168,8 @@ Insights citește notele din seif și îți arată cum se leagă ideile tale. An
 Pentru cercetare, partea cea mai utilă este **Harta dezbaterii**. Alegi un concept, de exemplu *Happiness*, și vezi pe o singură pagină toate pasajele pe care le-ai subliniat despre el în toate lecturile. Fiecare pasaj are citarea, pagina și notița ta, iar pasajele sunt grupate după autorul sau capitolul din care provin.
 
 Cum funcționează:
-1. Deschizi harta din panoul conceptului sau din Insights, la fila **Lectura**, cu butonul **Harta dezbaterii**.
-2. Alegi ce te interesează din filtrele de sus, de exemplu **Nu ești de acord** și **Afirmații și definiții**.
+1. Deschizi harta din **Ideile tale**, pe pagina de pornire sau în prima filă din Insights, din rândul de sus al notei conceptului sau cu clic dreapta pe un link spre concept. Lângă un concept apare **gata de scris** când ai cel puțin 3 surse, un dezacord sau o întrebare și 2 notițe de-ale tale.
+2. Filtrezi după etichete (#disagree, #claim…) și după surse, iar cu **+ Concept** pui mai multe concepte pe aceeași hartă. **Împreună** arată doar pasajele care țin de toate.
 3. Apeși **Începe o notă din cele…**, iar Texere creează schița unui text nou cu pasajele alese, grupate pe tipuri, cu citările deja puse și cu un rând pentru răspunsul tău sub fiecare.
 
 ![Filtrezi harta dezbaterii și pornești o notă din pasaje](docs/clips/debate-map.gif)

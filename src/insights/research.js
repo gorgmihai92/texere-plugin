@@ -386,6 +386,17 @@ const ResearchMixin = {
   // ════════ 2. Harta dezbaterii ════════
   mapInit() {
     this.registerView(MAP_VIEW, leaf => new MapView(leaf, this));
+    // harta, de oriunde e un concept: comanda, clic dreapta pe un link spre el, meniul notei lui
+    this.addCommand({ id: "debate-map", name: this.T("Harta dezbaterii", "Debate map"), callback: () => this.debateMap() });
+    const mapItem = (menu, path) => menu.addItem(i => i.setTitle(this.T(`Harta dezbaterii: ${this.termOf(path)}`, `Debate map: ${this.termOf(path)}`)).setIcon("map").onClick(() => this.openMap(path)));
+    this.registerEvent(this.app.workspace.on("editor-menu", (menu, editor, view) => {
+      try {
+        const cur = editor.getCursor(), line = editor.getLine(cur.line), rx = /\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]/g; let m;
+        while ((m = rx.exec(line))) { if (cur.ch < m.index || cur.ch > m.index + m[0].length) continue;
+          const f = this.app.metadataCache.getFirstLinkpathDest(m[1].trim(), view?.file?.path || ""); if (f && this.isTarget(f.path)) mapItem(menu, f.path); break; }
+      } catch (e) {}
+    }));
+    this.registerEvent(this.app.workspace.on("file-menu", (menu, f) => { try { if (f?.extension === "md" && this.isTarget(f.path)) mapItem(menu, f.path); } catch (e) {} }));
     this.registerEvent(this.app.workspace.on("texere:changed", () => { for (const l of this.app.workspace.getLeavesOfType(MAP_VIEW)) if (l.view?.at !== this.scanCache?.at) l.view?.render?.(); this.cmpSoon(500, true); }));
   },
   // harta dezbaterii (din panoul Insights, fila Linkuri): conceptul deschis acum sau unul ales
@@ -431,9 +442,34 @@ const ResearchMixin = {
     items.sort((a, b) => a.info.label.localeCompare(b.info.label) || a.h.ln - b.h.ln);
     return items;
   },
+  // ideile tale: conceptele cu cel mai mult material din lectură (pasaje, surse, poziții, notițele tale), pentru Acasă și fila Idei.
+  // „gata de scris”: cel puțin 3 surse, un dezacord sau o întrebare și 2 notițe de-ale tale
+  ideas(n = 12) {
+    const at = this.scanCache?.at || 0; if (this._ideas?.at === at && this._ideas.n >= n) return this._ideas.list.slice(0, n);
+    const out = [];
+    for (const [path, E] of this.researchIndex().by) {
+      if (!E.hls.length && !E.heads.length) continue;
+      if (!this.app.vault.getAbstractFileByPath(path) || AMBIG.has(X.fold(this.termOf(path)))) continue;
+      const items = this.mapData(path); if (!items.length) continue;
+      const src = new Set(items.map(it => it.path)).size, st = { disagree: 0, agree: 0, question: 0 }; let notes = 0;
+      for (const it of items) { if (st[it.stance] !== undefined) st[it.stance]++; if ((it.h.n || []).length) notes++; }
+      const own = new Set(E.own.map(o => o.path)).size, ready = src >= 3 && st.disagree + st.question >= 1 && notes >= 2;
+      out.push({ path, name: this.termOf(path), n: items.length, src, ...st, notes, own, ready, score: items.length + 2 * src + 3 * (st.disagree + st.question) + notes });
+    }
+    out.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+    this._ideas = { at, n: Math.max(n, 50), list: out.slice(0, Math.max(n, 50)) };
+    return out.slice(0, n);
+  },
+  // un rând despre o idee: „14 pasaje din 5 surse · 3 dezacorduri · 2 întrebări”
+  ideaMeta(x) {
+    const T = (a, b) => this.T(a, b);
+    return [this.counts(x.src, x.n), x.disagree && T(`${x.disagree} ${x.disagree === 1 ? "dezacord" : "dezacorduri"}`, `${x.disagree} ${x.disagree === 1 ? "disagreement" : "disagreements"}`),
+      x.question && T(`${x.question} ${x.question === 1 ? "întrebare" : "întrebări"}`, `${x.question} ${x.question === 1 ? "question" : "questions"}`)].filter(Boolean).join(" · ");
+  },
   // o notă nouă din dezacordurile tale: un titlu pentru fiecare, pasajul citat cu sursa, notițele tale și un loc pentru răspunsul tău
   async outlineFrom(conceptPath, items) {
-    const T = (a, b) => this.T(a, b), name = this.termOf(conceptPath), dir = String(this.app.fileManager.getNewFileParent?.("")?.path || "").replace(/^\/$/, "").replace(/\/+$/, "");
+    const paths = Array.isArray(conceptPath) ? conceptPath : [conceptPath]; conceptPath = paths[0];
+    const T = (a, b) => this.T(a, b), name = paths.map(p => this.termOf(p)).join(T(" și ", " and ")), dir = String(this.app.fileManager.getNewFileParent?.("")?.path || "").replace(/^\/$/, "").replace(/\/+$/, "");
     const kindOf = it => it.stance === "definition" ? "claim" : ["disagree", "agree", "question", "claim"].includes(it.stance) ? it.stance : "other";
     const KINDS = [["disagree", T("Unde nu sunt de acord", "Where I disagree"), T("Răspunsul meu: ", "My reply: ")], ["agree", T("Unde sunt de acord", "Where I agree"), T("De ce: ", "Why: ")],
       ["question", T("Întrebări", "Questions"), T("Răspunsul meu: ", "My answer: ")], ["claim", T("Afirmații și definiții", "Claims and definitions"), T("Ce cred eu: ", "What I think: ")], ["other", T("Altele", "Other"), T("Ce cred eu: ", "What I think: ")]];
@@ -441,8 +477,8 @@ const ResearchMixin = {
     const base = (one && used[0][0] === "disagree" ? T(`${name} – unde nu sunt de acord`, `${name} – where I disagree`) : T(`${name} – din lecturile mele`, `${name} – from my reading`)).replace(/[\\/:*?"<>|#^[\]]/g, " ");
     let path = (dir ? dir + "/" : "") + base + ".md", k = 2; while (this.app.vault.getAbstractFileByPath(path)) path = (dir ? dir + "/" : "") + `${base} (${k++}).md`;
     if (dir && !this.app.vault.getAbstractFileByPath(dir)) await this.app.vault.createFolder(dir).catch(() => {});
-    const cf = this.app.vault.getAbstractFileByPath(conceptPath), lk = cf ? this.app.metadataCache.fileToLinktext(cf, path, true) : name;
-    const lines = ["---", `dateCreated: ${X.dayKey()}`, "type: essay", "status: draft", "---", `[[${lk}]]`, ""];
+    const lk = p => { const cf = this.app.vault.getAbstractFileByPath(p); return cf ? this.app.metadataCache.fileToLinktext(cf, path, true) : this.termOf(p); };
+    const lines = ["---", `dateCreated: ${X.dayKey()}`, "type: essay", "status: draft", "---", paths.map(p => `[[${lk(p)}]]`).join(" · "), ""];
     // câte un titlu pe fel (când sunt mai multe), apoi fiecare pasaj: citatul cu citarea, notițele tale, loc pentru ce scrii tu
     for (const [k, label, prompt] of used) {
       if (!one) lines.push(`## ${label}`, "");
@@ -578,58 +614,92 @@ class ConceptPicker extends FuzzySuggestModal {
 
 // ——— pagina hărții ———
 class MapView extends ItemView {
-  constructor(leaf, P) { super(leaf); this.P = P; this.concept = null; this.filter = "all"; this.outline = false; this.refs = null; }
+  constructor(leaf, P) { super(leaf); this.P = P; this.concepts = []; this.mode = "any"; this.filter = "all"; this.outline = false; this.refs = null; }
+  // mai multe concepte deodată: primul e cel al paginii (nota lui, hărțile apropiate); „concept” rămâne primul
+  get concept() { return this.concepts?.[0] || null; }
+  set concept(v) { this.concepts = v ? [v] : []; }
+  reset() { this.sel = new Set(); this.srcSel = new Set(); this.refs = null; this.dOk = null; }
   getViewType() { return MAP_VIEW; }
-  getDisplayText() { return this.concept ? this.P.T("Harta · ", "Map · ") + this.P.termOf(this.concept) : this.P.T("Harta dezbaterii", "Debate map"); }
+  getDisplayText() { return this.concept ? this.P.T("Harta · ", "Map · ") + this.concepts.map(c => this.P.termOf(c)).join(" + ") : this.P.T("Harta dezbaterii", "Debate map"); }
   getIcon() { return "map"; }
-  getState() { return { concept: this.concept }; }
-  async setState(st, res) { if (st?.concept && st.concept !== this.concept) { this.concept = st.concept; this.sel = new Set(); this.refs = null; } await this.render(); try { this.leaf.updateHeader?.(); } catch (e) {} return super.setState?.(st, res); }
+  getState() { return { concept: this.concept, concepts: this.concepts, mode: this.mode }; }
+  async setState(st, res) {
+    if (Array.isArray(st?.concepts) && st.concepts.length && st.concepts.join("|") !== this.concepts.join("|")) { this.concepts = [...st.concepts]; this.mode = st.mode === "all" ? "all" : "any"; this.reset(); }
+    else if (st?.concept && (st.concept !== this.concept || this.concepts.length > 1) && !Array.isArray(st?.concepts)) { this.concept = st.concept; this.reset(); } await this.render(); try { this.leaf.updateHeader?.(); } catch (e) {} return super.setState?.(st, res); }
   async onOpen() { this.contentEl.addClass("txr-view"); await this.render(); }
   async render() {
     const P = this.P, T = (a, b) => P.T(a, b), c = this.contentEl; c.empty(); this.at = P.scanCache?.at;
     const w = c.createDiv("txr-map");
     if (!this.concept) { w.createEl("p", { cls: "txr-empty", text: T("Alege un concept: Insights → Lectura → Harta dezbaterii…, sau butonul din panoul unei note-concept.", "Pick a concept: Insights → Reading → Debate map…, or the button in a concept note's panel.") }); return; }
-    const name = P.termOf(this.concept), items = P.mapData(this.concept), info = new Set(items.map(it => it.path));
+    // conceptele: unul sau mai multe; „Oricare” = pasajele oricăruia, „Împreună” = doar pasajele care țin de toate
+    const cs = this.concepts, keyOf = it => it.path + "#" + it.h.ln;
+    let items;
+    if (cs.length === 1) items = P.mapData(cs[0]);
+    else {
+      const m = new Map();
+      cs.forEach((c, i) => { for (const it of P.mapData(c)) { const k = keyOf(it), x = m.get(k) || { ...it, cs: new Set() }; x.cs.add(i); if (it.direct) x.direct = true; m.set(k, x); } });
+      items = [...m.values()]; if (this.mode === "all") items = items.filter(x => x.cs.size === cs.length);
+      items.sort((a, b) => a.info.label.localeCompare(b.info.label) || a.h.ln - b.h.ln);
+    }
+    const name = cs.map(c => P.termOf(c)).join(" + "), info = new Set(items.map(it => it.path));
     // același cap ca pagina Insights: titlul și subtitlul în stânga, butoanele în dreapta
     const ph = w.createDiv("txi-head txr-phead"), pt = ph.createDiv("txi-head-t");
     pt.createDiv({ cls: "txi-title", text: name });
     const langs = new Set(items.map(it => it.h.lg || it.info.lang));
     pt.createDiv({ cls: "txi-head-sub", text: T("Harta dezbaterii · ", "Debate map · ") + P.counts(info.size, items.length) + (langs.size > 1 ? T(" · 2 limbi", " · 2 languages") : "") });
-    const pa = ph.createDiv("txi-sub"); pa.createEl("button", { text: T("Deschide nota", "Open the note") }).addEventListener("click", () => P.openAt(this.concept, null, false));
+    const pa = ph.createDiv("txi-sub"); pa.createEl("button", { text: cs.length > 1 ? T("Deschide prima notă", "Open the first note") : T("Deschide nota", "Open the note") }).addEventListener("click", () => P.openAt(this.concept, null, false));
     const head = w.createDiv("txr-map-h");
-    const co = Object.entries(P.conceptEntry(this.concept).co || {}).filter(([p]) => p !== this.concept && P.app.vault.getAbstractFileByPath(p) && !AMBIG.has(X.fold(P.termOf(p)))).sort((a, b) => b[1] - a[1]).slice(0, 6);
-    if (co.length) { const r = head.createDiv("txr-chips"); r.createSpan({ cls: "txr-chips-l", text: T("Hărți apropiate:", "Nearby maps:") }); for (const [p] of co) { const x = r.createSpan({ cls: "txr-chip is-click" }); x.createSpan({ cls: "txr-lk", text: P.termOf(p) }); x.addEventListener("click", () => { this.concept = p; this.sel = new Set(); this.refs = null; this.render(); try { this.leaf.updateHeader?.(); } catch (e) {} }); } }
-    if (!items.length) { w.createEl("p", { cls: "txr-empty", text: T(`Încă nicio adnotare despre ${name}.`, `No annotations on ${name} yet.`) }); return; }
-    // filtrele
-    // filtrele: mai multe deodată (ex. „Nu ești de acord” + „Afirmații”); „Toate” le șterge. Ce se vede e și din ce pornește nota.
-    const sel = this.sel instanceof Set ? this.sel : (this.sel = new Set());
-    const inK = (it, k) => it.stance === k || (k === "claim" && it.stance === "definition");
-    const n = k => items.filter(it => k === "all" || inK(it, k)).length;
-    const fl = w.createDiv("txr-filters");
-    for (const [k, l] of [["all", T("Toate", "All")], ["disagree", T("Nu ești de acord", "You disagree")], ["agree", T("Ești de acord", "You agree")], ["question", T("Întrebări", "Questions")], ["claim", T("Afirmații și definiții", "Claims and definitions")]]) {
-      const cnt = n(k); if (!cnt && k !== "all") continue;
-      const on = k === "all" ? !sel.size : sel.has(k);
-      const b = fl.createEl("button", { cls: "txr-fbtn" + (on ? " is-on" : "") }); b.createSpan({ text: l }); b.createEl("i", { text: String(cnt) });
-      b.addEventListener("click", () => { if (k === "all") sel.clear(); else if (sel.has(k)) sel.delete(k); else sel.add(k); this.render(); });
+    const redraw = () => { this.reset(); this.render(); try { this.leaf.updateHeader?.(); } catch (e) {} };
+    // conceptele hărții: le scoți cu ×, adaugi altul cu „+ Concept”
+    const cr = head.createDiv("txr-chips"); cr.createSpan({ cls: "txr-chips-l", text: T("Concepte:", "Concepts:") });
+    for (const c of cs) { const x = cr.createSpan({ cls: "txr-chip is-on" }); x.createSpan({ cls: "txr-lk", text: P.termOf(c) }); if (cs.length > 1) { const rm = x.createSpan({ cls: "txr-chip-x", text: "×" }); rm.title = T("Scoate-l din hartă", "Remove it from the map"); rm.addEventListener("click", () => { this.concepts = cs.filter(y => y !== c); redraw(); }); } }
+    const add = cr.createSpan({ cls: "txr-chip is-click txr-chip-add", text: T("+ Concept", "+ Concept") }); add.title = T("Pune pe aceeași hartă și alt concept", "Put another concept on the same map");
+    add.addEventListener("click", () => new ConceptPicker(P, p => { if (!this.concepts.includes(p)) { this.concepts = [...this.concepts, p]; redraw(); } }).open());
+    if (cs.length > 1) {
+      const md = cr.createSpan("txr-mode");
+      for (const [k, l, tip] of [["any", T("Oricare", "Any"), T("Pasajele despre oricare dintre ele", "Passages about any of them")], ["all", T("Împreună", "Together"), T("Doar pasajele care țin de toate", "Only passages about all of them")]]) {
+        const b = md.createEl("button", { cls: "txr-fbtn" + (this.mode === k ? " is-on" : ""), text: l }); b.title = tip; b.addEventListener("click", () => { if (this.mode !== k) { this.mode = k; redraw(); } });
+      }
     }
-    const shown = items.filter(it => !sel.size || [...sel].some(k => inK(it, k)));
+    const co = Object.entries(P.conceptEntry(this.concept).co || {}).filter(([p]) => !cs.includes(p) && P.app.vault.getAbstractFileByPath(p) && !AMBIG.has(X.fold(P.termOf(p)))).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    if (co.length) { const r = head.createDiv("txr-chips"); r.createSpan({ cls: "txr-chips-l", text: T("Hărți apropiate:", "Nearby maps:") });
+      for (const [p] of co) { const x = r.createSpan({ cls: "txr-chip is-click" }); x.createSpan({ cls: "txr-lk", text: P.termOf(p) }); x.title = T("Clic: harta lui · +: pe aceeași hartă", "Click: its map · +: on the same map");
+        x.addEventListener("click", () => { this.concept = p; redraw(); });
+        const plus = x.createSpan({ cls: "txr-chip-x", text: "+" }); plus.addEventListener("click", e => { e.stopPropagation(); this.concepts = [...cs, p]; redraw(); }); } }
+    if (!items.length) { w.createEl("p", { cls: "txr-empty", text: cs.length > 1 && this.mode === "all" ? T("Niciun pasaj nu ține de toate aceste concepte. Încearcă „Oricare”.", "No passage is about all these concepts. Try “Any”.") : T(`Încă nicio adnotare despre ${name}.`, `No annotations on ${name} yet.`) }); return; }
+    // filtrele: etichetele (#claim, #disagree…) și sursele; în fiecare, mai multe deodată; „Toate” le șterge. Ce se vede e și din ce pornește nota.
+    const sel = this.sel instanceof Set ? this.sel : (this.sel = new Set()), srcSel = this.srcSel instanceof Set ? this.srcSel : (this.srcSel = new Set());
+    const inK = (it, k) => it.stance === k || (k === "claim" && it.stance === "definition");
+    const row = (label, list, set, more) => {
+      if (list.length < 2) return;   // un singur fel sau o singură sursă: nimic de ales
+      const fl = w.createDiv("txr-filters"); fl.createSpan({ cls: "txr-chips-l", text: label });
+      const all = fl.createEl("button", { cls: "txr-fbtn" + (!set.size ? " is-on" : "") }); all.createSpan({ text: T("Toate", "All") }); all.addEventListener("click", () => { set.clear(); this.render(); });
+      const lim = more && !this["_all" + label] ? 8 : Infinity;
+      list.slice(0, lim).forEach(([k, l, cnt]) => { const b = fl.createEl("button", { cls: "txr-fbtn" + (set.has(k) ? " is-on" : "") }); b.createSpan({ text: l }); b.createEl("i", { text: String(cnt) }); b.addEventListener("click", () => { if (set.has(k)) set.delete(k); else set.add(k); this.render(); }); });
+      if (list.length > lim) { const m = fl.createEl("button", { cls: "txr-fbtn", text: T(`+${list.length - lim}`, `+${list.length - lim}`) }); m.addEventListener("click", () => { this["_all" + label] = true; this.render(); }); }
+    };
+    const count = f => { const m = new Map(); for (const it of items) { const k = f(it); m.set(k, (m.get(k) || 0) + 1); } return [...m.entries()].sort((a, b) => b[1] - a[1]); };
+    const bySrc = it => !srcSel.size || srcSel.has(it.path), byTag = it => !sel.size || sel.has(it.h.tag);
+    row(T("Etichete:", "Tags:"), count(it => it.h.tag).map(([k, n]) => [k, "#" + k, items.filter(it => it.h.tag === k && bySrc(it)).length]), sel);
+    row(T("Surse:", "Sources:"), count(it => it.path).map(([k]) => [k, P.litInfo(k).label, items.filter(it => it.path === k && byTag(it)).length]), srcSel, true);
+    const shown = items.filter(it => byTag(it) && bySrc(it));
     // o notă din ce se vede: toate (fără filtru) sau ce ai ales; sus ce intră, pe feluri, butonul în dreapta
     {
       const cl = w.createDiv("txr-callout"), t = cl.createDiv();
       const KN = { disagree: [T("dezacord", "disagreement"), T("dezacorduri", "disagreements")], agree: [T("acord", "agreement"), T("acorduri", "agreements")], question: [T("întrebare", "question"), T("întrebări", "questions")], claim: [T("afirmație sau definiție", "claim or definition"), T("afirmații și definiții", "claims and definitions")] };
-      const keys = sel.size ? [...sel] : Object.keys(KN);
+      const keys = Object.keys(KN), filtered = sel.size || srcSel.size;
       const parts = keys.map(k => { const c = shown.filter(it => inK(it, k)).length; return c ? `${c} ${KN[k][c === 1 ? 0 : 1]}` : null; }).filter(Boolean);
       const rest = shown.filter(it => !Object.keys(KN).some(k => inK(it, k))).length; if (rest) parts.push(T(`${rest} altele`, `${rest} other`));
       t.createEl("b", { text: parts.join(" · ") + ". " });
-      t.createSpan({ text: sel.size ? T("Fiecare intră cu citarea și notițele tale de dedesubt, grupate pe feluri.", "Each goes in with its citation and the notes you wrote under it, grouped by kind.")
+      t.createSpan({ text: filtered ? T("Fiecare intră cu citarea și notițele tale de dedesubt, grupate pe feluri.", "Each goes in with its citation and the notes you wrote under it, grouped by kind.")
         : T("Toate intră în notă, grupate pe feluri; ca să iei doar unele, alege filtrele de sus (mai multe deodată).", "All go into the note, grouped by kind; to take only some, pick filters above (several at once).") });
-      const b = cl.createEl("button", { cls: "mod-cta", text: sel.size ? T(`Începe o notă din ${shown.length === 1 ? "ea" : `cele ${shown.length}`}`, `Start a note from ${shown.length === 1 ? "it" : `these ${shown.length}`}`) : T(`Începe o notă din toate ${shown.length}`, `Start a note from all ${shown.length}`) });
+      const b = cl.createEl("button", { cls: "mod-cta", text: filtered ? T(`Începe o notă din ${shown.length === 1 ? "ea" : `cele ${shown.length}`}`, `Start a note from ${shown.length === 1 ? "it" : `these ${shown.length}`}`) : T(`Începe o notă din toate ${shown.length}`, `Start a note from all ${shown.length}`) });
       b.title = T("O notă nouă: câte un titlu pe fel (dezacorduri, acorduri…), apoi fiecare pasaj cu citarea, notițele tale și loc pentru ce scrii tu", "A new note: one heading per kind (disagreements, agreements…), then each passage with its citation, your notes and room for your own text");
-      b.addEventListener("click", async () => { b.disabled = true; try { await P.outlineFrom(this.concept, shown); } catch (e) { new Notice(T("N-am putut crea nota: ", "Couldn't create the note: ") + (e?.message || e)); } b.disabled = false; });
+      b.addEventListener("click", async () => { b.disabled = true; try { await P.outlineFrom(this.concepts.length > 1 ? this.concepts : this.concept, shown); } catch (e) { new Notice(T("N-am putut crea nota: ", "Couldn't create the note: ") + (e?.message || e)); } b.disabled = false; });
     }
     // evidențierile sub care n-ai scris încă nimic: Distilează (Texere · Sources), apoi harta se reface cu notițele tale
     // doar cele pe care Distilează le poate lua (o evidențiere din PDF, fără nimic dedesubt, după cum citește el nota); se află o dată, apoi harta se redesenează
-    const D = P.distilApi(), key = this.concept + "|" + (P.scanCache?.at || 0);
+    const D = P.distilApi(), key = this.concepts.join("|") + "|" + this.mode + "|" + (P.scanCache?.at || 0);
     if (D?.queue && this.dOk?.key !== key && this._dAsk !== key) {
       this._dAsk = key; const cand = items.filter(it => !(it.h.n || []).length);
       D.queue(null, cand.map(it => ({ path: it.path, ln: it.h.ln }))).then(q => { this.dOk = { key, set: new Set(cand.filter(it => q.some(x => x.note?.path === it.path && it.h.ln >= x.s && it.h.ln <= x.e)).map(it => it.path + "#" + it.h.ln)) }; this.render(); }).catch(e => { console.error(e); this.dOk = { key, set: new Set() }; });
