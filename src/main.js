@@ -964,7 +964,7 @@ module.exports = class Texere extends Plugin {
     const T = (a, b) => this.T(a, b), wrap = box.createDiv("txh-navwrap"), nav = wrap.createDiv("txh-nav");
     for (const [id, icon, label] of [["home", "home", T("Acasă", "Home")], ["sources", "library", T("Referințe", "References")], ["insights", "lightbulb", "Insights"], ["export", "file-output", T("Export", "Export")]]) {
       const b = nav.createEl("button", { cls: "txh-nb" + (page === id ? " on" : "") });   // numele se vede pe buton: fără balon la hover
-      const ic = b.createSpan("txh-ic"); try { setIcon(ic, icon); } catch (e) {} const nl = b.createSpan({ cls: "txh-nl", text: label }); if (id === "insights") { b.addClass("is-beta"); beta(nl); }
+      const ic = b.createSpan("txh-ic"); try { setIcon(ic, icon); } catch (e) {} const nl = b.createSpan({ cls: "txh-nl", text: label }); 
       b.addEventListener("click", () => { if (leaf.__txPage === id && id !== "home") return; this.goPage(leaf, id); });
     }
     // un singur balon, deasupra butonului (nu peste el)

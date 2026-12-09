@@ -200,16 +200,6 @@ class InsightsView extends ItemView {
     const sub = head.createDiv("txi-sub"); sub.createSpan({ text: P.scanCache?.at ? T(`actualizat ${P.ago(P.scanCache.at)}`, `updated ${P.ago(P.scanCache.at)}`) : T("se citește seiful…", "reading your vault…") });
     const rb = sub.createEl("button", { text: T("Caută acum", "Scan now") }); rb.title = T("Recitește seiful: cuvintele, menționările, tiparele", "Read your vault again: words, mentions, patterns");
     rb.addEventListener("click", async () => { rb.disabled = true; rb.setText("…"); await P.allLogs(); P._logsAt = 0; await P.allLogs(); await P.scan(false, true); this.render(); });
-    // LAB: ce înseamnă (experimental, se îmbunătățește) și unde stau datele (adevărat: rețeaua doar la traducerea titlurilor și la lucrările citate, la cererea ta)
-    if (!P.settings.labSeen) {   // o singură dată: după ✕ rămâne doar eticheta LAB din titlu
-    const lab = w.createDiv("txi-lab");
-    const x = lab.createEl("button", { cls: "txi-lab-x clickable-icon", attr: { "aria-label": T("Am înțeles", "Got it") } }); try { setIcon(x, "x"); } catch (e) { x.setText("✕"); }
-    x.addEventListener("click", async () => { P.settings.labSeen = true; await P.saveSettings(); this.render(); });
-    lab.createEl("b", { text: T("Experimental, încă în lucru. ", "Experimental, still in the works. ") });
-    lab.appendText(T("Insights se îmbunătățește de la o versiune la alta, așa că unele cifre și sugestii se pot schimba. Ce numără și ce găsește rămâne la tine, în seif. Iese pe internet doar când îi ceri: ca să traducă titlul unui concept sau să caute lucrările citate de referințele tale.",
-      "Insights gets better with each version, so some counts and suggestions may change. What it counts and finds stays with you, in your vault. It goes online only when you ask: to translate a concept's title or to look up the works your references cite."));
-    }
-    // patru file în loc de o pagină lungă: Azi · Scrisul · Linkuri · Proiecte
     // câte o întrebare pe tab: cât și cum scrii · ce citești · ce se leagă · unde ești cu proiectele
     // întâi ideile (ce știi despre fiecare concept, cu harta lui), apoi lectura, proiectele, ritmul scrisului și ordinea linkurilor
     // (curățenia linkurilor e pe pagina de pornire și în panoul conceptului: întreținere, nu idei)

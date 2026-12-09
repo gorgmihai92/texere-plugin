@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.23 (9 December 2026)
+
+- **Insights without the LAB label**: no more LAB next to Insights (menu, page, settings, Help) and no more “Experimental” band.
+
 ## 0.5.22 (9 December 2026)
 
 - The elements on a debate map show only their name; their kind (author, concept…) appears on hover.
