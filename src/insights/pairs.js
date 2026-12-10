@@ -98,11 +98,12 @@ function pairsInit(P) {
   try { ({ ViewPlugin: VP, Decoration, WidgetType, EditorView } = require("@codemirror/view")); ({ StateEffect } = require("@codemirror/state")); } catch (e) { return; }
   const T = (a, b) => P.T(a, b), refresh = P._pairFx = StateEffect.define();
   // scrie legătura la capătul fragmentului
-  const insert = (view, pr, text, back = 0) => {
-    const doc = view.state.doc;
-    // la capătul notei tale; fără notă, la capătul evidențierii (nu un rând nou: n-ar fi „nota ta”, iar un #tag la început de rând ar arăta ca o evidențiere)
-    const ln = doc.line((pr.n2 >= 0 ? pr.n2 : pr.h2) + 1), sp = /\s$/.test(ln.text) ? "" : " ";
-    view.dispatch({ changes: { from: ln.to, insert: sp + text }, selection: { anchor: ln.to + sp.length + text.length - back }, userEvent: "input" });
+  // unde e (+): la capătul acelui rând (pe un rând gol, legătura începe rândul; altfel, după un spațiu)
+  const insert = (view, at, text) => {
+    const doc = view.state.doc, ln = doc.lineAt(Math.min(at, doc.length)), empty = !ln.text.trim(), sp = empty || /\s$/.test(ln.text) ? "" : " ";
+    // pe un rând gol lipit de pasajul următor: păstrăm un rând gol între ele
+    const tail = empty && ln.number < doc.lines && doc.line(ln.number + 1).text.trim() ? "\n" : "";
+    view.dispatch({ changes: { from: ln.to, insert: sp + text + tail }, selection: { anchor: ln.to + sp.length + text.length }, userEvent: "input" });
     view.focus();
   };
   const link = (view, f) => { const src = (() => { try { return view.state.field(require("obsidian").editorInfoField)?.file?.path || ""; } catch (e) { return ""; } })(); return `[[${P.app.metadataCache.fileToLinktext(f, src, true)}]]`; };
@@ -113,10 +114,10 @@ function pairsInit(P) {
       const w = document.createElement("span"); w.className = "txp-acts"; w.setAttribute("contenteditable", "false");
       const pr = this.pr, b = document.createElement("span"); b.className = "txp-plus"; b.textContent = "+";
       b.title = T("Leagă pasajul de o pagină sau un #tag (nou sau existent)", "Link this passage to a page or a #tag (new or existing)");
-      b.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); inlineBox(P, b, it => {
-        if (it.tag) return insert(view, pr, "#" + it.tag);
-        if (it.fresh) return insert(view, pr, `[[${it.fresh}]]`);
-        const f = P.app.vault.getAbstractFileByPath(it.path); if (f) insert(view, pr, link(view, f));
+      b.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); let at = 0; try { at = view.posAtDOM(w); } catch (err) {} inlineBox(P, b, it => {
+        if (it.tag) return insert(view, at, "#" + it.tag);
+        if (it.fresh) return insert(view, at, `[[${it.fresh}]]`);
+        const f = P.app.vault.getAbstractFileByPath(it.path); if (f) insert(view, at, link(view, f));
       }); });
       w.appendChild(b);
       return w;
@@ -156,7 +157,7 @@ function pairsInit(P) {
         deco.push(Decoration.line({ class: cls, attributes: { "data-txp": String(k) } }).range(doc.line(i + 1).from));
       }
       // (+) stă în margine, la capătul de jos al parantezei: nu se mută cu textul când scrii
-      if (end < doc.lines) deco.push(Decoration.widget({ widget: new Acts(pr, `${pr.h1}:${pr.h2}:${pr.n2}`), side: -1 }).range(doc.line(end + 1).from));
+      if (end < doc.lines) deco.push(Decoration.widget({ widget: new Acts(pr, `${pr.h1}:${pr.h2}:${pr.n2}:${end}`), side: -1 }).range(doc.line(end + 1).from));
     });
     return Decoration.set(deco, true);
   };

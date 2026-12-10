@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.35 (10 December 2026)
+
+- **The link goes where the (+) is.** If the (+) is on the empty line under your note (where your cursor is), the link goes on that line, not at the end of the line above. A blank line stays between it and the next passage.
+
 ## 0.5.34 (10 December 2026)
 
 - **You can reach the (+).** Moving the mouse from the text to the (+) in the margin no longer makes it disappear: the space left of the passage counts as the passage, and the bracket waits half a second after you leave.
