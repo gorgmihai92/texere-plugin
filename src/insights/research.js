@@ -455,6 +455,7 @@ const ResearchMixin = {
     for (const [path, E] of this.researchIndex().by) {
       if (!E.hls.length && !E.heads.length) continue;
       if (!this.app.vault.getAbstractFileByPath(path) || AMBIG.has(X.fold(this.termOf(path)))) continue;
+      { const parts = path.split("/"); if (parts.length > 1 && parts[parts.length - 2] === parts[parts.length - 1].replace(/\.md$/, "")) continue; }   // nota unei discipline (Philosophy): prea largă pentru o idee
       const items = this.mapData(path); if (!items.length) continue;
       const src = new Set(items.map(it => it.path)).size, st = { disagree: 0, agree: 0, question: 0 }; let notes = 0;
       let openQ = 0;

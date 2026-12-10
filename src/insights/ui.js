@@ -55,33 +55,26 @@ const UiMixin = {
   },
   // ——— secțiunea din tab-ul nou (o desenează Texere · The Researcher's Vault, dacă Insights e pornit) ———
   homeSection(parent, leaf) {
+    // un singur bloc, scurt: ideile (câte un rând fiecare, cu harta la un clic) și, dedesubt, un rând mic: scrisul de azi și ce e de pus în ordine
     const T = (a, b) => this.T(a, b), en = this.en, d = this.totals("day"), st = this.streak(), un = this.visibleUnlinked();
     const box = parent.createDiv("txh-ins");
-    el(box, "div", "txh-label", T("Ideile tale", "Your ideas"));
-    // întâi ideile: cele mai bogate concepte, fiecare cu harta lui; apoi, mic, ritmul scrisului
+    const hd = box.createDiv("txh-ins-hd"); el(hd, "div", "txh-label", T("Ideile tale", "Your ideas"));
+    const all = hd.createEl("a", { cls: "txh-ins-all", text: T("Toate →", "All →") }); all.addEventListener("click", () => this.openView());
     const ideas = this.ideas?.(3) || [];
     for (const x of ideas) {
-      const r = box.createDiv("txh-ins-row txh-idea"); r.title = T("Harta dezbaterii", "Debate map");
-      r.createEl("b", { text: x.name }); r.createSpan({ cls: "txh-idea-m", text: this.ideaMeta(x) });
+      const r = box.createDiv("txh-idea"); r.title = T("Harta dezbaterii", "Debate map");
+      r.createSpan({ cls: "txh-idea-n", text: x.name });
+      r.createSpan({ cls: "txh-idea-m", text: [T(`${fmt(x.n, en)} adnotări`, `${fmt(x.n, en)} annotations`), x.disagree && T(`${x.disagree} ${x.disagree === 1 ? "dezacord" : "dezacorduri"}`, `${x.disagree} ${x.disagree === 1 ? "disagreement" : "disagreements"}`)].filter(Boolean).join(" · ") });
       r.addEventListener("click", () => this.openMap(x.path));
     }
-    if (!ideas.length) { const r = box.createDiv("txh-ins-row txh-idea is-empty"); r.createSpan({ text: T("Când evidențiezi pasaje despre un concept, aici apare harta lui: ce spun toate lecturile tale despre el.", "When you highlight passages about a concept, its map shows up here: what all your readings say about it.") }); }
-    const row = box.createDiv("txh-ins-row txh-ins-small"); row.title = T("Deschide Insights", "Open Insights");
-    const part = (n, label) => { const s = row.createSpan(); s.createEl("b", { text: fmt(n, en) }); s.appendText(" " + label); };
-    part(d.t, T("cuvinte scrise azi", "words written today"));   // lipite, inserate, șterse: în Insights
-    if (st.now) row.createSpan({ cls: "txh-ins-streak", text: st.now === 1 ? T("1 zi la rând", "1-day streak") : T(`${st.now} zile la rând`, `${st.now}-day streak`) });
-    row.addEventListener("click", () => this.openView());
-    // cum scrii, față de punctul de plecare: cele mai mari 2–3 schimbări, în cuvinte (clic → Insights, în pagină)
-    const vl = this.voiceLineText?.();
-    if (vl) { const v = box.createDiv("txh-ins-row txh-ins-voice"); v.createSpan({ text: vl }); v.title = T("Deschide Cum scrii", "Open How you write"); v.addEventListener("click", () => { const core = this.app.plugins.plugins.texere; if (leaf && core?.renderHome) { this._insTab = "writing"; if (core.goPage) core.goPage(leaf, "insights"); else { leaf.__txPage = "insights"; core.renderHome(leaf); } } else this.openView("writing"); }); }
-    // de pus în ordine: un singur rând (menționări, nume, aliasuri, dubluri), ca în fila Linkuri
-    const ns = (this.names || []).length, as = (this.aliasSugg || []).length, ds = (this.duplicates || []).length;
-    const bits = [un.length && T(`${un.length} ${un.length === 1 ? "menționare" : "menționări"} fără link`, `${un.length} unlinked ${un.length === 1 ? "mention" : "mentions"}`), ns && T(`${ns} nume fără notă`, `${ns} ${ns === 1 ? "name" : "names"} without a note`), as && T(`${as} ${as === 1 ? "alias" : "aliasuri"}`, `${as} ${as === 1 ? "alias" : "aliases"}`), ds && T(`${ds} ${ds === 1 ? "dublură" : "dubluri"}`, `${ds} ${ds === 1 ? "duplicate" : "duplicates"}`)].filter(Boolean);
-    if (bits.length) {
-      const l = box.createDiv("txh-ins-link");
-      l.createSpan({ text: T("De pus în ordine: ", "To tidy: ") + bits.join(" · ") });
-      l.createEl("button", { text: T("Revizuiește", "Review") }).addEventListener("click", () => this.review(un.length ? "links" : ns ? "names" : as ? "aliases" : "dups"));
-    }
+    if (!ideas.length) box.createDiv({ cls: "txh-idea is-empty", text: T("Când evidențiezi pasaje despre un concept, aici apare harta lui: ce spun toate lecturile tale despre el.", "When you highlight passages about a concept, its map shows up here: what all your readings say about it.") });
+    // rândul mic: doar ce are ceva de spus
+    const ns = (this.names || []).length, as = (this.aliasSugg || []).length, ds = (this.duplicates || []).length, tidy = un.length + ns + as + ds;
+    const bits = [];
+    if (d.t) bits.push([T(`${fmt(d.t, en)} cuvinte scrise azi`, `${fmt(d.t, en)} words written today`), () => { this._insTab = "writing"; this.openView(); }]);
+    if (st.now > 1) bits.push([T(`${st.now} zile la rând`, `${st.now}-day streak`), () => { this._insTab = "writing"; this.openView(); }]);
+    if (tidy) bits.push([T(`${tidy} de pus în ordine`, `${tidy} to tidy`), () => this.review(un.length ? "links" : ns ? "names" : as ? "aliases" : "dups")]);
+    if (bits.length) { const f = box.createDiv("txh-ins-foot"); bits.forEach(([t, fn], i) => { if (i) f.appendText(" · "); const a = f.createEl("a", { text: t }); a.addEventListener("click", fn); }); }
   },
 
   // ——— afirmațiile fără citare, în notă: o linie subțire la stânga paragrafului și sursa pe care ai putea-o cita ———

@@ -813,7 +813,7 @@ module.exports = class Texere extends Plugin {
     const redraw = () => setTimeout(() => this.notify(), 400);
     // 1. bun venit: ce e Texere, într-o propoziție
     inner.createDiv({ cls: "txh-hi", text: T("Bun venit în Texere", "Welcome to Texere") });
-    inner.createDiv({ cls: "txh-desc", text: T("Referințele, lectura și scrisul tău, într-un singur loc.\nAdaugi o referință, o adnotezi, scrii cu citări și exporți.", "Your references, reading and writing, in one place.\nAdd a reference, annotate it, write with citations, export.") });
+    inner.createDiv({ cls: "txh-desc", text: T("Referințele, lectura și scrisul tău, într-un singur loc.", "Your references, reading and writing, in one place.") });   // pașii îi arată „Primii pași”
     // 2. o versiune nouă a lui Texere (core/updater.js): se instalează doar când apeși „Actualizează”; ✕ o sare pe asta
     // (deschizi pagina de pornire: dacă n-am mai întrebat GitHub de 10 minute, întreb acum, în fundal; rândul apare când vine răspunsul)
     try { this.updater?.soon(); } catch (e) {}
