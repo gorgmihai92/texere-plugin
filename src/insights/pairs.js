@@ -132,14 +132,27 @@ function pairsInit(P) {
     return pairs(view.state.doc.toString(), tags).filter(pr => !SKIP.has(X.fold(pr.tag)));   // cuvintele de reținut (#word) n-au nevoie de notă
   };
   // fragmentul în care e cursorul: se vede fără hover
-  const curOf = (view, list) => { if (!list) return -1; const ln = view.state.doc.lineAt(view.state.selection.main.head).number - 1; return list.findIndex(pr => ln >= pr.h1 && ln <= (pr.n2 >= 0 ? pr.n2 : pr.h2)); };
+  // fragmentul în care e cursorul: se vede fără hover. Rămâne activ și pe rândurile goale de sub el unde nota ta ar continua
+  // (cel de imediat sub el; și cel de după un rând gol, dacă n-ai scris încă nimic) și se prelungește până la cursor; mai jos dispare.
+  // Întoarce „k:rând” (fragmentul și ultimul lui rând de desenat), sau "" când cursorul nu e în niciunul
+  const curOf = (view, list) => {
+    if (!list) return ""; const doc = view.state.doc, ln = doc.lineAt(view.state.selection.main.head).number - 1;
+    const blank = i => i < doc.lines && !doc.line(i + 1).text.trim();
+    for (let k = 0; k < list.length; k++) {
+      const pr = list[k], end = pr.n2 >= 0 ? pr.n2 : pr.h2;
+      if (ln >= pr.h1 && ln <= end) return `${k}:${end}`;
+      if (ln === end + 1 && blank(ln)) return `${k}:${ln}`;
+      if (ln === end + 2 && pr.n1 < 0 && blank(end + 1) && blank(ln)) return `${k}:${ln}`;
+    }
+    return "";
+  };
   const build = (view, list, cur) => {
     if (!list) return Decoration.none;
     const doc = view.state.doc, deco = [];
     list.forEach((pr, k) => {
-      const end = pr.n2 >= 0 ? pr.n2 : pr.h2, own = pr.n2 >= 0;
+      const [ck, ce] = cur ? cur.split(":").map(Number) : [-1, -1], end = k === ck ? Math.max(ce, pr.n2 >= 0 ? pr.n2 : pr.h2) : pr.n2 >= 0 ? pr.n2 : pr.h2, own = pr.n2 >= 0;
       for (let i = pr.h1; i <= end && i < doc.lines; i++) {
-        const cls = ["txp-l", own ? "" : "txp-alone", i <= pr.h2 ? "txp-h" : "txp-n", i === pr.h1 ? "txp-top" : "", i === end ? "txp-bot" : "", k === cur ? "txp-cur" : ""].filter(Boolean).join(" ");
+        const cls = ["txp-l", own ? "" : "txp-alone", i <= pr.h2 ? "txp-h" : "txp-n", i === pr.h1 ? "txp-top" : "", i === end ? "txp-bot" : "", k === ck ? "txp-cur" : ""].filter(Boolean).join(" ");
         deco.push(Decoration.line({ class: cls, attributes: { "data-txp": String(k) } }).range(doc.line(i + 1).from));
       }
       // (+) stă în margine, la capătul de jos al parantezei: nu se mută cu textul când scrii

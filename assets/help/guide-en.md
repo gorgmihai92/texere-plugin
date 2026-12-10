@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.32"
-date: "Version 0.5.32 · 10 December 2026"
+version: "0.5.33"
+date: "Version 0.5.33 · 10 December 2026"
 ---
 
 ## 1. Start
@@ -266,6 +266,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.33** · 10 December 2026
+- **The bracket follows you down:** when you move the cursor onto the line where your note would continue, the bracket stays and reaches it. One line further it goes away, and what you write there is free text.
 
 **0.5.32** · 10 December 2026
 - **Your note on a highlight**, the same everywhere (the bracket, the maps, Distil): what you write right under it. If nothing is there, the paragraph after one blank line. Two blank lines mean free text.
