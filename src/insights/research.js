@@ -38,7 +38,7 @@ const linksIn = s => { const out = []; const r = /\[\[([^\]|#]+)/g; let m; while
 function parseHighlights(text, tags) {
   const lines = String(text || "").split("\n"); let i0 = 0;
   if (lines[0] === "---") { const e = lines.indexOf("---", 1); if (e > 0) i0 = e + 1; }
-  const hls = [], loose = [], heads = []; let cur = null, last = null, fence = false;
+  const hls = [], loose = [], heads = []; let cur = null, blanks = 0, fence = false;
   const tagOf = l => { const m = /^#([\p{L}\p{N}_\-]+)(?:\s+(.*))?$/u.exec(l); return m && tags.has(m[1].toLowerCase()) ? { tag: m[1].toLowerCase(), rest: m[2] || "" } : null; };
   const citeOf = (h, s) => { const id = ID_RX.exec(s); if (id && !h.id) h.id = id[1].replace(/[.,;:]+$/, ""); const pg = PAGE_RX.exec(s) || PDFPAGE_RX.exec(s); if (pg && !h.p) h.p = pg[1].replace(/\s+/g, ""); if (/\[@|\.pdf#/i.test(s)) h.cited = true; };
   const onlyCite = s => /^\s*(\[@[^\]]*\])?\s*·?\s*(!?\[\[[^\]]*\.pdf[^\]]*\]\])?\s*$/i.test(s) && /\[@|\.pdf/i.test(s);
@@ -47,20 +47,21 @@ function parseHighlights(text, tags) {
     if (/^\s*(```|~~~)/.test(l)) { fence = !fence; cur = null; continue; }
     if (fence) continue;
     const h = /^(#{1,6})\s+(.*)$/.exec(l);
-    if (h) { const lv = h[1].length; while (heads.length && heads[heads.length - 1].lv >= lv) heads.pop(); heads.push({ lv, t: plain(h[2]) }); cur = null; last = null; continue; }
-    if (!l.trim()) { cur = null; continue; }
+    if (h) { const lv = h[1].length; while (heads.length && heads[heads.length - 1].lv >= lv) heads.pop(); heads.push({ lv, t: plain(h[2]) }); cur = null; continue; }
+    if (!l.trim()) { if (cur) blanks++; continue; }
     const tg = tagOf(l.trim());
     if (tg) {
       // aceeași evidențiere pe două rânduri: al doilea are doar citarea
-      if (cur && cur.tag === tg.tag && !cur.cited && onlyCite(tg.rest)) { citeOf(cur, tg.rest); continue; }
+      if (cur && cur.tag === tg.tag && !blanks && !cur.cited && onlyCite(tg.rest)) { citeOf(cur, tg.rest); continue; }
       cur = { ln: i, tag: tg.tag, raw: tg.rest, notes: [], tlinks: linksIn(tg.rest), nlinks: [], heads: heads.map(x => x.t) };
-      citeOf(cur, tg.rest); hls.push(cur); last = cur; continue;
+      citeOf(cur, tg.rest); hls.push(cur); blanks = 0; continue;
     }
-    // un rând care nu e evidențiere: notița ta (sub evidențiere, în același bloc; altfel după ultima evidențiere din secțiune)
+    // un rând care nu e evidențiere: notița ta dacă e lipită de evidențiere, sau (când nu e nimic lipit) paragraful de după
+    // un singur rând gol; altfel e text liber (aceeași regulă ca paranteza din notă și Distilează)
     const bare = l.replace(/^\s*(?:[-*+]|\d+[.)])\s+/, "").replace(/^\s*#[\p{L}\p{N}_\-]+\s+/u, ""), note = plain(bare);
     if (!note || /^\[@[^\]]*\]$/.test(bare.trim())) continue;
-    const target = cur || last;
-    if (target) { target.notes.push(note); target.nlinks.push(...linksIn(bare)); }
+    if (cur && blanks) { if (blanks === 1 && !cur.notes.length) blanks = 0; else cur = null; }
+    if (cur) { cur.notes.push(note); cur.nlinks.push(...linksIn(bare)); }
     else loose.push({ ln: i, t: note.slice(0, 400), links: linksIn(bare), heads: heads.map(x => x.t) });
   }
   for (const h of hls) { h.t = plain(h.raw); delete h.raw; }

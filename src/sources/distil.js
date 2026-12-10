@@ -1,7 +1,7 @@
 // Texere · Sources · Distilează: evidențierile sub care n-ai scris încă nimic, una câte una.
 // Scrii una-două propoziții cu cuvintele tale; Texere le pune în nota sursei, chiar sub evidențiere (locul în care
 // scrii de obicei comentariul), cu citarea ei: „… [@citekey, p. 61]”. O evidențiere e „folosită” când sub ea e un paragraf
-// al tău (nu altă evidențiere, nu un titlu) — nu e nevoie de alte marcaje.
+// al tău (nu altă evidențiere, nu un titlu), lipit de ea sau după un singur rând gol — nu e nevoie de alte marcaje.
 // „Șterge evidențierea”: rândul iese din notă, iar evidențierea iese din pagina PDF-ului (prin PDF++; rămâne în fișier,
 // așa că „Anulează” o pune înapoi). Fără PDF++, Texere ține minte că ai șters-o și n-o mai aduce din PDF.
 // Evidențierile #word (cuvinte de reținut) nu intră: n-au nevoie de reformulare.
@@ -40,7 +40,7 @@ function parse(text) {
     if (last < 0) continue;
     // rândurile de după linkul evidențierii, în același paragraf, sunt comentariul tău (scris fără rând gol)
     const quoted = L.slice(p.s, p.e + 1).every(l => /^\s*>/.test(l));   // callout-ul PDF++ ([!PDF|…]): textul vine după link, tot în callout
-    const own = !quoted && last < p.e; if (!quoted) p.e = last;
+    const own = !quoted && last < p.e; p.e0 = p.e; if (!quoted) p.e = last;
     const body = L.slice(p.s, p.e + 1).join("\n"); LINKG.lastIndex = 0;
     const links = [...body.matchAll(LINKG)];
     p.hl = true; p.own = own;
@@ -49,7 +49,8 @@ function parse(text) {
     const tag = (/^(?:>\s*)?(?:\[![^\]]*\][+-]?\s*)?#([^\s#\[\]]+)/.exec(body) || [])[1] || "";
     p.item = { ids, tag: tag.toLowerCase(), text: clean(body), cite: (CITE.exec(body) || [])[0] || "", s: p.s, e: p.e };
   }
-  P.forEach((p, k) => { if (!p.item) return; const nx = P[k + 1]; p.item.used = !!(p.own || (nx && !nx.head && !nx.hl)); out.push(p.item); });
+  // folosită: ai scris lipit de ea, sau paragraful de după un singur rând gol e al tău (două rânduri goale: nu mai e nota ei)
+  P.forEach((p, k) => { if (!p.item) return; const nx = P[k + 1]; p.item.used = !!(p.own || (nx && !nx.head && !nx.hl && nx.s - (p.e0 ?? p.e) === 2)); out.push(p.item); });
   return out;
 }
 const pending = items => items.filter(it => !it.used && it.text && !SKIP_TAGS.has(fold(it.tag)));

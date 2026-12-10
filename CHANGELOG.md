@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.32 (10 December 2026)
+
+- **What counts as your note on a highlight**, the same everywhere (the bracket, the debate maps, Distil): what you wrote right under it, with no blank line; if nothing is there, the paragraph after one blank line. Two blank lines, or anything after that first paragraph, is free text. Before, everything up to the next highlight or heading counted.
+
 ## 0.5.31 (10 December 2026)
 
 - **The (+) stays in the margin.** It sits at the bottom end of the bracket, left of the text, so it no longer moves along while you write.

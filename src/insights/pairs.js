@@ -1,6 +1,6 @@
 // Evidențierea și nota ta, în nota de lectură:
-// A. o paranteză fină în stânga cuprinde evidențierea și rândurile socotite nota ta (aceeași regulă ca hărțile:
-//    rândurile de după evidențiere, până la următoarea evidențiere sau la un titlu). Fără notă, paranteza e punctată.
+// A. o paranteză fină în stânga cuprinde evidențierea și nota ta (aceeași regulă ca hărțile și Distilează): ce e lipit de
+//    evidențiere; dacă nu e nimic lipit, paragraful de după un singur rând gol. Două rânduri goale: nu mai e notă.
 //    Se vede doar când treci cu mouse-ul peste pasaj sau ai cursorul în el; altfel nota arată ca înainte.
 // C. tot atunci, la capătul fragmentului, un (+) mic: o căsuță în care cauți sau scrii o pagină ori un #tag; ce e nou
 //    are în dreapta „Pagină nouă” / „Etichetă nouă”. Legătura ajunge la finalul notei tale (sau al evidențierii), deci harta o preia.
@@ -12,24 +12,27 @@ const SKIP = new Set(["word", "words", "vocab", "vocabulary", "cuvant", "cuvinte
 function pairs(text, tags) {
   const L = String(text || "").split("\n"); let i0 = 0;
   if (L[0] === "---") { const e = L.indexOf("---", 1); if (e > 0) i0 = e + 1; }
-  const out = []; let cur = null, last = null, fence = false;
+  const out = []; let cur = null, blanks = 0, fence = false;
   const tagOf = l => { const m = /^#([\p{L}\p{N}_\-]+)(?:\s+(.*))?$/u.exec(l); return m && tags.has(m[1].toLowerCase()) ? { tag: m[1].toLowerCase(), rest: m[2] || "" } : null; };
   const onlyCite = s => /^\s*(\[@[^\]]*\])?\s*·?\s*(!?\[\[[^\]]*\.pdf[^\]]*\]\])?\s*$/i.test(s) && /\[@|\.pdf/i.test(s);
   for (let i = i0; i < L.length; i++) {
     const l = L[i];
     if (/^\s*(```|~~~)/.test(l)) { fence = !fence; cur = null; continue; }
     if (fence) continue;
-    if (/^#{1,6}\s/.test(l)) { cur = null; last = null; continue; }
-    if (!l.trim()) { cur = null; continue; }
+    if (/^#{1,6}\s/.test(l)) { cur = null; continue; }
+    if (!l.trim()) { if (cur) blanks++; continue; }
     const tg = tagOf(l.trim());
     if (tg) {
-      if (cur && cur.tag === tg.tag && cur.n1 < 0 && onlyCite(tg.rest)) { cur.h2 = i; continue; }   // aceeași evidențiere, rândul cu citarea
-      cur = last = { tag: tg.tag, h1: i, h2: i, n1: -1, n2: -1 }; out.push(cur); continue;
+      if (cur && cur.tag === tg.tag && !blanks && cur.n1 < 0 && onlyCite(tg.rest)) { cur.h2 = i; continue; }   // aceeași evidențiere, rândul cu citarea
+      cur = { tag: tg.tag, h1: i, h2: i, n1: -1, n2: -1 }; blanks = 0; out.push(cur); continue;
     }
+    if (!cur) continue;
     const bare = l.replace(/^\s*(?:[-*+]|\d+[.)])\s+/, "").replace(/^\s*#[\p{L}\p{N}_\-]+\s+/u, "");
-    if (!plain(bare) || /^\[@[^\]]*\]$/.test(bare.trim())) continue;
-    const t = cur || last; if (!t) continue;
-    if (t.n1 < 0) t.n1 = i; t.n2 = i;
+    if (!plain(bare) || /^\[@[^\]]*\]$/.test(bare.trim())) { if (!blanks && cur.n1 < 0) cur.h2 = i; continue; }   // doar citarea, lipită: tot evidențierea
+    // nota ta: ce e lipit de evidențiere; dacă nu e nimic lipit, paragraful de după un singur rând gol; altfel, text liber
+    if (!blanks) { if (cur.n1 < 0) cur.n1 = i; cur.n2 = i; }
+    else if (blanks === 1 && cur.n1 < 0) { cur.n1 = cur.n2 = i; blanks = 0; }
+    else cur = null;
   }
   return out;
 }
