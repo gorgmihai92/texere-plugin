@@ -2,8 +2,8 @@
 // A. o paranteză fină în stânga cuprinde evidențierea și rândurile socotite nota ta (aceeași regulă ca hărțile:
 //    rândurile de după evidențiere, până la următoarea evidențiere sau la un titlu). Fără notă, paranteza e punctată.
 //    Se vede doar când treci cu mouse-ul peste pasaj sau ai cursorul în el; altfel nota arată ca înainte.
-// C. tot atunci, la capătul fragmentului, un singur buton: „+ leagă”. O fereastră: un concept, o pagină sau #etichetă;
-//    scrie [[Concept]], [[Pagină]] sau #etichetă la finalul notei tale (sau al evidențierii), deci harta le preia imediat.
+// C. tot atunci, la capătul fragmentului: „#etichetă” și „[[pagină]]” estompate (le scrii direct în notă, cu sugestiile Obsidian)
+//    și „+ concept” (o fereastră cu conceptele hărților). Totul ajunge la finalul notei tale (sau al evidențierii), deci harta îl preia.
 const { SuggestModal } = require("obsidian");
 const { plain } = require("./research.js");
 const X = require("./text.js");
@@ -37,8 +37,7 @@ function pairs(text, tags) {
 
 // o singură fereastră: un concept (autor, teorie…), orice pagină din seif, sau #etichetă (scrii # și alegi sau inventezi una)
 class LinkPicker extends SuggestModal {
-  constructor(P, onPick) { super(P.app); this.P = P; this.onPick = onPick; this.setPlaceholder(P.T("Un concept, o pagină sau #etichetă", "A concept, a page or #tag")); this.limit = 41;
-    this.setInstructions([{ command: "#", purpose: P.T("o etichetă", "a tag") }, { command: P.T("un nume nou", "a new name"), purpose: P.T("o pagină nouă", "a new page") }, { command: "↵", purpose: P.T("leagă", "link") }]); }
+  constructor(P, onPick) { super(P.app); this.P = P; this.onPick = onPick; this.setPlaceholder(P.T("Un concept, un autor, o teorie…", "A concept, an author, a theory…")); this.limit = 41; }
   getSuggestions(q) {
     const P = this.P, k = X.fold(q.trim());
     if (q.trim().startsWith("#")) {
@@ -69,11 +68,11 @@ function pairsInit(P) {
   try { ({ ViewPlugin: VP, Decoration, WidgetType, EditorView } = require("@codemirror/view")); ({ StateEffect } = require("@codemirror/state")); } catch (e) { return; }
   const T = (a, b) => P.T(a, b), refresh = P._pairFx = StateEffect.define();
   // scrie legătura la capătul fragmentului
-  const insert = (view, pr, text) => {
+  const insert = (view, pr, text, back = 0) => {   // back: câte caractere înapoi stă cursorul (între [[ și ]])
     const doc = view.state.doc;
     // la capătul notei tale; fără notă, la capătul evidențierii (nu un rând nou: n-ar fi „nota ta”, iar un #tag la început de rând ar arăta ca o evidențiere)
     const ln = doc.line((pr.n2 >= 0 ? pr.n2 : pr.h2) + 1), sp = /\s$/.test(ln.text) ? "" : " ";
-    view.dispatch({ changes: { from: ln.to, insert: sp + text }, selection: { anchor: ln.to + sp.length + text.length }, userEvent: "input" });
+    view.dispatch({ changes: { from: ln.to, insert: sp + text }, selection: { anchor: ln.to + sp.length + text.length - back }, userEvent: "input" });
     view.focus();
   };
   const link = (view, f) => { const src = (() => { try { return view.state.field(require("obsidian").editorInfoField)?.file?.path || ""; } catch (e) { return ""; } })(); return `[[${P.app.metadataCache.fileToLinktext(f, src, true)}]]`; };
@@ -82,15 +81,16 @@ function pairsInit(P) {
     eq(o) { return o.key === this.key; }
     toDOM(view) {
       const w = document.createElement("span"); w.className = "txp-acts"; w.setAttribute("contenteditable", "false");
-      const a = document.createElement("span"); a.className = "txp-act"; a.textContent = T("+ leagă", "+ link");
-      a.title = T("Leagă pasajul de un concept, o pagină sau o #etichetă. Intră în harta conceptului.", "Link this passage to a concept, a page or a #tag. It joins the concept's map.");
-      const pr = this.pr;
-      a.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); new LinkPicker(P, x => {
+      const pr = this.pr, btn = (cls, label, tip, fn) => { const b = document.createElement("span"); b.className = cls; b.textContent = label; b.title = tip; b.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); fn(); }); w.appendChild(b); };
+      // în stânga, estompate: scrii direct în notă (# și sugestiile de etichete ale Obsidian; [[ ]] și sugestiile de pagini, o pagină nouă dacă numele nu există)
+      btn("txp-act txp-inline", T("#etichetă", "#tag"), T("Scrie o etichetă, aici în notă", "Type a tag, right here in the note"), () => insert(view, pr, "#"));
+      btn("txp-act txp-inline", T("[[pagină]]", "[[page]]"), T("Scrie numele unei pagini, aici în notă (una nouă, dacă nu există)", "Type a page name, right here in the note (a new one if it doesn't exist)"), () => insert(view, pr, "[[]]", 2));
+      // conceptele: o fereastră cu conceptele, autorii și teoriile din hărți (cu felul lor)
+      btn("txp-act", T("+ concept", "+ concept"), T("Leagă pasajul de un concept, autor sau teorie. Intră în harta lui.", "Link this passage to a concept, author or theory. It joins its map."), () => new LinkPicker(P, x => {
         if (x.tag) return insert(view, pr, "#" + x.tag);
         if (x.fresh) return insert(view, pr, `[[${x.fresh}]]`);
         const f = P.app.vault.getAbstractFileByPath(x.path); if (f) insert(view, pr, link(view, f));
-      }).open(); });
-      w.appendChild(a);
+      }).open());
       return w;
     }
     ignoreEvent() { return true; }
