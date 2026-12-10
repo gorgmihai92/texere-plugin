@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.36"
-date: "Versiunea 0.5.36 · 10 decembrie 2026"
+version: "0.5.37"
+date: "Versiunea 0.5.37 · 10 decembrie 2026"
 ---
 
 ## 1. Început
@@ -266,6 +266,9 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.37** · 10 decembrie 2026
+- **Un rând doar cu etichete** (de exemplu `#test`), lipit de nota ta, face parte din ea.
 
 **0.5.36** · 10 decembrie 2026
 - **O linie estompată leagă mereu evidențierea de nota ta**, acolo unde ai scris o notă. La hover sau cu cursorul în pasaj, se aprinde, cu (+).

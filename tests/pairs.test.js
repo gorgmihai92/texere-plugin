@@ -38,4 +38,8 @@ t(H.hls[0].notes.length === 1 && /too strong/.test(H.hls[0].notes[0]), "hărțil
 t(H.hls[1].notes.length === 0, "hărțile: două rânduri goale, fără notă");
 t(H.hls[2].notes.length === 2, "hărțile: paragraful de după un rând gol");
 t(H.loose.some(x => /Free text/.test(x.t)) && H.loose.some(x => /Not a note/.test(x.t)) && H.loose.some(x => /Then free/.test(x.t)), "restul e text liber");
+const T2 = ["#claim X [@x, p. 1]", "", "My note.", "So what #claim", "#test", "", "free"].join("\n");
+const Q = pairs(T2, tags), H2 = parseHighlights(T2, tags);
+t(Q.length === 1 && Q[0].n1 === 2 && Q[0].n2 === 4, "un rând doar cu etichete, lipit, e al notei: " + JSON.stringify(Q));
+t(H2.hls[0].notes.length === 3 && H2.hls[0].notes[2] === "#test", "hărțile: la fel");
 console.log(`${ok}/${n}`); if (ok !== n) process.exit(1);

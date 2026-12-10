@@ -58,7 +58,8 @@ function parseHighlights(text, tags) {
     }
     // un rând care nu e evidențiere: notița ta dacă e lipită de evidențiere, sau (când nu e nimic lipit) paragraful de după
     // un singur rând gol; altfel e text liber (aceeași regulă ca paranteza din notă și Distilează)
-    const bare = l.replace(/^\s*(?:[-*+]|\d+[.)])\s+/, "").replace(/^\s*#[\p{L}\p{N}_\-]+\s+/u, ""), note = plain(bare);
+    const tagOnly = /^\s*(#[\p{L}\p{N}_\-/]+\s*)+$/u.test(l);   // un rând doar cu etichete (#test) lipit de notă: tot al ei
+    const bare = l.replace(/^\s*(?:[-*+]|\d+[.)])\s+/, "").replace(/^\s*#[\p{L}\p{N}_\-]+\s+/u, ""), note = tagOnly ? l.trim() : plain(bare);
     if (!note || /^\[@[^\]]*\]$/.test(bare.trim())) continue;
     if (cur && blanks) { if (blanks === 1 && !cur.notes.length) blanks = 0; else cur = null; }
     if (cur) { cur.notes.push(note); cur.nlinks.push(...linksIn(bare)); }

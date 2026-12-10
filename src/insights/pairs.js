@@ -28,7 +28,8 @@ function pairs(text, tags) {
     }
     if (!cur) continue;
     const bare = l.replace(/^\s*(?:[-*+]|\d+[.)])\s+/, "").replace(/^\s*#[\p{L}\p{N}_\-]+\s+/u, "");
-    if (!plain(bare) || /^\[@[^\]]*\]$/.test(bare.trim())) { if (!blanks && cur.n1 < 0) cur.h2 = i; continue; }   // doar citarea, lipită: tot evidențierea
+    const tagOnly = /^\s*(#[\p{L}\p{N}_\-/]+\s*)+$/u.test(l);   // un rând doar cu etichete (#test): e tot al notei tale
+    if (!tagOnly && (!plain(bare) || /^\[@[^\]]*\]$/.test(bare.trim()))) { if (!blanks && cur.n1 < 0) cur.h2 = i; continue; }   // doar citarea, lipită: tot evidențierea
     // nota ta: ce e lipit de evidențiere; dacă nu e nimic lipit, paragraful de după un singur rând gol; altfel, text liber
     if (!blanks) { if (cur.n1 < 0) cur.n1 = i; cur.n2 = i; }
     else if (blanks === 1 && cur.n1 < 0) { cur.n1 = cur.n2 = i; blanks = 0; }
