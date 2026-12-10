@@ -23,6 +23,7 @@ const UiMixin = {
     this.addCommand({ id: "open", name: this.T("Deschide Insights", "Open Insights"), callback: () => this.openView() });
     this.addCommand({ id: "review", name: this.T("Revizuiește menționările fără link", "Review unlinked mentions"), callback: () => this.review("links") });
     this.claimsInit();
+    require("./pairs.js").pairsInit(this);
   },
   // afirmațiile fără citare, în notă: pornit / oprit (din panoul Insights și din setări)
   async claimsToggle(on) {
@@ -285,10 +286,11 @@ class InsightsView extends ItemView {
   // Scrisul: ce apare în note cât scrii (pornit / oprit dintr-un clic)
   whileWriting(w) {
     const P = this.P, T = (a, b) => P.T(a, b);
-    const s = this.sec(w, T("În timp ce scrii", "While you write"), T("Ce apare în notele tale. Toate sunt oprite la început.", "What shows in your notes. All are off to begin with."), null,
+    const s = this.sec(w, T("În timp ce scrii", "While you write"), T("Ce apare în notele tale.", "What shows in your notes."), null,
       [P.openCompanion ? { text: T("Însoțitorul scrisului", "Writing companion"), onClick: () => P.openCompanion() } : null]);
     const c = s.createDiv("txi-card txi-toggles");
     const row = (name, desc, val, fn) => new Setting(c).setName(name).setDesc(desc).addToggle(t => t.setValue(val).onChange(async v => { await fn(v); }));
+    row(T("Evidențierea și nota ta", "Highlight and your note"), T("O paranteză fină în notele de lectură; la hover, + concept, + etichetă, + pagină.", "A thin bracket in reading notes; on hover, + concept, + tag, + page."), P.settings.pairsInEditor !== false, async v => { P.settings.pairsInEditor = v; await P.saveSettings(); require("./pairs.js").pairsRefresh(P); });
     row(T("Afirmații fără citare", "Uncited claims"), T("O linie lângă paragraful care afirmă fără citare, cu ce poți cita.", "A line next to a paragraph that claims without a citation, with what you could cite."), P.settings.claimsInEditor !== false, v => P.claimsToggle(v));
     row(T("Analiza scrisului", "Writing insights"), T("Culori în margine (ce face paragraful) și cuvinte de verificat.", "Margin colors (what each paragraph does) and words to check."), P.settings.voiceInline !== false, v => P.voiceInlineToggle(v));
     row(T("Panourile conceptelor", "Concept panels"), T("Sus în nota unui concept: definițiile și unde apare în scrisul tău.", "At the top of a concept note: its definitions and where it appears in your writing."), P.settings.cpOn === true, v => P.cpToggle(v));

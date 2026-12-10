@@ -928,4 +928,4 @@ class CompanionView extends ItemView {
 }
 
 
-module.exports = { ResearchMixin, parseHighlights, paraRanges, plain, MAP_VIEW, CMP_VIEW, RESEARCH, HAS_CITE };
+module.exports = { ResearchMixin, ConceptPicker, parseHighlights, paraRanges, plain, MAP_VIEW, CMP_VIEW, RESEARCH, HAS_CITE };

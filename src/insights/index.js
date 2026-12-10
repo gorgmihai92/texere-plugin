@@ -12,7 +12,7 @@ const { advanced, pickFolder } = require("../shared/util");
 const { ModuleHost } = require("../shared/host");
 
 // puține lucruri pornite de la început: liniile din notă și recenzia săptămânii se pornesc din setări; panourile stau strânse
-const DEFAULTS = { claimsInEditor: false, weekly: false, voiceInline: false, wsOpen: false, cpOpen: false };
+const DEFAULTS = { pairsInEditor: true, claimsInEditor: false, weekly: false, voiceInline: false, wsOpen: false, cpOpen: false };
 // setări care nu mai există (acum sunt fixe sau recunoscute singure)
 const GONE = ["streakMin", "targetKey", "countExclude", "scanQuotes", "scanTargets", "autoScan", "minTerm", "claimFolders", "pairFolder"];
 const SCAN_MIN = 30;
@@ -111,7 +111,9 @@ class InsightsSettingTab extends PluginSettingTab {
       s.addDropdown(d => { d.addOption("", T("Alege un folder…", "Choose a folder…")); for (const f of P.vaultFolders()) if (!cur.includes(f)) d.addOption(f, f); d.onChange(async v => { if (!v) return; P.settings[key] = [...cur, v]; await save(); redraw(); }); });
     };
     // cât scrii: ce apare în note (singurul loc unde le pornești; pagina Insights arată doar ce e pornit)
-    new Setting(body).setName(T("În timp ce scrii", "While you write")).setDesc(T("Ce apare în notele tale; oprit de la început.", "What shows in your notes; off until you turn it on.")).setHeading();
+    new Setting(body).setName(T("În timp ce scrii", "While you write")).setDesc(T("Ce apare în notele tale.", "What shows in your notes.")).setHeading();
+    new Setting(body).setName(T("Evidențierea și nota ta", "Highlight and your note")).setDesc(T("În notele de lectură: o paranteză fină cuprinde evidențierea și ce ai scris sub ea (punctată, dacă n-ai scris nimic). La hover: + concept, + etichetă, + pagină.", "In reading notes: a thin bracket around a highlight and what you wrote under it (dotted if you wrote nothing). On hover: + concept, + tag, + page."))
+      .addToggle(t => t.setValue(P.settings.pairsInEditor !== false).onChange(async v => { P.settings.pairsInEditor = v; await P.saveSettings(); require("./pairs.js").pairsRefresh(P); }));
     new Setting(body).setName(T("Afirmații fără citare", "Uncited claims")).setDesc(T("În notele proiectelor: o linie portocalie lângă paragraful care afirmă ceva fără citare și referința pe care o poți cita.", "In your projects' notes: an orange line next to a paragraph that makes a claim without a citation, and a reference you could cite."))
       .addToggle(t => t.setValue(P.settings.claimsInEditor !== false).onChange(async v => { await P.claimsToggle(v); }));
     new Setting(body).setName(T("Analiza scrisului", "Writing insights")).setDesc(T("Culorile din margine (ce face fiecare paragraf) și cuvintele de verificat.", "Margin colors (what each paragraph does) and words to check."))
