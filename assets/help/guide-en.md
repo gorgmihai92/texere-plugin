@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.35"
-date: "Version 0.5.35 · 10 December 2026"
+version: "0.5.36"
+date: "Version 0.5.36 · 10 December 2026"
 ---
 
 ## 1. Start
@@ -112,7 +112,7 @@ How it works:
 | orange | `#definition` | definitions |
 | grey | `#word` | terms to remember |
 
-**Why it helps**: in an ordinary PDF reader, highlights stay in the file. Here they become notes you can search across all your readings, for example everything you marked `#disagree`. The colour you choose while reading is already a first judgement about the text. Under each passage you can write one or two sentences in your own words (**Distil**, from the home page), so that when you start writing, your material is already sorted and cited. Your note is what you write right under the passage or, if nothing is there, the paragraph after one blank line. When you hover over the passage, a thin bracket shows what counts as your note, and the (+) in the margin links it to a page or a tag.
+**Why it helps**: in an ordinary PDF reader, highlights stay in the file. Here they become notes you can search across all your readings, for example everything you marked `#disagree`. The colour you choose while reading is already a first judgement about the text. Under each passage you can write one or two sentences in your own words (**Distil**, from the home page), so that when you start writing, your material is already sorted and cited. Your note is what you write right under the passage or, if nothing is there, the paragraph after one blank line. A faint line joins the passage and your note, and when you hover over it, it lights up to show what counts as your note, and the (+) in the margin links it to a page or a tag.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/own-words.mp4" title="Writing a sentence in your own words under a passage" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
 
@@ -266,6 +266,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.36** · 10 December 2026
+- **A faint line always joins a highlight and your note**, where you've written one. On hover or with your cursor in the passage it lights up, with the (+).
 
 **0.5.35** · 10 December 2026
 - **The link goes where the (+) is:** on the line where you opened it, not the one above.

@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.35"
-date: "Versiunea 0.5.35 · 10 decembrie 2026"
+version: "0.5.36"
+date: "Versiunea 0.5.36 · 10 decembrie 2026"
 ---
 
 ## 1. Început
@@ -112,7 +112,7 @@ Cum funcționează:
 | portocaliu | `#definition` | definiții |
 | gri | `#word` | termeni de reținut |
 
-**Avantaje**: într-un cititor de PDF obișnuit, sublinierile rămân în fișier. Aici devin notițe pe care le poți căuta în toate lecturile, de exemplu tot ce ai marcat cu `#disagree`. Culoarea pe care o alegi în timp ce citești este deja o primă judecată asupra textului. Sub fiecare pasaj poți scrie una sau două propoziții cu cuvintele tale (**Distilează**, din pagina de pornire), astfel că atunci când începi să scrii, materialul este deja sortat și citat. Nota ta e ce scrii lipit de pasaj sau, dacă nu e nimic lipit, paragraful de după un singur rând gol. Când treci peste pasaj, o paranteză fină îți arată ce se socotește notă, iar (+) din margine îl leagă de o pagină sau o etichetă.
+**Avantaje**: într-un cititor de PDF obișnuit, sublinierile rămân în fișier. Aici devin notițe pe care le poți căuta în toate lecturile, de exemplu tot ce ai marcat cu `#disagree`. Culoarea pe care o alegi în timp ce citești este deja o primă judecată asupra textului. Sub fiecare pasaj poți scrie una sau două propoziții cu cuvintele tale (**Distilează**, din pagina de pornire), astfel că atunci când începi să scrii, materialul este deja sortat și citat. Nota ta e ce scrii lipit de pasaj sau, dacă nu e nimic lipit, paragraful de după un singur rând gol. O linie estompată leagă pasajul de nota ta, iar când treci peste el se aprinde și îți arată ce se socotește notă, iar (+) din margine îl leagă de o pagină sau o etichetă.
 
 <video src="https://raw.githubusercontent.com/gorgmihai92/texere-plugin/main/docs/clips/own-words.mp4" title="Scrii o propoziție cu cuvintele tale sub un pasaj" autoplay muted loop playsinline style="width:100%;border-radius:8px"></video>
 
@@ -266,6 +266,9 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.36** · 10 decembrie 2026
+- **O linie estompată leagă mereu evidențierea de nota ta**, acolo unde ai scris o notă. La hover sau cu cursorul în pasaj, se aprinde, cu (+).
 
 **0.5.35** · 10 decembrie 2026
 - **Legătura ajunge unde e (+):** pe rândul pe care l-ai deschis, nu pe cel de deasupra.

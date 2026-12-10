@@ -1,6 +1,6 @@
 {
   "name": "texere",
-  "version": "0.5.35",
+  "version": "0.5.36",
   "private": true,
   "description": "Texere — research vault plugin for Obsidian: references, citations, PDF annotations, export and insights.",
   "main": "main.js",
