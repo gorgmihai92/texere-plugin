@@ -2,6 +2,12 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.25 (10 December 2026)
+
+- **A new home page.** At the top, a greeting with the day and what you wrote today (words and streak, one click to your writing stats); “Welcome to Texere” and the first steps stay while you're starting out. Then **Continue** (your last 4 notes, with their folder), **Your ideas** (3 concepts, each opening its map) and **To tidy**: one quiet line of links instead of three boxes (annotations without your words, references to rename, PDFs in the Inbox, links and names to check).
+- **Send feedback** in the (+) menu, in Settings → About and in the command palette: a problem or an improvement, your message, your name and email if you want. It goes straight to George, with the Texere, Obsidian and system versions (nothing from your notes).
+- **Your highlight and your note, marked in reading notes.** A thin bracket on the left joins a highlight and the lines that count as your note on it (the same rule the debate maps use: what you wrote under it, up to the next highlight or heading). Dotted means you haven't written anything yet. Hover over it for **+ concept · + tag · + page**: they add `[[Concept]]`, `#tag` or `[[Page]]` at the end of your note (or of the highlight), so the passage joins that concept's map. Can be turned off in Settings → Insights.
+
 ## 0.5.24 (10 December 2026)
 
 - **A lighter home page.** “Your ideas” is one short block: one line per idea (the name, then its annotations and disagreements, right-aligned), “All →” to Insights, and one small line under it only for what has something to say (words written today, a streak of more than a day, how many things to tidy, each a link). Gone from the home page: the writing-style line, the separate words row, the tidy box, and the discipline notes themselves (e.g. *Philosophy*) as ideas, too broad to be one. The welcome text is one line.

@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.24"
-date: "Version 0.5.24 · 10 December 2026"
+version: "0.5.25"
+date: "Version 0.5.25 · 10 December 2026"
 ---
 
 ## 1. Start
@@ -266,6 +266,11 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.25** · 10 December 2026
+- **A new home page:** a greeting with the day and what you wrote today, then Continue (your last notes), Your ideas and one “To tidy” line.
+- **Send feedback** from the (+) menu: a problem or an improvement, straight to George.
+- **Your highlight and your note, marked:** a thin bracket joins a highlight and your note on it (dotted if you haven't written anything yet). On hover: + concept, + tag, + page, so the passage joins that concept's map.
 
 **0.5.24** · 10 December 2026
 - **A lighter home page:** your ideas one per line, and under them one small line, only with what has something to say.
