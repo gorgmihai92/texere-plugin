@@ -139,7 +139,8 @@ function pairsInit(P) {
         const cls = ["txp-l", own ? "" : "txp-alone", i <= pr.h2 ? "txp-h" : "txp-n", i === pr.h1 ? "txp-top" : "", i === end ? "txp-bot" : "", k === cur ? "txp-cur" : ""].filter(Boolean).join(" ");
         deco.push(Decoration.line({ class: cls, attributes: { "data-txp": String(k) } }).range(doc.line(i + 1).from));
       }
-      if (end < doc.lines) deco.push(Decoration.widget({ widget: new Acts(pr, `${pr.h1}:${pr.h2}:${pr.n2}`), side: 1 }).range(doc.line(end + 1).to));
+      // (+) stă în margine, la capătul de jos al parantezei: nu se mută cu textul când scrii
+      if (end < doc.lines) deco.push(Decoration.widget({ widget: new Acts(pr, `${pr.h1}:${pr.h2}:${pr.n2}`), side: -1 }).range(doc.line(end + 1).from));
     });
     return Decoration.set(deco, true);
   };

@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.30"
-date: "Version 0.5.30 · 10 December 2026"
+version: "0.5.31"
+date: "Version 0.5.31 · 10 December 2026"
 ---
 
 ## 1. Start
@@ -266,6 +266,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.31** · 10 December 2026
+- **The (+) stays in the margin**, at the end of the bracket, and no longer moves while you write. The bracket looks the same on hover and with your cursor in the passage.
 
 **0.5.30** · 10 December 2026
 - **One small (+)** at the end of a passage: a little box where you search or type a page or a tag. New ones say **New page** or **New tag** on the right.
