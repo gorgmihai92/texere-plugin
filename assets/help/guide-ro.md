@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.33"
-date: "Versiunea 0.5.33 · 10 decembrie 2026"
+version: "0.5.34"
+date: "Versiunea 0.5.34 · 10 decembrie 2026"
 ---
 
 ## 1. Început
@@ -266,6 +266,9 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.34** · 10 decembrie 2026
+- **Ajungi la (+):** când duci mouse-ul de la text spre (+) din margine, nu mai dispare.
 
 **0.5.33** · 10 decembrie 2026
 - **Paranteza te urmează în jos:** când cobori cu cursorul pe rândul unde ar continua nota ta, paranteza rămâne și ajunge până acolo. Un rând mai jos dispare, iar ce scrii acolo e text liber.

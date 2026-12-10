@@ -177,8 +177,9 @@ function pairsInit(P) {
       }
     }, { decorations: v => v.decorations }),
     EditorView.domEventHandlers({
-      mouseover(e, view) { const ln = e.target?.closest?.(".cm-line"); hover(view, ln?.getAttribute("data-txp") ?? null); },
-      mouseleave(e, view) { hover(view, null); },
+      // ieși din pasaj (spre (+) din margine, de exemplu): paranteza mai stă o clipă, ca să ajungi la (+)
+      mouseover(e, view) { const k = e.target?.closest?.(".cm-line")?.getAttribute("data-txp") ?? null; clearTimeout(view._txpT); if (k != null) hover(view, k); else view._txpT = setTimeout(() => hover(view, null), 500); },
+      mouseleave(e, view) { clearTimeout(view._txpT); view._txpT = setTimeout(() => hover(view, null), 500); },
     }),
   ]);
 }
