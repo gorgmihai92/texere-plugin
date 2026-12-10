@@ -1387,3 +1387,15 @@ body.tx-pdf-hand .pdf-plus-color-palette-item.is-active{background-color:transpa
 .txh-ins-foot { margin-top: 6px; font-size: var(--font-ui-smaller); color: var(--text-faint); }
 .txh-ins-foot a { color: var(--text-faint); cursor: pointer; text-decoration: none; }
 .txh-ins-foot a:hover { color: var(--text-accent); }
+/* pagina principală, 0.5.25: salutul cu ziua și scrisul de azi; „De pus în ordine” într-un singur rând */
+.texere-home .txh-desc a.txh-today{color:var(--text-muted);text-decoration:none}
+.texere-home .txh-desc a.txh-today:hover{color:var(--text-accent)}
+.texere-home .txh-todo{font-size:var(--font-ui-small);color:var(--text-faint);line-height:1.7}
+.texere-home .txh-todo a{color:var(--text-muted);text-decoration:none}
+.texere-home .txh-todo a:hover{color:var(--text-accent)}
+/* ideile și „Continuă” arată la fel: același rând, aceeași greutate, același hover */
+.texere-home .txh-idea{padding:5px 6px;margin:0 -6px;border-radius:6px}
+.texere-home .txh-idea:hover{background:var(--background-modifier-hover)}
+.texere-home .txh-idea-n{font-weight:var(--font-normal)}
+.texere-home .txh-idea:hover .txh-idea-n{color:var(--text-normal)}
+.texere-home .txh-idea.is-empty:hover{background:none}

@@ -811,9 +811,20 @@ module.exports = class Texere extends Plugin {
     if (page !== "home") { this.renderPanel(page, area, leaf); return; }
     const inner = area.createDiv("txh-inner");
     const redraw = () => setTimeout(() => this.notify(), 400);
-    // 1. bun venit: ce e Texere, într-o propoziție
-    inner.createDiv({ cls: "txh-hi", text: T("Bun venit în Texere", "Welcome to Texere") });
-    inner.createDiv({ cls: "txh-desc", text: T("Referințele, lectura și scrisul tău, într-un singur loc.", "Your references, reading and writing, in one place.") });   // pașii îi arată „Primii pași”
+    // 1. sus: cât ești la început, ce e Texere într-o propoziție; apoi un salut, ziua și scrisul de azi (un clic: statistica scrisului)
+    const I = this.mod("insights"); let H = null; try { H = I?.homeData?.() || null; } catch (e) {}
+    const hr = new Date().getHours();
+    inner.createDiv({ cls: "txh-hi", text: fw ? T("Bun venit în Texere", "Welcome to Texere") : hr < 5 || hr >= 18 ? T("Bună seara", "Good evening") : hr < 11 ? T("Bună dimineața", "Good morning") : T("Bună ziua", "Good afternoon") });
+    const sub = inner.createDiv("txh-desc");
+    if (fw) sub.setText(T("Referințele, lectura și scrisul tău, într-un singur loc.", "Your references, reading and writing, in one place."));
+    else {
+      const day = new Date().toLocaleDateString(this.en ? "en-GB" : "ro-RO", { weekday: "long", day: "numeric", month: "long" });
+      sub.appendText(day.charAt(0).toUpperCase() + day.slice(1));
+      const bits = [];
+      if (H?.words) bits.push(this.en ? `${H.words.toLocaleString("en-GB")} ${H.words === 1 ? "word" : "words"} today` : H.words === 1 ? "un cuvânt azi" : `${H.words.toLocaleString("ro-RO")}${(H.words % 100 === 0 || H.words % 100 >= 20) ? " de" : ""} cuvinte azi`);
+      if (H?.streak > 1) bits.push(T(`${H.streak} zile la rând`, `${H.streak}-day streak`));
+      if (bits.length) { sub.appendText(" · "); const a = sub.createEl("a", { cls: "txh-today", href: "#", text: bits.join(" · ") }); a.addEventListener("click", e => { e.preventDefault(); H.writing(); }); }
+    }
     // 2. o versiune nouă a lui Texere (core/updater.js): se instalează doar când apeși „Actualizează”; ✕ o sare pe asta
     // (deschizi pagina de pornire: dacă n-am mai întrebat GitHub de 10 minute, întreb acum, în fundal; rândul apare când vine răspunsul)
     try { this.updater?.soon(); } catch (e) {}
@@ -847,47 +858,39 @@ module.exports = class Texere extends Plugin {
     }
     // 3a. prima săptămână: patru pași care se bifează singuri când îi faci; dispare când sunt gata (sau când o ascunzi)
     if (fw) this.firstWeekBox(inner, leaf, fw);
-    // 3a'. evidențierile sub care n-ai scris încă nimic (Texere · Sources → Distilează)
-    if (distilN) {
-      inner.createDiv({ cls: "txh-label", text: T("Lectură", "Reading") });
-      const r = inner.createDiv("txh-row");
-      r.createSpan({ text: distilN === 1 ? T("1 adnotare încă fără cuvintele tale", "1 annotation still without your words") : T(`${distilN} adnotări încă fără cuvintele tale`, `${distilN} annotations still without your words`) });
-      r.createEl("button", { text: T("Distilează", "Distil") }).addEventListener("click", () => this.goPage(leaf, "distil"));
-    }
-    // 3a''. surse care ar putea primi nume „Autor An – Titlu” (în locul ferestrei care apărea singură la pornire); ✕ o ascunde până apar altele
-    try {
-      const src = this.mod("sources")?.sources, n = (leaf.__txPage || "home") === "home" && src?.tidyPlan ? src.tidyPlan().length : 0;
-      if (n && n > (this.settings.tidyHide || 0)) {
-        inner.createDiv({ cls: "txh-label", text: T("Referințe", "References") });
-        const r = inner.createDiv("txh-row");
-        r.createSpan({ text: n === 1 ? T("O referință poate primi un nume „Autor An – Titlu”", "1 reference could get an “Author Year – Title” name") : T(`${n} referințe pot primi nume „Autor An – Titlu”`, `${n} references could get “Author Year – Title” names`) });
-        const acts = r.createDiv("txh-row-acts");
-        acts.createEl("button", { text: T("Redenumește", "Rename") }).addEventListener("click", () => src.tidy());
-        const x = acts.createEl("button", { cls: "clickable-icon txh-x" }); x.setAttr?.("aria-label", T("Nu acum", "Not now")); try { setIcon(x, "x"); } catch (e) { x.setText("×"); }
-        x.addEventListener("click", async () => { this.settings.tidyHide = n; await this.save(); this.renderHome(leaf); });
-      }
-    } catch (e) { console.warn("Texere: numele referințelor", e); }
-    // 3b. Texere · Insights (dacă e pornit): cât ai scris azi, menționările fără link, ideea zilei
-    try { const I = this.mod("insights"); if (I?.homeSection) I.homeSection(inner, leaf); } catch (e) { console.error("Texere: Insights în tab-ul nou", e); }
-    // 4. ultimele 5 fișiere deschise, cu folderul și când le-ai deschis sau schimbat ultima dată
+    // 4. Continuă: ultimele 4 fișiere deschise, cu folderul și când le-ai deschis sau schimbat ultima dată
     let opened = {}; try { opened = this.app.loadLocalStorage("texere-opened") || {}; } catch (e) {}
-    const recent = this.app.workspace.getLastOpenFiles().map(p => this.app.vault.getAbstractFileByPath(p)).filter(f => f instanceof TFile && !/^(csl|json)$/i.test(f.extension) && (opened[f.path] || (f.stat?.mtime || 0) - (f.stat?.ctime || 0) > 5000)).slice(0, 5);   // nu și ce a creat Texere (harta, șabloanele) fără să fi deschis   // nu și stilurile sau bibliografia (le creează Texere)
+    const recent = this.app.workspace.getLastOpenFiles().map(p => this.app.vault.getAbstractFileByPath(p)).filter(f => f instanceof TFile && !/^(csl|json)$/i.test(f.extension) && (opened[f.path] || (f.stat?.mtime || 0) - (f.stat?.ctime || 0) > 5000)).slice(0, 4);   // nu și ce a creat Texere (harta, șabloanele) fără să fi deschis; nu și stilurile sau bibliografia
     if (recent.length) {
-      inner.createDiv({ cls: "txh-label", text: T("Recente", "Recent") });
+      inner.createDiv({ cls: "txh-label", text: T("Continuă", "Continue") });
       const ul = inner.createDiv("txh-recent");
       for (const f of recent) {
         const a = ul.createEl("a", { cls: "txh-file", href: "#" });
         a.createSpan({ cls: "txh-fname", text: f.extension === "md" ? f.basename : f.name });
         const meta = a.createSpan("txh-fmeta"), op = opened[f.path] || 0, ed = f.stat?.mtime || 0, when = Math.max(op, ed);
-        if (f.parent && f.parent.path !== "/") meta.createSpan({ cls: "txh-fdir", text: f.parent.path });
+        if (f.parent && f.parent.path !== "/") { const d = meta.createSpan({ cls: "txh-fdir", text: f.parent.name }); d.title = f.parent.path; }   // doar folderul în care e; calea întreagă la hover
         if (when) { const w = meta.createSpan({ cls: "txh-ftime", text: this.ago(when) }); w.title = (op >= ed ? T("Deschis ", "Opened ") : T("Schimbat ", "Edited ")) + new Date(when).toLocaleString(this.en ? "en-GB" : "ro-RO"); }
         a.addEventListener("click", e => { e.preventDefault(); (e.metaKey || e.ctrlKey ? this.app.workspace.getLeaf("tab") : leaf).openFile(f); });
         a.addEventListener("auxclick", e => { if (e.button === 1) { e.preventDefault(); this.app.workspace.getLeaf("tab").openFile(f); } });
       }
     }
-    // 5. doar dacă ai PDF-uri care așteaptă în Inbox (un clic: „PDF-uri fără sursă”); numărul surselor nu mai apare
-    if (pdfs) { const ft = inner.createDiv("txh-foot"); const a = ft.createEl("a", { href: "#", text: pdfs === 1 ? T("1 PDF în Inbox", "1 PDF in Inbox") : T(`${pdfs} PDF-uri în Inbox`, `${pdfs} PDFs in Inbox`) }); a.addEventListener("click", e => { e.preventDefault(); this.mod("sources")?.sources?.uncataloged?.(); }); }
-    // 6. „Susține Texere”: un link mic, doar dacă există un link de susținere (fără ferestre, fără amintiri)
+    // 5. ideile tale (Texere · Insights): trei concepte, fiecare cu harta lui la un clic
+    try { if (I?.homeSection) I.homeSection(inner, leaf, { quietEmpty: !!fw }); } catch (e) { console.error("Texere: Insights în pagina principală", e); }
+    // 6. De pus în ordine: un singur rând de linkuri, doar ce are ceva de spus (adnotări fără cuvintele tale, nume de referințe, PDF-uri în Inbox, legături și nume)
+    const todo = [];
+    if (distilN) todo.push([distilN === 1 ? T("1 adnotare fără cuvintele tale", "1 annotation without your words") : T(`${distilN} adnotări fără cuvintele tale`, `${distilN} annotations without your words`), () => this.goPage(leaf, "distil")]);
+    try {
+      const src = this.mod("sources")?.sources, n = src?.tidyPlan ? src.tidyPlan().length : 0;
+      if (n && n > (this.settings.tidyHide || 0)) todo.push([n === 1 ? T("1 referință de redenumit", "1 reference to rename") : T(`${n} referințe de redenumit`, `${n} references to rename`), () => src.tidy()]);
+    } catch (e) { console.warn("Texere: numele referințelor", e); }
+    if (pdfs) todo.push([pdfs === 1 ? T("1 PDF în Inbox", "1 PDF in Inbox") : T(`${pdfs} PDF-uri în Inbox`, `${pdfs} PDFs in Inbox`), () => this.mod("sources")?.sources?.uncataloged?.()]);
+    if (H?.tidy) todo.push([T(`${H.tidy} legături și nume de verificat`, `${H.tidy} links and names to check`), () => H.review()]);
+    if (todo.length) {
+      inner.createDiv({ cls: "txh-label", text: T("De pus în ordine", "To tidy") });
+      const ln = inner.createDiv("txh-todo");
+      todo.forEach(([t, fn], i) => { if (i) ln.appendText(" · "); const a = ln.createEl("a", { href: "#", text: t }); a.addEventListener("click", e => { e.preventDefault(); fn(); }); });
+    }
+    // 7. „Susține Texere”: un link mic, doar dacă există un link de susținere (fără ferestre, fără amintiri)
     if (FUNDING_URL) { const ft = inner.createDiv("txh-foot txh-support"); const a = ft.createEl("a", { href: "#", text: T("Susține Texere", "Support Texere") }); a.addEventListener("click", e => { e.preventDefault(); window.open(FUNDING_URL); }); }
   }
 

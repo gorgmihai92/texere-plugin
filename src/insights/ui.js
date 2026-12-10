@@ -54,13 +54,13 @@ const UiMixin = {
     await this.app.workspace.getLeaf("tab").openFile(f);
   },
   // ——— secțiunea din tab-ul nou (o desenează Texere · The Researcher's Vault, dacă Insights e pornit) ———
-  homeSection(parent, leaf) {
-    // un singur bloc, scurt: ideile (câte un rând fiecare, cu harta la un clic) și, dedesubt, un rând mic: scrisul de azi și ce e de pus în ordine
-    const T = (a, b) => this.T(a, b), en = this.en, d = this.totals("day"), st = this.streak(), un = this.visibleUnlinked();
+  // pagina principală: ideile (câte un rând fiecare, cu harta la un clic); scrisul de azi și ce e de pus în ordine le arată pagina, din homeData()
+  homeSection(parent, leaf, opt = {}) {
+    const T = (a, b) => this.T(a, b), en = this.en, ideas = this.ideas?.(3) || [];
+    if (!ideas.length && opt.quietEmpty) return;   // cât timp ai primii pași, fără rândul gol
     const box = parent.createDiv("txh-ins");
     const hd = box.createDiv("txh-ins-hd"); el(hd, "div", "txh-label", T("Ideile tale", "Your ideas"));
-    const all = hd.createEl("a", { cls: "txh-ins-all", text: T("Toate →", "All →") }); all.addEventListener("click", () => this.openView());
-    const ideas = this.ideas?.(3) || [];
+    if (ideas.length) { const all = hd.createEl("a", { cls: "txh-ins-all", text: T("Toate →", "All →") }); all.addEventListener("click", () => { this._insTab = "ideas"; this.openView(); }); }
     for (const x of ideas) {
       const r = box.createDiv("txh-idea"); r.title = T("Harta dezbaterii", "Debate map");
       r.createSpan({ cls: "txh-idea-n", text: x.name });
@@ -68,13 +68,16 @@ const UiMixin = {
       r.addEventListener("click", () => this.openMap(x.path));
     }
     if (!ideas.length) box.createDiv({ cls: "txh-idea is-empty", text: T("Când evidențiezi pasaje despre un concept, aici apare harta lui: ce spun toate lecturile tale despre el.", "When you highlight passages about a concept, its map shows up here: what all your readings say about it.") });
-    // rândul mic: doar ce are ceva de spus
-    const ns = (this.names || []).length, as = (this.aliasSugg || []).length, ds = (this.duplicates || []).length, tidy = un.length + ns + as + ds;
-    const bits = [];
-    if (d.t) bits.push([T(`${fmt(d.t, en)} cuvinte scrise azi`, `${fmt(d.t, en)} words written today`), () => { this._insTab = "writing"; this.openView(); }]);
-    if (st.now > 1) bits.push([T(`${st.now} zile la rând`, `${st.now}-day streak`), () => { this._insTab = "writing"; this.openView(); }]);
-    if (tidy) bits.push([T(`${tidy} de pus în ordine`, `${tidy} to tidy`), () => this.review(un.length ? "links" : ns ? "names" : as ? "aliases" : "dups")]);
-    if (bits.length) { const f = box.createDiv("txh-ins-foot"); bits.forEach(([t, fn], i) => { if (i) f.appendText(" · "); const a = f.createEl("a", { text: t }); a.addEventListener("click", fn); }); }
+  },
+  // ce scrie pagina principală sub salut (cuvintele de azi, zilele la rând) și în „De pus în ordine” (legături, nume, aliasuri, dubluri)
+  homeData() {
+    const d = this.totals("day"), st = this.streak(), un = this.visibleUnlinked();
+    const ns = (this.names || []).length, as = (this.aliasSugg || []).length, ds = (this.duplicates || []).length;
+    return {
+      words: d.t || 0, streak: st.now || 0, tidy: un.length + ns + as + ds,
+      writing: () => { this._insTab = "writing"; this.openView(); },
+      review: () => this.review(un.length ? "links" : ns ? "names" : as ? "aliases" : "dups"),
+    };
   },
 
   // ——— afirmațiile fără citare, în notă: o linie subțire la stânga paragrafului și sursa pe care ai putea-o cita ———
