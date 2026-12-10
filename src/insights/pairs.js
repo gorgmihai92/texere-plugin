@@ -1,9 +1,10 @@
 // Evidențierea și nota ta, în nota de lectură:
 // A. o paranteză fină în stânga cuprinde evidențierea și rândurile socotite nota ta (aceeași regulă ca hărțile:
 //    rândurile de după evidențiere, până la următoarea evidențiere sau la un titlu). Fără notă, paranteza e punctată.
-// C. la hover, la capătul fragmentului: „+ concept · + etichetă · + pagină”. Scriu [[Concept]], #etichetă sau [[Pagină]]
-//    la finalul notei tale (sau al evidențierii, dacă n-ai scris încă nimic), deci harta le preia imediat.
-const { FuzzySuggestModal, SuggestModal } = require("obsidian");
+//    Se vede doar când treci cu mouse-ul peste pasaj sau ai cursorul în el; altfel nota arată ca înainte.
+// C. tot atunci, la capătul fragmentului, un singur buton: „+ leagă”. O fereastră: un concept, o pagină sau #etichetă;
+//    scrie [[Concept]], [[Pagină]] sau #etichetă la finalul notei tale (sau al evidențierii), deci harta le preia imediat.
+const { SuggestModal } = require("obsidian");
 const { plain } = require("./research.js");
 const X = require("./text.js");
 const SKIP = new Set(["word", "words", "vocab", "vocabulary", "cuvant", "cuvinte"]);
@@ -34,24 +35,28 @@ function pairs(text, tags) {
   return out;
 }
 
-// etichetele din seif, plus cea pe care o scrii (dacă e nouă)
-class TagPicker extends SuggestModal {
-  constructor(P, onPick) { super(P.app); this.P = P; this.onPick = onPick; this.setPlaceholder(P.T("O etichetă (scrie una nouă sau alege)", "A tag (type a new one or pick)")); }
+// o singură fereastră: un concept (autor, teorie…), orice pagină din seif, sau #etichetă (scrii # și alegi sau inventezi una)
+class LinkPicker extends SuggestModal {
+  constructor(P, onPick) { super(P.app); this.P = P; this.onPick = onPick; this.setPlaceholder(P.T("Un concept, o pagină sau #etichetă", "A concept, a page or #tag")); this.limit = 40; }
   getSuggestions(q) {
-    const all = Object.entries(this.app.metadataCache.getTags?.() || {}).map(([t, n]) => ({ t: t.replace(/^#/, ""), n })).sort((a, b) => b.n - a.n);
-    const k = X.fold(q.trim().replace(/^#/, "")), hit = all.filter(x => X.fold(x.t).includes(k)).slice(0, 30);
-    const typed = q.trim().replace(/^#/, "").replace(/\s+/g, "-").replace(/[^\p{L}\p{N}_\-/]/gu, "");
-    return typed && !hit.some(x => x.t === typed) ? [{ t: typed, n: 0, isNew: true }, ...hit] : hit;
+    const P = this.P, k = X.fold(q.trim());
+    if (q.trim().startsWith("#")) {
+      const all = Object.entries(this.app.metadataCache.getTags?.() || {}).map(([t, n]) => ({ tag: t.replace(/^#/, ""), n })).sort((a, b) => b.n - a.n);
+      const kk = X.fold(q.trim().slice(1)), hit = all.filter(x => X.fold(x.tag).includes(kk)).slice(0, 30);
+      const typed = q.trim().slice(1).replace(/\s+/g, "-").replace(/[^\p{L}\p{N}_\-/]/gu, "");
+      return typed && !hit.some(x => x.tag === typed) ? [{ tag: typed, n: 0, isNew: true }, ...hit] : hit;
+    }
+    const { kindOf } = require("./research.js"), terms = (P.termEntries?.() || []).map(e => ({ path: e.path, name: P.termOf(e.path) }));
+    const seen = new Set(terms.map(t => t.path)), match = n => !k || X.fold(n).includes(k);
+    const cs = terms.filter(t => match(t.name)).sort((a, b) => (X.fold(a.name).startsWith(k) ? 0 : 1) - (X.fold(b.name).startsWith(k) ? 0 : 1) || a.name.length - b.name.length).slice(0, 25).map(t => ({ ...t, kind: kindOf?.(P, t.path) || "" }));
+    const ps = k ? this.app.vault.getMarkdownFiles().filter(f => !seen.has(f.path) && match(f.basename)).slice(0, 15).map(f => ({ path: f.path, name: f.basename, kind: f.parent?.name || "" })) : [];
+    return [...cs, ...ps];
   }
-  renderSuggestion(x, el) { el.setText("#" + x.t + (x.isNew ? this.P.T("  · nouă", "  · new") : x.n ? `  (${x.n})` : "")); }
-  onChooseSuggestion(x) { this.onPick(x.t); }
-}
-// orice notă din seif (nu PDF-uri)
-class PagePicker extends FuzzySuggestModal {
-  constructor(P, onPick) { super(P.app); this.P = P; this.onPick = onPick; this.setPlaceholder(P.T("O pagină din seif", "A page in your vault")); }
-  getItems() { return this.app.vault.getMarkdownFiles().sort((a, b) => (b.stat?.mtime || 0) - (a.stat?.mtime || 0)); }
-  getItemText(f) { return f.path.replace(/\.md$/, ""); }
-  onChooseItem(f) { this.onPick(f); }
+  renderSuggestion(x, el) {
+    if (x.tag) { el.setText("#" + x.tag + (x.isNew ? this.P.T("  · nouă", "  · new") : "")); return; }
+    el.createSpan({ text: x.name }); if (x.kind) el.createSpan({ cls: "txp-kind", text: "  " + x.kind });
+  }
+  onChooseSuggestion(x) { this.onPick(x); }
 }
 
 function pairsInit(P) {
@@ -72,33 +77,42 @@ function pairsInit(P) {
     eq(o) { return o.key === this.key; }
     toDOM(view) {
       const w = document.createElement("span"); w.className = "txp-acts"; w.setAttribute("contenteditable", "false");
-      const add = (label, tip, fn) => { const a = document.createElement("span"); a.className = "txp-act"; a.textContent = label; a.title = tip; a.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); fn(); }); w.appendChild(a); };
+      const a = document.createElement("span"); a.className = "txp-act"; a.textContent = T("+ leagă", "+ link");
+      a.title = T("Leagă pasajul de un concept, o pagină sau o #etichetă. Intră în harta conceptului.", "Link this passage to a concept, a page or a #tag. It joins the concept's map.");
       const pr = this.pr;
-      add(T("+ concept", "+ concept"), T("Leagă fragmentul de un concept, autor sau teorie (intră în harta lui)", "Link this passage to a concept, author or theory (it joins its map)"),
-        () => new (require("./research.js").ConceptPicker)(P, path => { const f = P.app.vault.getAbstractFileByPath(path); if (f) insert(view, pr, link(view, f)); }).open());
-      add(T("+ etichetă", "+ tag"), T("O etichetă pentru fragment", "A tag for this passage"), () => new TagPicker(P, t => insert(view, pr, "#" + t)).open());
-      add(T("+ pagină", "+ page"), T("Leagă fragmentul de o pagină din seif", "Link this passage to a page in your vault"), () => new PagePicker(P, f => insert(view, pr, link(view, f))).open());
+      a.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); new LinkPicker(P, x => {
+        if (x.tag) return insert(view, pr, "#" + x.tag);
+        const f = P.app.vault.getAbstractFileByPath(x.path); if (f) insert(view, pr, link(view, f));
+      }).open(); });
+      w.appendChild(a);
       return w;
     }
     ignoreEvent() { return true; }
   }
-  const build = view => {
-    if (P.settings.pairsInEditor === false) return Decoration.none;
+  // perechile notei (doar într-o notă de lectură); null altfel
+  const listOf = view => {
+    if (P.settings.pairsInEditor === false) return null;
     let file = null; try { file = view.state.field(require("obsidian").editorInfoField)?.file; } catch (e) {}
-    if (!file || !P.isLit?.(file.path)) return Decoration.none;
-    const tags = new Set([...(P.hlTags?.() || []), ...(X.HL_TAGS || [])]), doc = view.state.doc, list = pairs(doc.toString(), tags), deco = [];
+    if (!file || !P.isLit?.(file.path)) return null;
+    const tags = new Set([...(P.hlTags?.() || []), ...(X.HL_TAGS || [])]);
+    return pairs(view.state.doc.toString(), tags).filter(pr => !SKIP.has(X.fold(pr.tag)));   // cuvintele de reținut (#word) n-au nevoie de notă
+  };
+  // fragmentul în care e cursorul: se vede fără hover
+  const curOf = (view, list) => { if (!list) return -1; const ln = view.state.doc.lineAt(view.state.selection.main.head).number - 1; return list.findIndex(pr => ln >= pr.h1 && ln <= (pr.n2 >= 0 ? pr.n2 : pr.h2)); };
+  const build = (view, list, cur) => {
+    if (!list) return Decoration.none;
+    const doc = view.state.doc, deco = [];
     list.forEach((pr, k) => {
-      if (SKIP.has(X.fold(pr.tag))) return;   // cuvintele de reținut (#word) n-au nevoie de notă
       const end = pr.n2 >= 0 ? pr.n2 : pr.h2, own = pr.n2 >= 0;
       for (let i = pr.h1; i <= end && i < doc.lines; i++) {
-        const cls = ["txp-l", own ? "" : "txp-alone", i <= pr.h2 ? "txp-h" : "txp-n", i === pr.h1 ? "txp-top" : "", i === end ? "txp-bot" : "", own && i === pr.n1 ? "txp-own1" : ""].filter(Boolean).join(" ");
+        const cls = ["txp-l", own ? "" : "txp-alone", i <= pr.h2 ? "txp-h" : "txp-n", i === pr.h1 ? "txp-top" : "", i === end ? "txp-bot" : "", k === cur ? "txp-cur" : ""].filter(Boolean).join(" ");
         deco.push(Decoration.line({ class: cls, attributes: { "data-txp": String(k) } }).range(doc.line(i + 1).from));
       }
       if (end < doc.lines) deco.push(Decoration.widget({ widget: new Acts(pr, `${pr.h1}:${pr.h2}:${pr.n2}`), side: 1 }).range(doc.line(end + 1).to));
     });
     return Decoration.set(deco, true);
   };
-  const safe = view => { try { return build(view); } catch (e) { console.error("Texere · Insights: evidențierea și nota ta", e); return Decoration.none; } };
+  const safe = (view, list, cur) => { try { return build(view, list, cur); } catch (e) { console.error("Texere · Insights: evidențierea și nota ta", e); return Decoration.none; } };
   // hover pe oricare rând al fragmentului: toată paranteza se aprinde și apar butoanele
   const hover = (view, k) => {
     const root = view.contentDOM; if (view._txpK === k) return; view._txpK = k;
@@ -107,10 +121,11 @@ function pairsInit(P) {
   };
   P.registerEditorExtension([
     VP.fromClass(class {
-      constructor(view) { this.view = view; this.decorations = safe(view); }
+      constructor(view) { this.load(view); }
+      load(view) { try { this.list = listOf(view); } catch (e) { this.list = null; } this.cur = curOf(view, this.list); this.decorations = safe(view, this.list, this.cur); }
       update(u) {
-        if (u.transactions.some(t => t.effects.some(e => e.is(refresh)))) { this.decorations = safe(u.view); return; }
-        if (u.docChanged) { this.decorations = safe(u.view); u.view._txpK = undefined; }
+        if (u.docChanged || u.transactions.some(t => t.effects.some(e => e.is(refresh)))) { this.load(u.view); u.view._txpK = undefined; return; }
+        if (u.selectionSet) { const c = curOf(u.view, this.list); if (c !== this.cur) { this.cur = c; this.decorations = safe(u.view, this.list, c); } }
       }
     }, { decorations: v => v.decorations }),
     EditorView.domEventHandlers({

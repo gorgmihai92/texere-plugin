@@ -30,8 +30,7 @@ class FeedbackModal extends Modal {
   constructor(P, type) { super(P.app); this.P = P; this.type = type || "problem"; }
   onOpen() {
     const P = this.P, T = (a, b) => P.T(a, b), el = this.contentEl; el.addClass("tx-fb");
-    this.titleEl?.setText?.(T("Trimite feedback", "Send feedback"));
-    el.createEl("p", { cls: "setting-item-description", text: T("Îl citește George, care face Texere.", "George, who makes Texere, reads it.") });
+    this.titleEl?.setText?.(T("Trimite-ți feedback-ul", "Send your feedback"));
     // problemă sau îmbunătățire: două butoane, unul ales
     const seg = el.createDiv("tx-fb-seg"), types = [["problem", T("O problemă", "A problem")], ["idea", T("O îmbunătățire", "An improvement")]];
     const btns = types.map(([k, label]) => { const b = seg.createEl("button", { text: label }); b.addEventListener("click", () => { this.type = k; paint(); ta.placeholder = ph(); ta.focus(); }); return [k, b]; });
@@ -43,7 +42,7 @@ class FeedbackModal extends Modal {
     const row = el.createDiv("tx-fb-row");
     const nm = row.createEl("input", { type: "text", placeholder: T("Numele tău (opțional)", "Your name (optional)") }); nm.value = saved.name || "";
     const em = row.createEl("input", { type: "email", placeholder: T("Emailul tău (opțional)", "Your email (optional)") }); em.value = saved.email || "";
-    el.createEl("p", { cls: "tx-fb-note", text: T("Cu emailul, îți pot răspunde. Se trimit și: ", "With your email, I can reply. Also sent: ") + techInfo(P) + T(". Nimic din notele tale.", ". Nothing from your notes.") });
+    el.createEl("p", { cls: "tx-fb-note", text: T("Cu emailul, îți putem răspunde. Se trimit și: ", "With your email, we can reply. Also sent: ") + techInfo(P) + T(". Nimic din notele tale.", ". Nothing from your notes.") });
     const acts = el.createDiv("tx-fb-acts");
     acts.createEl("button", { text: T("Renunță", "Cancel") }).addEventListener("click", () => this.close());
     const go = acts.createEl("button", { cls: "mod-cta", text: T("Trimite", "Send") });

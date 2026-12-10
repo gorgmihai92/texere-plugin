@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.26"
-date: "Version 0.5.26 · 10 December 2026"
+version: "0.5.27"
+date: "Version 0.5.27 · 10 December 2026"
 ---
 
 ## 1. Start
@@ -267,12 +267,16 @@ If the setup couldn't do a step, you do it yourself, by hand:
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
 
+**0.5.27** · 10 December 2026
+- **Your highlight and your note, simpler:** nothing shows until you hover over a passage or put your cursor in it. Then the bracket shows your note and one button, **+ link**: a concept, a page or #tag.
+- **Send your feedback**, the new name in the (+) menu.
+
 **0.5.26** · 10 December 2026
 - **Insights is no longer experimental:** no more LAB, BETA or “still in the works” anywhere.
 
 **0.5.25** · 10 December 2026
 - **A new home page:** a greeting with the day and what you wrote today, then Continue (your last notes), Your ideas and one “To tidy” line.
-- **Send feedback** from the (+) menu: a problem or an improvement, straight to George.
+- **Send your feedback** from the (+) menu: a problem or an improvement, straight to George.
 - **Your highlight and your note, marked:** a thin bracket joins a highlight and your note on it (dotted if you haven't written anything yet). On hover: + concept, + tag, + page, so the passage joins that concept's map.
 
 **0.5.24** · 10 December 2026

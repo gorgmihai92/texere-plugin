@@ -143,7 +143,7 @@ module.exports = class Texere extends Plugin {
       this.coreCommand({ id: "graph-colors", name: this.T("Culori în grafic pentru harta disciplinei", "Colours in the graph for the discipline map"), icon: "palette", callback: async () => {
         const GC = require("./core/graphcolors"); if (!(await GC.mapFolder(this))) return new Notice(this.T("Harta disciplinei nu e în seif: o creezi din Settings → Texere → Foldere → Harta disciplinei.", "The discipline map isn't in your vault: create it in Settings → Texere → Folders → Discipline map."), 8000);
         const n = await GC.apply(this); new Notice(n ? this.T(`Graficul are acum culori pentru ${GC.legend(this)}.`, `The graph now has colours for ${GC.legend(this)}.`) : this.T("Culorile hărții sunt deja în grafic.", "The map's colours are already in the graph."), 7000); } });
-      this.coreCommand({ id: "send-feedback", name: this.T("Trimite feedback", "Send feedback"), icon: "message-square", callback: () => this.feedback() });
+      this.coreCommand({ id: "send-feedback", name: this.T("Trimite-ți feedback-ul", "Send your feedback"), icon: "message-square", callback: () => this.feedback() });
       this.coreCommand({ id: "pdf-hand", name: this.T("Pointer în PDF: selectezi fără să copiezi în notă", "Pointer in PDF: select without copying into the note"), icon: "mouse-pointer-2", callback: () => this.pdfHand.toggle() });
       this.app.workspace.onLayoutReady(() => { try { this.pdfHand.start(); } catch (e) { console.error("Texere: pointerul în PDF", e); } }); }
     // ce aduce o versiune nouă în vault (core/vaultupdates.js): doar propuneri în pagina de pornire; nimic fără clicul tău
@@ -989,7 +989,7 @@ module.exports = class Texere extends Plugin {
       this.mod("insights") && { label: T("Începe o dezbatere", "Start a debate"), onClick: () => { const I = this.mod("insights"); I._insTab = "ideas"; this.goPage(leaf, "insights"); } },   // Insights → Idei: alegi conceptul, apoi harta
       typeof X?.importFiles === "function" && { label: T("Importă documente…", "Import documents…"), onClick: () => X.importFiles() },
       typeof X?.importFolder === "function" && { label: T("Importă un folder…", "Import a folder…"), onClick: () => X.importFolder() },
-      { label: T("Trimite feedback", "Send feedback"), onClick: () => this.feedback() },   // o problemă sau o îmbunătățire, direct la George (core/feedback.js)
+      { label: T("Trimite-ți feedback-ul", "Send your feedback"), onClick: () => this.feedback() },   // o problemă sau o îmbunătățire (core/feedback.js)
     ];
     if (!btn) { this.newNote(leaf); return; }
     if (btn.ownerDocument.querySelector(".tx-menu")) { btn.ownerDocument.querySelectorAll(".tx-menu").forEach(m => m._close?.()); return; }   // al doilea clic pe (+) îl închide
@@ -1129,7 +1129,7 @@ class TexereSettingTab extends PluginSettingTab {
       .addButton(b => b.setButtonText(T("Site", "Website")).onClick(() => window.open("https://www.georgemihai.com/?utm_source=texere&utm_medium=settings&utm_campaign=texere")));
     open("GitHub", T("Codul și noutățile.", "The code and what's new."), () => window.open(REPO_URL));
     // o problemă sau o idee: aceeași fereastră ca în (+), fără aplicația de mail
-    new Setting(body).setName(T("Trimite feedback", "Send feedback")).setDesc(T("O problemă sau o îmbunătățire. Îl citește George.", "A problem or an improvement. George reads it."))
+    new Setting(body).setName(T("Trimite-ți feedback-ul", "Send your feedback")).setDesc(T("O problemă sau o îmbunătățire.", "A problem or an improvement."))
       .addButton(b => b.setButtonText(T("Scrie", "Write")).onClick(() => { this.app.setting.close?.(); P.feedback(); }));
     if (FUNDING_URL) new Setting(body).setName(T("Susține Texere", "Support Texere")).setDesc(T("Texere e gratuit și îl face o singură persoană.", "Texere is free and made by one person.")).addButton(b => b.setButtonText(T("Susține", "Support")).onClick(() => window.open(FUNDING_URL)));
     // atribuirea cerută de licențele bibliotecilor incluse (lista întreagă, în „Licențe”)
