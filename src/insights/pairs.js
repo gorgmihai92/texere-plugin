@@ -2,9 +2,8 @@
 // A. o paranteză fină în stânga cuprinde evidențierea și rândurile socotite nota ta (aceeași regulă ca hărțile:
 //    rândurile de după evidențiere, până la următoarea evidențiere sau la un titlu). Fără notă, paranteza e punctată.
 //    Se vede doar când treci cu mouse-ul peste pasaj sau ai cursorul în el; altfel nota arată ca înainte.
-// C. tot atunci, la capătul fragmentului: „#etichetă” și „[[pagină]]” estompate (le scrii direct în notă, cu sugestiile Obsidian)
-//    și „+ concept” (o fereastră cu conceptele hărților). Totul ajunge la finalul notei tale (sau al evidențierii), deci harta îl preia.
-const { SuggestModal } = require("obsidian");
+// C. tot atunci, la capătul fragmentului, un (+) mic: o căsuță în care cauți sau scrii o pagină ori un #tag; ce e nou
+//    are în dreapta „Pagină nouă” / „Etichetă nouă”. Legătura ajunge la finalul notei tale (sau al evidențierii), deci harta o preia.
 const { plain } = require("./research.js");
 const X = require("./text.js");
 const SKIP = new Set(["word", "words", "vocab", "vocabulary", "cuvant", "cuvinte"]);
@@ -35,32 +34,60 @@ function pairs(text, tags) {
   return out;
 }
 
-// o singură fereastră: un concept (autor, teorie…), orice pagină din seif, sau #etichetă (scrii # și alegi sau inventezi una)
-class LinkPicker extends SuggestModal {
-  constructor(P, onPick) { super(P.app); this.P = P; this.onPick = onPick; this.setPlaceholder(P.T("Un concept, un autor, o teorie…", "A concept, an author, a theory…")); this.limit = 41; }
-  getSuggestions(q) {
-    const P = this.P, k = X.fold(q.trim());
-    if (q.trim().startsWith("#")) {
-      const all = Object.entries(this.app.metadataCache.getTags?.() || {}).map(([t, n]) => ({ tag: t.replace(/^#/, ""), n })).sort((a, b) => b.n - a.n);
-      const kk = X.fold(q.trim().slice(1)), hit = all.filter(x => X.fold(x.tag).includes(kk)).slice(0, 30);
-      const typed = q.trim().slice(1).replace(/\s+/g, "-").replace(/[^\p{L}\p{N}_\-/]/gu, "");
-      return typed && !hit.some(x => x.tag === typed) ? [{ tag: typed, n: 0, isNew: true }, ...hit] : hit;
-    }
-    const { kindOf } = require("./research.js"), terms = (P.termEntries?.() || []).map(e => ({ path: e.path, name: P.termOf(e.path) }));
-    const seen = new Set(terms.map(t => t.path)), match = n => !k || X.fold(n).includes(k);
-    const cs = terms.filter(t => match(t.name)).sort((a, b) => (X.fold(a.name).startsWith(k) ? 0 : 1) - (X.fold(b.name).startsWith(k) ? 0 : 1) || a.name.length - b.name.length).slice(0, 25).map(t => ({ ...t, kind: kindOf?.(P, t.path) || "" }));
-    const ps = k ? this.app.vault.getMarkdownFiles().filter(f => !seen.has(f.path) && match(f.basename)).slice(0, 15).map(f => ({ path: f.path, name: f.basename, kind: f.parent?.name || "" })) : [];
-    // o pagină care nu există încă: legătura o pune acum, pagina se face când dai clic pe ea (ca oriunde în Obsidian)
-    const name = q.trim().replace(/[\[\]|#^:\\/]/g, " ").replace(/\s+/g, " ").trim(), exact = [...cs, ...ps].some(x => X.fold(x.name) === X.fold(name));
-    const fresh = name && !exact ? [{ fresh: name }] : [];
-    return [...cs, ...ps, ...fresh];
+// ce poți lega: paginile (conceptele hărților întâi, cu felul lor), etichetele, și ce scrii tu, dacă e nou
+function options(P, q) {
+  const app = P.app, raw = q.trim(), isTag = raw.startsWith("#"), k = X.fold(raw.replace(/^#/, "")), out = [];
+  const tags = Object.entries(app.metadataCache.getTags?.() || {}).map(([t, n]) => ({ tag: t.replace(/^#/, ""), n })).sort((a, b) => b.n - a.n);
+  const tagHits = tags.filter(x => !k || X.fold(x.tag).includes(k));
+  if (!isTag) {
+    const { kindOf } = require("./research.js"), by = P.researchIndex?.().by || new Map();
+    const terms = (P.termEntries?.() || []).map(e => ({ path: e.path, name: P.termOf(e.path), n: (by.get(e.path)?.hls.length || 0) + (by.get(e.path)?.notes.length || 0) }));
+    const seen = new Set(terms.map(t => t.path)), starts = n => X.fold(n).startsWith(k) ? 0 : 1;
+    const cs = (k ? terms.filter(t => X.fold(t.name).includes(k)).sort((a, b) => starts(a.name) - starts(b.name) || a.name.length - b.name.length) : terms.filter(t => t.n).sort((a, b) => b.n - a.n)).slice(0, 6);
+    cs.forEach(t => out.push({ path: t.path, name: t.name, right: kindOf?.(P, t.path) || "" }));
+    if (k) app.vault.getMarkdownFiles().filter(f => !seen.has(f.path) && X.fold(f.basename).includes(k)).sort((a, b) => starts(a.basename) - starts(b.basename)).slice(0, 6 - Math.min(cs.length, 4)).forEach(f => out.push({ path: f.path, name: f.basename, right: "" }));   // doar numele, fără folder
   }
-  renderSuggestion(x, el) {
-    if (x.tag) { el.setText("#" + x.tag + (x.isNew ? this.P.T("  · etichetă nouă", "  · new tag") : "")); return; }
-    if (x.fresh) { el.createSpan({ text: this.P.T(`Pagină nouă: ${x.fresh}`, `New page: ${x.fresh}`) }); return; }
-    el.createSpan({ text: x.name }); if (x.kind) el.createSpan({ cls: "txp-kind", text: "  " + x.kind });
-  }
-  onChooseSuggestion(x) { this.onPick(x); }
+  tagHits.slice(0, isTag ? 8 : k ? 3 : 2).forEach(x => out.push({ tag: x.tag, name: "#" + x.tag, right: String(x.n) }));
+  // ce scrii, dacă nu există: o pagină nouă și (sau doar, cu #) o etichetă nouă
+  const name = raw.replace(/^#/, "").replace(/[\[\]|#^:\\/]/g, " ").replace(/\s+/g, " ").trim(), slug = name.replace(/\s+/g, "-").replace(/[^\p{L}\p{N}_\-/]/gu, "");
+  if (name && !isTag && !out.some(x => !x.tag && X.fold(x.name) === X.fold(name))) out.push({ fresh: name, name, isNew: P.T("Pagină nouă", "New page") });
+  if (slug && !tags.some(x => X.fold(x.tag) === X.fold(slug))) out.push({ tag: slug, name: "#" + slug, isNew: P.T("Etichetă nouă", "New tag") });
+  return out;
+}
+// căsuța: scrii, alegi cu săgețile sau mouse-ul, Enter leagă, Esc închide
+function inlineBox(P, anchor, onPick) {
+  const doc = anchor.ownerDocument, box = doc.createElement("div"); box.className = "txp-box";
+  const inp = doc.createElement("input"); inp.type = "text"; inp.placeholder = P.T("Caută sau scrie o pagină, un #tag…", "Search or type a page, a #tag…"); box.appendChild(inp);
+  const ul = doc.createElement("div"); ul.className = "txp-list"; box.appendChild(ul);
+  let items = [], sel = 0;
+  const pick = it => { close(); onPick(it); };
+  const draw = () => {
+    items = options(P, inp.value); sel = Math.min(sel, Math.max(0, items.length - 1)); ul.textContent = "";
+    items.forEach((it, i) => {
+      const r = doc.createElement("div"); r.className = "txp-opt" + (i === sel ? " is-sel" : "");
+      const n = doc.createElement("span"); n.className = "txp-opt-n"; n.textContent = it.name; r.appendChild(n);
+      const m = doc.createElement("span"); m.className = it.isNew ? "txp-new" : "txp-opt-m"; m.textContent = it.isNew || it.right || ""; r.appendChild(m);
+      r.addEventListener("mousedown", e => { e.preventDefault(); pick(it); });
+      r.addEventListener("mousemove", () => { if (sel !== i) { sel = i; draw(); } });
+      ul.appendChild(r);
+    });
+  };
+  const close = () => { box.remove(); doc.removeEventListener("mousedown", out, true); };
+  const out = e => { if (!box.contains(e.target)) close(); };
+  inp.addEventListener("input", () => { sel = 0; draw(); });
+  inp.addEventListener("keydown", e => {
+    if (e.key === "ArrowDown") { e.preventDefault(); sel = Math.min(items.length - 1, sel + 1); draw(); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(0, sel - 1); draw(); }
+    else if (e.key === "Enter") { e.preventDefault(); if (items[sel]) pick(items[sel]); }
+    else if (e.key === "Escape") { e.preventDefault(); close(); }
+    e.stopPropagation();
+  });
+  doc.body.appendChild(box);
+  const r = anchor.getBoundingClientRect(), W = 300, win = doc.defaultView;
+  box.style.left = Math.max(8, Math.min(win.innerWidth - W - 8, r.left - 8)) + "px";
+  box.style.top = (r.bottom + 6 + 260 > win.innerHeight ? Math.max(8, r.top - 6 - 260) : r.bottom + 6) + "px";
+  doc.addEventListener("mousedown", out, true);
+  draw(); setTimeout(() => inp.focus(), 0);
 }
 
 function pairsInit(P) {
@@ -68,7 +95,7 @@ function pairsInit(P) {
   try { ({ ViewPlugin: VP, Decoration, WidgetType, EditorView } = require("@codemirror/view")); ({ StateEffect } = require("@codemirror/state")); } catch (e) { return; }
   const T = (a, b) => P.T(a, b), refresh = P._pairFx = StateEffect.define();
   // scrie legătura la capătul fragmentului
-  const insert = (view, pr, text, back = 0) => {   // back: câte caractere înapoi stă cursorul (între [[ și ]])
+  const insert = (view, pr, text, back = 0) => {
     const doc = view.state.doc;
     // la capătul notei tale; fără notă, la capătul evidențierii (nu un rând nou: n-ar fi „nota ta”, iar un #tag la început de rând ar arăta ca o evidențiere)
     const ln = doc.line((pr.n2 >= 0 ? pr.n2 : pr.h2) + 1), sp = /\s$/.test(ln.text) ? "" : " ";
@@ -81,16 +108,14 @@ function pairsInit(P) {
     eq(o) { return o.key === this.key; }
     toDOM(view) {
       const w = document.createElement("span"); w.className = "txp-acts"; w.setAttribute("contenteditable", "false");
-      const pr = this.pr, btn = (cls, label, tip, fn) => { const b = document.createElement("span"); b.className = cls; b.textContent = label; b.title = tip; b.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); fn(); }); w.appendChild(b); };
-      // în stânga, estompate: scrii direct în notă (# și sugestiile de etichete ale Obsidian; [[ ]] și sugestiile de pagini, o pagină nouă dacă numele nu există)
-      btn("txp-act txp-inline", T("#etichetă", "#tag"), T("Scrie o etichetă, aici în notă", "Type a tag, right here in the note"), () => insert(view, pr, "#"));
-      btn("txp-act txp-inline", T("[[pagină]]", "[[page]]"), T("Scrie numele unei pagini, aici în notă (una nouă, dacă nu există)", "Type a page name, right here in the note (a new one if it doesn't exist)"), () => insert(view, pr, "[[]]", 2));
-      // conceptele: o fereastră cu conceptele, autorii și teoriile din hărți (cu felul lor)
-      btn("txp-act", T("+ concept", "+ concept"), T("Leagă pasajul de un concept, autor sau teorie. Intră în harta lui.", "Link this passage to a concept, author or theory. It joins its map."), () => new LinkPicker(P, x => {
-        if (x.tag) return insert(view, pr, "#" + x.tag);
-        if (x.fresh) return insert(view, pr, `[[${x.fresh}]]`);
-        const f = P.app.vault.getAbstractFileByPath(x.path); if (f) insert(view, pr, link(view, f));
-      }).open());
+      const pr = this.pr, b = document.createElement("span"); b.className = "txp-plus"; b.textContent = "+";
+      b.title = T("Leagă pasajul de o pagină sau un #tag (nou sau existent)", "Link this passage to a page or a #tag (new or existing)");
+      b.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); inlineBox(P, b, it => {
+        if (it.tag) return insert(view, pr, "#" + it.tag);
+        if (it.fresh) return insert(view, pr, `[[${it.fresh}]]`);
+        const f = P.app.vault.getAbstractFileByPath(it.path); if (f) insert(view, pr, link(view, f));
+      }); });
+      w.appendChild(b);
       return w;
     }
     ignoreEvent() { return true; }

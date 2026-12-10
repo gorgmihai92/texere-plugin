@@ -2,6 +2,11 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.30 (10 December 2026)
+
+- **One small (+).** At the end of a passage (when you hover over it or your cursor is in it) there is only a small (+). It opens a little box right there: search your pages (the concepts of your maps first, with their kind) and tags, or type something new; new ones say **New page** or **New tag** on the right. Enter links it at the end of your note.
+- **Cleaner link suggestions.** Obsidian's suggestions for links, in a note or in properties (attachments, for example), show only the name, without the page's path.
+
 ## 0.5.29 (10 December 2026)
 
 - **Tags and pages right in the note.** Next to **+ concept**, two dimmed buttons, **#tag** and **[[page]]**, put `#` or `[[ ]]` at the end of your note with the cursor ready: you type and Obsidian's own suggestions help (a name that doesn't exist yet makes a new page). No window. **+ concept** opens the window with the concepts, authors and theories of your maps.
