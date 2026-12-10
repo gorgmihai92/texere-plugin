@@ -90,9 +90,9 @@ const QA = [
                 ["How do I change the language (English or Romanian)?", "language english romanian change limba",
         "With the button below or in {{set:texere|Settings → Texere → General}}. The interface, the setup and Help work in both languages."]],
     [ ["6.1", "Ce faci", "What to do"], ["Cum cer ajutor, semnalez o problemă sau trimit o sugestie?", "ajutor problema sugestie contact email autor cine a creat george",
-        "Din {{set:texere|Settings → Texere → Despre → Semnalează o problemă}}, care îți pregătește un e-mail, sau direct la hi@georgemihai.com. Texere e făcut de George Mihai."],
+        "Cu **Trimite feedback**, din (+) de pe pagina de pornire sau din {{set:texere|Settings → Texere → Despre}}: alegi problemă sau îmbunătățire, scrii mesajul și, dacă vrei, numele și emailul. Ajunge direct la George Mihai, care face Texere. Sau scrie la hi@georgemihai.com."],
                 ["How do I ask for help, report a problem or send a suggestion?", "help problem suggestion contact email author who made george",
-        "From {{set:texere|Settings → Texere → About → Report a problem}}, which prepares an e-mail, or straight to hi@georgemihai.com. Texere is made by George Mihai."]],
+        "With **Send feedback**, from (+) on the home page or from {{set:texere|Settings → Texere → About}}: pick a problem or an improvement, write your message and, if you want, your name and email. It goes straight to George Mihai, who makes Texere. Or write to hi@georgemihai.com."]],
 ];
 // pentru fiecare întrebare (după întrebarea în română), acțiunile potrivite (cheile din ACTIONS, în help.js)
 const ACT = {
@@ -114,6 +114,6 @@ const ACT = {
     "Cum actualizez Texere?": ["versions"],
     "Cum fac o copie de siguranță?": ["vault"],
     "Cum schimb limba (română sau engleză)?": ["lang"],
-    "Cum cer ajutor, semnalez o problemă sau trimit o sugestie?": ["mail", "site"],
+    "Cum cer ajutor, semnalez o problemă sau trimit o sugestie?": ["feedback", "mail", "site"],
 };
 module.exports = { QA, ACT };

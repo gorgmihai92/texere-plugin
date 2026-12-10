@@ -262,6 +262,7 @@ function makeHelp(plugin) {
     recovery: { icon: "rotate-ccw", label: ["Deschide File recovery", "Open File recovery"], run: () => settings("file-recovery") },
     vault: { icon: "folder-open", label: ["Arată seiful în Finder / Explorer", "Show the vault in Finder / Explorer"], run: lg => showOS(C.basePath(app), lg) },
     lang: { icon: "languages", label: ["Switch to English", "Treci la română"], stay: true },
+    feedback: { icon: "message-square", label: ["Trimite feedback", "Send feedback"], run: () => app.commands.executeCommandById("texere:send-feedback") },
     mail: { icon: "mail", label: ["Scrie un e-mail", "Send an e-mail"], url: "mailto:hi@georgemihai.com" },
     site: { icon: "globe", label: ["www.georgemihai.com", "www.georgemihai.com"], url: "https://www.georgemihai.com/?utm_source=texere&utm_medium=help&utm_campaign=texere" },
   };
