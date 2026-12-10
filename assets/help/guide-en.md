@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.27"
-date: "Version 0.5.27 · 10 December 2026"
+version: "0.5.28"
+date: "Version 0.5.28 · 10 December 2026"
 ---
 
 ## 1. Start
@@ -266,6 +266,9 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.28** · 10 December 2026
+- **+ link also makes a new page or a new tag:** type a name that doesn't exist and choose **New page**, or start with # for a tag.
 
 **0.5.27** · 10 December 2026
 - **Your highlight and your note, simpler:** nothing shows until you hover over a passage or put your cursor in it. Then the bracket shows your note and one button, **+ link**: a concept, a page or #tag.

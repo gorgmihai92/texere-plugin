@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.28 (10 December 2026)
+
+- **+ link** also makes a new page or a new tag: type a name that doesn't exist yet and choose **New page** (the link goes in now, the page is made when you click it, as anywhere in Obsidian), or start with # for a tag, new or existing. The window shows these hints at the bottom.
+
 ## 0.5.27 (10 December 2026)
 
 - **Your highlight and your note, simpler.** Nothing shows in a reading note until you hover over a passage or put your cursor in it. Then a thin bracket shows which lines count as your note (dotted if you haven't written anything) and one button, **+ link**, opens a single window: a concept, a page, or `#tag` (type # to pick or make one). It adds the link at the end of your note, so the passage joins that concept's map.

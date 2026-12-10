@@ -37,7 +37,8 @@ function pairs(text, tags) {
 
 // o singură fereastră: un concept (autor, teorie…), orice pagină din seif, sau #etichetă (scrii # și alegi sau inventezi una)
 class LinkPicker extends SuggestModal {
-  constructor(P, onPick) { super(P.app); this.P = P; this.onPick = onPick; this.setPlaceholder(P.T("Un concept, o pagină sau #etichetă", "A concept, a page or #tag")); this.limit = 40; }
+  constructor(P, onPick) { super(P.app); this.P = P; this.onPick = onPick; this.setPlaceholder(P.T("Un concept, o pagină sau #etichetă", "A concept, a page or #tag")); this.limit = 41;
+    this.setInstructions([{ command: "#", purpose: P.T("o etichetă", "a tag") }, { command: P.T("un nume nou", "a new name"), purpose: P.T("o pagină nouă", "a new page") }, { command: "↵", purpose: P.T("leagă", "link") }]); }
   getSuggestions(q) {
     const P = this.P, k = X.fold(q.trim());
     if (q.trim().startsWith("#")) {
@@ -50,10 +51,14 @@ class LinkPicker extends SuggestModal {
     const seen = new Set(terms.map(t => t.path)), match = n => !k || X.fold(n).includes(k);
     const cs = terms.filter(t => match(t.name)).sort((a, b) => (X.fold(a.name).startsWith(k) ? 0 : 1) - (X.fold(b.name).startsWith(k) ? 0 : 1) || a.name.length - b.name.length).slice(0, 25).map(t => ({ ...t, kind: kindOf?.(P, t.path) || "" }));
     const ps = k ? this.app.vault.getMarkdownFiles().filter(f => !seen.has(f.path) && match(f.basename)).slice(0, 15).map(f => ({ path: f.path, name: f.basename, kind: f.parent?.name || "" })) : [];
-    return [...cs, ...ps];
+    // o pagină care nu există încă: legătura o pune acum, pagina se face când dai clic pe ea (ca oriunde în Obsidian)
+    const name = q.trim().replace(/[\[\]|#^:\\/]/g, " ").replace(/\s+/g, " ").trim(), exact = [...cs, ...ps].some(x => X.fold(x.name) === X.fold(name));
+    const fresh = name && !exact ? [{ fresh: name }] : [];
+    return [...cs, ...ps, ...fresh];
   }
   renderSuggestion(x, el) {
-    if (x.tag) { el.setText("#" + x.tag + (x.isNew ? this.P.T("  · nouă", "  · new") : "")); return; }
+    if (x.tag) { el.setText("#" + x.tag + (x.isNew ? this.P.T("  · etichetă nouă", "  · new tag") : "")); return; }
+    if (x.fresh) { el.createSpan({ text: this.P.T(`Pagină nouă: ${x.fresh}`, `New page: ${x.fresh}`) }); return; }
     el.createSpan({ text: x.name }); if (x.kind) el.createSpan({ cls: "txp-kind", text: "  " + x.kind });
   }
   onChooseSuggestion(x) { this.onPick(x); }
@@ -82,6 +87,7 @@ function pairsInit(P) {
       const pr = this.pr;
       a.addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); new LinkPicker(P, x => {
         if (x.tag) return insert(view, pr, "#" + x.tag);
+        if (x.fresh) return insert(view, pr, `[[${x.fresh}]]`);
         const f = P.app.vault.getAbstractFileByPath(x.path); if (f) insert(view, pr, link(view, f));
       }).open(); });
       w.appendChild(a);
