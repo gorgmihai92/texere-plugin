@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.26 (10 December 2026)
+
+- **Insights is no longer experimental.** The last “still in the works” marks are gone (settings, Help, the README), along with the code behind the LAB label.
+
 ## 0.5.25 (10 December 2026)
 
 - **A new home page.** At the top, a greeting with the day and what you wrote today (words and streak, one click to your writing stats); “Welcome to Texere” and the first steps stay while you're starting out. Then **Continue** (your last 4 notes, with their folder), **Your ideas** (3 concepts, each opening its map) and **To tidy**: one quiet line of links instead of three boxes (annotations without your words, references to rename, PDFs in the Inbox, links and names to check).

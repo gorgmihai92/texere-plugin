@@ -161,7 +161,7 @@ In the same window you can change the citation style or add a table of contents,
 
 ![Changing the citation style and adding a table of contents in the export](docs/clips/export-style.gif)
 
-## 8. Insights (BETA)
+## 8. Insights
 
 Insights reads the notes in your vault and shows you how your ideas link together. The analysis runs locally, on your computer, with programming rules and no artificial intelligence models.
 

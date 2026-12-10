@@ -7,7 +7,6 @@
 //     și, pentru paragraful în care ești, ce ai în vault despre el.
 // Indexul se face la trecerea prin vault (aceeași trecere ca linkurile): nimic nu se scrie în note fără un clic.
 const { ItemView, Notice, TFile, setIcon, MarkdownView, FuzzySuggestModal, requestUrl } = require("obsidian");
-const { beta } = require("../shared/beta");
 const X = require("./text");
 const V = require("./voice");
 const { CLAIM_RX } = require("./links");
@@ -802,7 +801,7 @@ class CompanionView extends ItemView {
   }
   drawAll(v, text) {
     const P = this.P, T = (a, b) => P.T(a, b), d = this.data, c = this.contentEl; c.empty();
-    const w = c.createDiv("txr-cmp"), head = w.createDiv("txr-cmp-h"); beta(head.createSpan({ text: T("Însoțitorul scrisului", "Writing companion") }));
+    const w = c.createDiv("txr-cmp"), head = w.createDiv("txr-cmp-h"); head.createSpan({ text: T("Însoțitorul scrisului", "Writing companion") });
     head.createSpan({ cls: "txr-faint", text: P.plural(d.paras.length, "paragraf", "paragrafe", "paragraph", "paragraphs") + " · " + P.plural(d.words, "cuvânt", "cuvinte", "word", "words") });
     w.createDiv({ cls: "txr-cmp-file", text: v.file.basename });
     // felul textului: un eseu filosofic are și verificările argumentului (teza, obiecțiile, termenii folosiți imprecis)

@@ -6,7 +6,6 @@
  * Codul e în acest folder; aici doar îl pornim. Datele stau pe laptop, în folderul lui Texere: stats/ (scrisul) și cache/ (trecerea prin vault).
  */
 const { PluginSettingTab, Setting, Notice } = require("obsidian");
-const { beta } = require("../shared/beta");
 const { LANG } = require("../shared/lang");
 const { advanced, pickFolder } = require("../shared/util");
 const { ModuleHost } = require("../shared/host");
@@ -101,7 +100,7 @@ class InsightsSettingTab extends PluginSettingTab {
   constructor(P) { super(P.app, P); this.P = P; this.id = "texere-insights"; this.name = "Texere · Insights"; this.tab = ""; }
   display() {
     const P = this.P, T = (a, b) => P.T(a, b), c = this.containerEl, keep = c.scrollTop; c.empty(); c.addClass("texere-settings"); c.addClass("txi-settings");
-    const head = c.createDiv("ts-head"); beta(head.createSpan({ cls: "ts-head-t", text: "Insights" }), this.P.T("Insights e încă în lucru: unele măsurători și sugestii se pot schimba.", "Insights is still in the works: some counts and suggestions may change."));
+    const head = c.createDiv("ts-head"); head.createSpan({ cls: "ts-head-t", text: "Insights" });
     const body = c.createDiv("ts-body"), save = async () => { await P.saveSettings(); }, redraw = () => { P._cf = null; this.display(); };
     // o listă de foldere: goală = recunoscută singură (și scrie ce a găsit)
     const folderList = (parent, name, desc, key, auto) => {

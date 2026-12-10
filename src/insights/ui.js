@@ -1,7 +1,6 @@
 // Texere · Insights · ce vezi: pagina Insights, fereastra de revizuire (linkuri, nume, aliasuri, dubluri), semnele din notă pentru
 // afirmațiile fără citare, recenzia săptămânii și secțiunea din tab-ul nou.
 const { ItemView, Modal, Setting, Notice, TFile, setIcon, Menu } = require("obsidian");
-const { beta } = require("../shared/beta");
 const X = require("./text");
 const { existingPrefix } = require("../shared/paths");
 
@@ -193,7 +192,7 @@ class InsightsView extends ItemView {
   async draw() {
     const P = this.P, T = (a, b) => P.T(a, b), en = P.en, c = this.contentEl, keep = c.scrollTop;
     c.empty(); const w = c.createDiv("txi-wrap");
-    const head = w.createDiv("txi-head"); beta(head.createDiv({ cls: "txi-title", text: "Insights" }), T("Insights e încă în lucru: unele măsurători și sugestii se pot schimba.", "Insights is still in the works: some counts and suggestions may change."));
+    const head = w.createDiv("txi-head"); head.createDiv({ cls: "txi-title", text: "Insights" });
     const sub = head.createDiv("txi-sub"); sub.createSpan({ text: P.scanCache?.at ? T(`actualizat ${P.ago(P.scanCache.at)}`, `updated ${P.ago(P.scanCache.at)}`) : T("se citește seiful…", "reading your vault…") });
     const rb = sub.createEl("button", { text: T("Caută acum", "Scan now") }); rb.title = T("Recitește seiful: cuvintele, menționările, tiparele", "Read your vault again: words, mentions, patterns");
     rb.addEventListener("click", async () => { rb.disabled = true; rb.setText("…"); await P.allLogs(); P._logsAt = 0; await P.allLogs(); await P.scan(false, true); this.render(); });

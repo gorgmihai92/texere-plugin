@@ -5,7 +5,6 @@
 // Căutarea trece prin întrebări și prin ghid. Se deschide din pagina de pornire (Ajutor) și din comanda „Ajutor”. Stilurile: clase txhp-* în styles.css.
 "use strict";
 const { Modal, Notice, Component, MarkdownRenderer, MarkdownView, setIcon, Platform, moment } = require("obsidian");
-const { beta } = require("../shared/beta");
 const { node } = require("../shared/node");
 const C = require("./common");
 const { QA, ACT } = require("./help-data");
@@ -343,7 +342,7 @@ function makeHelp(plugin) {
         if (kind === "ch" && x.h?.num) r.createSpan({ cls: "txhp-num", text: x.h.num });
         else if (kind !== "none") icon(r.createSpan("txhp-ri"), kind === "q" ? "circle-help" : kind === "link" ? (x.kind === "setup" ? "clipboard-check" : "sparkles") : kind === "ch" ? "clipboard-check" : "book-open");
         const tx = r.createDiv("txhp-rt"), title = kind === "ch" && x.h?.num ? String(x.title).replace(/^\d+\.\s*/, "") : x.title;
-        const tt = tx.createDiv({ cls: "txhp-rtt", text: title }); if (kind === "ch" && /Insights/.test(title)) beta(tt);
+        const tt = tx.createDiv({ cls: "txhp-rtt", text: title });
         const hint = hintOf(x, lg); if (hint) tx.createEl("small", { text: hint });
         r.addEventListener("mouseenter", () => { this.sel = i; this.highlight(); });
         r.addEventListener("mousedown", e => { if (this.focused) e.preventDefault(); });   // clicul pe un rând nu scoate cursorul din căutare
@@ -464,7 +463,7 @@ function makeHelp(plugin) {
     async renderChapter(v, h) {
       const lg = this.lg, all = toc(this.text);
       // titlul și, pe același rând în dreapta, capitolul de dinainte și cel de după
-      const hrow = v.createDiv("txhp-qrow"), ht = hrow.createDiv({ text: h.text, cls: "txhp-q" }); if (/Insights/.test(h.text) && h.level === 2) beta(ht);
+      const hrow = v.createDiv("txhp-qrow"), ht = hrow.createDiv({ text: h.text, cls: "txhp-q" });
       const body = v.createDiv("txhp-body txhp-chapter"); this.wire(body);
       const qs = chapterQs(qaItems(lg, A), h);
       if (qs.length) {
@@ -500,7 +499,7 @@ function makeHelp(plugin) {
     // cuprinsul: capitolele și secțiunile lor, apoi ultima configurare
     tocInto(body) {
       const lg = this.lg;
-      for (const h of toc(this.text)) { const r = body.createDiv(h.level === 2 ? "txhp-toc-ch" : "txhp-toc-sec"); r.setText(h.text); if (h.level === 2 && /Insights/.test(h.text)) beta(r); r.addEventListener("click", () => this.go({ kind: "chapter", h })); }
+      for (const h of toc(this.text)) { const r = body.createDiv(h.level === 2 ? "txhp-toc-ch" : "txhp-toc-sec"); r.setText(h.text); r.addEventListener("click", () => this.go({ kind: "chapter", h })); }
       if (lastSetup()) { const r = body.createDiv("txhp-toc-ch"); r.setText(t("setup", lg) + " · " + this.when(lastSetup().at)); r.addEventListener("click", () => this.go({ kind: "setup" })); }
     }
     // un raport vechi poate trimite la numere de capitol de dinainte („7. Bibliography and export” e acum 4): după nume, când numărul nu se mai potrivește

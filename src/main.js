@@ -65,7 +65,6 @@ const NOTES = [
 ];
 const { Updater } = require("./core/updater");
 const { VaultUpdates } = require("./core/vaultupdates");
-const { beta } = require("./shared/beta");
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // pluginurile Texere (vin cu vault-ul)
@@ -1108,7 +1107,7 @@ class TexereSettingTab extends PluginSettingTab {
     const secs = [["texere", T("General", "General")], ...MODULES.filter(m => P.mod(m.key)?.settingTabs?.length).map(m => [m.key, T(m.ro || m.label, m.label)]), ["about", T("Despre", "About")]];
     if (!secs.some(([k]) => k === this.section)) this.section = "texere";
     const nav = root.createDiv("tx-secnav");
-    for (const [k, l] of secs) { const b = nav.createSpan({ cls: "tx-secbtn" + (k === this.section ? " on" : ""), text: l }); if (k === "insights") beta(b); b.addEventListener("click", () => { if (k !== this.section) this.showSection(k); }); }
+    for (const [k, l] of secs) { const b = nav.createSpan({ cls: "tx-secbtn" + (k === this.section ? " on" : ""), text: l }); b.addEventListener("click", () => { if (k !== this.section) this.showSection(k); }); }
     const sec = root.createDiv("tx-setsec"); this.cur = null;
     if (this.section === "about") this.displayAbout(sec);
     else if (this.section !== "texere") { const tab = P.mod(this.section)?.settingTabs?.[0]; if (tab) { tab.containerEl = sec; this.cur = tab; try { tab.display(); } catch (e) { console.error("Texere: setările", this.section, e); } } }
@@ -1160,7 +1159,7 @@ class TexereSettingTab extends PluginSettingTab {
     // 1. modulele: pornit / oprit (setările fiecăruia sunt în fila lui, sus)
     new Setting(body).setName(T("Modulele", "Modules")).setHeading();
     for (const p of TEXERE) {
-      const ms = new Setting(body).setName(T(p.nameRo || p.name, p.name)).setDesc(P.en ? p.en : p.ro); if (p.id === "texere-insights") beta(ms.nameEl, T("Insights e încă în lucru: unele măsurători și sugestii se pot schimba.", "Insights is still in the works: some counts and suggestions may change."));
+      const ms = new Setting(body).setName(T(p.nameRo || p.name, p.name)).setDesc(P.en ? p.en : p.ro);
       ms.addToggle(t => t.setValue(P.state(p.id) === "on").onChange(async v => { try { if (v) await P.enable(p.id); else await P.disable(p.id); } catch (e) { new Notice(e?.message || String(e)); } this.display(); }));
     }
     // 2. limba și configurarea
