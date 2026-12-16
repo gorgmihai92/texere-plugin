@@ -86,16 +86,20 @@ class Importer {
     const src = this.S.host?.src?.sources || null;   // Referințele (dacă modulul e pornit)
     let target = at(c.folder || "02. Notes/Imported"), keep = !!c.keep, asNote = c.asNote !== false, asRef = !!(src && c.asRef);
     m.titleEl.setText(T(`Importă ${files.length} ${files.length === 1 ? "document" : "documente"}`, `Import ${files.length} ${files.length === 1 ? "document" : "documents"}`));
-    m.contentEl.createDiv({ cls: "setting-item-description", text: T("Originalele din calculator rămân neatinse.", "The originals on your computer stay untouched.") });
-    // ce devine fiecare document: o notă cu textul lui, o referință, sau amândouă (nota primește atunci legătura spre referință)
+    // ce devine fiecare document: două bife, sus; apoi doar ce ține de alegere (folderul notelor, copia fișierului)
     const go = () => bc.querySelector(".mod-cta")?.toggleAttribute("disabled", !asNote && !asRef);
-    const show = () => { for (const st of noteOnly) st.settingEl.toggle(asNote); go(); };
-    new Setting(m.contentEl).setName(T("Notă cu textul", "A note with its text")).setDesc(T("Cu titlurile, bold/italic, listele, tabelele și notele de subsol.", "With its headings, bold/italic, lists, tables and footnotes.")).addToggle(t => t.setValue(asNote).onChange(v => { asNote = v; show(); }));
-    if (src) new Setting(m.contentEl).setName(T("Referință", "A reference")).setDesc(T("Datele bibliografice, găsite după DOI, ISBN sau titlu, cu PDF-ul atașat. Confirmi fiecare referință.", "The bibliographic data, found by DOI, ISBN or title, with the PDF attached. You confirm each reference.")).addToggle(t => t.setValue(asRef).onChange(v => { asRef = v; go(); }));
-    const noteOnly = [
-      new Setting(m.contentEl).setName(T("Folderul notelor", "Folder for the notes")).setDesc(folder ? T("Subfolderele se păstrează.", "Subfolders are kept.") : "").addText(t => { t.setValue(target).onChange(v => { target = v; }); try { this.S.folderSuggest?.(t.inputEl); } catch (e) {} }),
-      new Setting(m.contentEl).setName(T("Păstrează și originalul în seif", "Keep the original in the vault too")).setDesc(T("Lângă notă (ex. ca să deschizi PDF-ul la pagină).", "Next to the note (e.g. to open the PDF at a page).")).addToggle(t => t.setValue(keep).onChange(v => { keep = v; })),
-    ];
+    const show = () => { fold.settingEl.toggle(asNote); copy.settingEl.toggle(asNote && !asRef); go(); };
+    const box = m.contentEl.createDiv("tx-imp-what");
+    box.createDiv({ cls: "tx-imp-q", text: files.length === 1 ? T("Ce devine documentul?", "What should the document become?") : T("Ce devine fiecare document?", "What should each document become?") });
+    const check = (label, desc, val, on) => {
+      const row = box.createEl("label", { cls: "tx-imp-opt" }), cb = row.createEl("input", { type: "checkbox" }); cb.checked = val;
+      const tx = row.createDiv(); tx.createDiv({ cls: "tx-imp-l", text: label }); tx.createDiv({ cls: "tx-imp-d", text: desc });
+      cb.addEventListener("change", () => on(cb.checked));
+    };
+    check(T("O notă cu textul lui", "A note with its text"), T("Textul documentului, cu titlurile, listele, tabelele și notele de subsol, într-o notă pe care o poți edita.", "The document's text, with its headings, lists, tables and footnotes, in a note you can edit."), asNote, v => { asNote = v; show(); });
+    if (src) check(T("O referință", "A reference"), T("Autorii, titlul și anul, găsite după DOI, ISBN sau titlu, cu PDF-ul atașat, ca la orice referință. Confirmi fiecare.", "The authors, title and year, found by DOI, ISBN or title, with the PDF attached, like any reference. You confirm each one."), asRef, v => { asRef = v; show(); });
+    const fold = new Setting(m.contentEl).setName(T("Folderul notelor", "Folder for the notes")).setDesc(folder ? T("Subfolderele se păstrează.", "Subfolders are kept.") : "").addText(t => { t.setValue(target).onChange(v => { target = v; }); try { this.S.folderSuggest?.(t.inputEl); } catch (e) {} });
+    const copy = new Setting(m.contentEl).setName(T("Copiază și fișierul în seif", "Also copy the file into your vault")).setDesc(T("PDF-ul sau documentul Word ajunge și el în seif, lângă notă, ca să-l deschizi din ea. Fără bifă, intră doar nota. Fișierul din calculator rămâne neatins.", "The PDF or Word file goes into your vault too, next to the note, so you can open it from there. Without it, only the note goes in. The file on your computer stays untouched.")).addToggle(t => t.setValue(keep).onChange(v => { keep = v; }));
     const bc = m.contentEl.createDiv("modal-button-container");
     bc.createEl("button", { text: T("Renunță", "Cancel") }).addEventListener("click", () => m.close());
     bc.createEl("button", { cls: "mod-cta", text: T("Importă", "Import") }).addEventListener("click", async () => {

@@ -978,12 +978,33 @@ class Sources {
       const r = await this.http(`https://doi.org/${x.doi}`, { headers: { Accept: "application/vnd.citationstyles.csl+json" } });
       let c = r.status === 200 ? r.json : null;
       if (!c) { const r2 = await this.http(`https://api.crossref.org/works/${x.doi}/transform/application/vnd.citationstyles.csl+json`); c = r2.status === 200 ? r2.json : null; }
-      if (c && c.title) { const o = cleanCsl(c); if (!o.abstract && x.abstract) o.abstract = x.abstract; return o; }
+      if (c && c.title) { const o = cleanCsl(c); if (!o.abstract && x.abstract) o.abstract = x.abstract; try { await this.chapterAuthors(o); } catch (e) { console.warn("Texere References: autorii capitolului", e); } return o; }
     }
     const p = this.providers.filter(p => x.sources?.includes(p.id) && typeof p.full === "function").sort((a, b) => (a.id === "citoid" ? -1 : 0) - (b.id === "citoid" ? -1 : 0))[0];
     if (p) { try { const c = await p.full(x, this.ctx()); if (c?.title) return cleanCsl(c); } catch (e) {} }
     return cleanCsl({ type: x.type || "document", title: x.title, author: x.authors, "container-title": x.venue, publisher: x.publisher,
       issued: x.year ? { "date-parts": [[x.year]] } : undefined, DOI: x.doi, ISBN: x.isbn, URL: x.url, volume: x.volume, issue: x.issue, page: x.page, abstract: x.abstract });
+  }
+
+  // un capitol fără autori (unele edituri, ex. Cambridge, nu-i trec în Crossref la capitole): autorii cărții, dacă e scrisă de ei
+  // (o monografie); la un volum colectiv rămân doar editorii lui. Cartea: după ISBN, apoi după DOI-ul fără sufixul capitolului (…/X.002 → …/X)
+  async chapterAuthors(o) {
+    if (!/chapter/.test(o.type || "") || o.author?.length) return o;
+    const isBook = t => /^(book|monograph|edited-book|reference-book)$/.test(t || ""), people = b => b && (b.author?.length || b.editor?.length);
+    let book = null;
+    const isbns = [...new Set(String(o.ISBN || "").split(/[,;\s]+/).map(v => v.replace(/[^\dX]/gi, "")).filter(v => v.length === 10 || v.length === 13))];
+    for (const i of isbns.slice(0, 3)) {
+      try { const r = await this.http(`https://api.crossref.org/works?filter=isbn:${i}&rows=10&select=DOI,type,author,editor`); book = (r.json?.message?.items || []).find(b => isBook(b.type) && people(b)) || null; } catch (e) {}
+      if (book) break;
+    }
+    if (!book && o.DOI && /\.\d{1,4}$/.test(o.DOI)) {
+      try { const r = await this.http(`https://api.crossref.org/works/${o.DOI.replace(/\.\d{1,4}$/, "")}`); const m = r.json?.message; if (isBook(m?.type) && people(m)) book = m; } catch (e) {}
+    }
+    if (!book) return o;
+    const nm = a => a.family ? { family: a.family, ...(a.given ? { given: a.given } : {}) } : { literal: a.name || "" };
+    if (book.author?.length) o.author = book.author.map(nm);
+    else if (!o.editor?.length) o.editor = book.editor.map(nm);
+    return o;
   }
 
   // cheia pe care o va primi o referință nouă (ca s-o scrii în [@cheie] înainte să existe nota)

@@ -2,6 +2,11 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.39 (16 December 2026)
+
+- **Chapters get their authors.** Some publishers (Cambridge, for example) don't list authors on a chapter in Crossref. Texere now takes them from the book (found by ISBN, or by the chapter's DOI): the book's authors for a monograph, its editors for an edited volume. Before, such a chapter came in without an author, with a key like `anon_…`.
+- **A clearer import window.** At the top, two checkboxes: what each document becomes (a note with its text, a reference, or both). Below, only what goes with your choice. “Keep the original” is now **Also copy the file into your vault**, with what it means; with a reference, the PDF goes into your vault anyway.
+
 ## 0.5.38 (16 December 2026)
 
 - **Import as a note, a reference, or both.** The import window (+ → Import documents… / Import a folder…) asks what each document becomes: **A note with its text**, **A reference** (the bibliographic data, found by DOI, ISBN or title, with the PDF attached; you confirm each one), or both. With both, the note gets a `reference` property linking to the reference.
