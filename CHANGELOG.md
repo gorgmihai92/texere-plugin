@@ -2,6 +2,10 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.40 (16 December 2026)
+
+- **Import: the reference comes first.** The window asks “What do you want to do with the document?”: **Add to your references** (checked by default) and **Copy the text into a note** (only if you check it), each saying plainly what happens. The folder and **Also put the file next to the note** show up only with the note.
+
 ## 0.5.39 (16 December 2026)
 
 - **Chapters get their authors.** Some publishers (Cambridge, for example) don't list authors on a chapter in Crossref. Texere now takes them from the book (found by ISBN, or by the chapter's DOI): the book's authors for a monograph, its editors for an edited volume. Before, such a chapter came in without an author, with a key like `anon_…`.

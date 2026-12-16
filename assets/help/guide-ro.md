@@ -3,8 +3,8 @@ title: Texere
 subtitle: Cercetarea într-un singur loc
 author: George Mihai
 lang: ro
-version: "0.5.39"
-date: "Versiunea 0.5.39 · 16 decembrie 2026"
+version: "0.5.40"
+date: "Versiunea 0.5.40 · 16 decembrie 2026"
 ---
 
 ## 1. Început
@@ -266,6 +266,9 @@ Dacă configurarea nu a putut face un pas, îl faci tu, de mână:
 ## 7. Ce e nou
 
 Texere caută singur versiunile noi. Când apare una, pagina de pornire ți-o arată, iar tu o instalezi cu **Actualizează** și **Reîncarcă**. Ce aduce o versiune pentru seif, de exemplu un șablon nou, doar ți se propune, cu **Adaugă** sau **Nu acum**. Toate versiunile sunt pe [pagina Texere](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.40** · 16 decembrie 2026
+- **La import, referința e prima:** **Adaugă la referințe** e bifată din start, iar **Copiază textul într-o notă**, doar dacă o bifezi tu.
 
 **0.5.39** · 16 decembrie 2026
 - **Capitolele își primesc autorii** din carte, când editura nu-i trece la capitol (Cambridge, de exemplu).
