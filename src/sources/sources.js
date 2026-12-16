@@ -1140,7 +1140,19 @@ class Sources {
     const T = (a, b) => this.T(a, b), f = ctx.file, out = [];
     if (ctx.kind === "editor") { const sel = ctx.selection || "", n = sel ? this.refCount(sel) : 0;
       if (n) out.push({ title: n === 1 ? T("Adaugă în Referințe", "Add to References") : T(`Adaugă ${n} în Referințe`, `Add ${n} to References`), icon: "library", onClick: () => this.addSelection(sel) }); }
-    if (f instanceof TFile && DOC_EXT.test(f.extension) && ctx.kind === "file") out.push({ title: T("Adaugă ca referință", "Add as reference"), icon: "library", onClick: () => this.catalog(f) });
+    const openRef = n => ({ title: T("Deschide referința", "Open the reference"), icon: "library", onClick: () => this.app.workspace.getLeaf("tab").openFile(n) });
+    if (f instanceof TFile && DOC_EXT.test(f.extension)) { const n = this.noteForDoc(f); out.push(n ? openRef(n) : { title: T("Adaugă ca referință", "Add as reference"), icon: "library", onClick: () => this.catalog(f) }); }
+    // o notă importată dintr-un document (Word, PDF): referința documentului, cu originalul atașat dacă e în seif
+    const fm0 = f instanceof TFile && f.extension === "md" ? this.app.metadataCache.getFileCache(f)?.frontmatter : null;
+    if (fm0?.["imported-from"] && !isLit(f)) {
+      const mc = this.app.metadataCache, link = v => { const l = /\[\[([^\]|#]+)/.exec(String(v || ""))?.[1]; return l ? mc.getFirstLinkpathDest(l, f.path) : null; };
+      const ref = link(fm0.reference), orig = link(fm0.original);
+      if (ref) out.push(openRef(ref));
+      else out.push({ title: T("Adaugă ca referință", "Add as reference"), icon: "library", onClick: async () => {
+        const have = orig && DOC_EXT.test(orig.extension) ? this.noteForDoc(orig) : null;
+        const lit = have || await this.refFor(orig, String(fm0.title || f.basename)); await this.linkImported(f, lit, orig);
+      } });
+    }
     if (isLit(f)) {
       const arr = v => Array.isArray(v) ? v : v ? [v] : [], fm = this.app.metadataCache.getFileCache(f)?.frontmatter || {};
       const hasPdf = arr(fm.attachment).some(x => /\.(pdf|epub)\b/i.test(String(x)));
@@ -1357,6 +1369,28 @@ class Sources {
     const q = ids.doi || ids.isbn || (ids.arxiv ? "arXiv:" + ids.arxiv : "") || (guess?.title ? guess.title + (guess.author?.[0]?.family ? " " + guess.author[0].family : "") : this.guessTitle(info, file));
     const m = new SearchModal(this, q, { pdf: file, auto: ids.doi || ids.isbn || ids.arxiv ? ids : null, after: opts.after, guess }); m.open();
     if (guess?.type === "thesis") m.setMode("manual");
+  }
+  // o referință pentru un document: PDF/EPUB din seif → catalogarea lui (cu fișierul atașat); altfel căutarea, pornită de la titlu.
+  // Se rezolvă cu nota referinței (sau null, dacă renunți)
+  refFor(file, q) {
+    return new Promise(res => {
+      const after = n => res(n || null);
+      if (file && DOC_EXT.test(file.extension)) return this.catalog(file, { after });
+      new SearchModal(this, q || (file ? this.guessTitle({}, file) : ""), { after }).open();
+    });
+  }
+  // nota importată dintr-un document (imported-from) primește în proprietăți legătura spre referința ei
+  // (și „original” urmează PDF-ul, pe care catalogarea l-a mutat lângă celelalte)
+  async linkImported(note, lit, doc) {
+    if (!note || !lit) return;
+    const lt = f => `[[${this.app.metadataCache.fileToLinktext(f, note.path, f.extension === "md")}]]`;
+    try { await this.app.fileManager.processFrontMatter(note, fm => { fm.reference = lt(lit); if (doc && this.app.vault.getAbstractFileByPath(doc.path)) fm.original = lt(doc); }); } catch (e) { console.warn("Texere References: legătura notei importate", e); }
+  }
+  // PDF-ul are deja o referință? (o notă îl are în „attachment”)
+  noteForDoc(file) {
+    const mc = this.app.metadataCache, arr = v => Array.isArray(v) ? v : v ? [v] : [];
+    for (const f of this.app.vault.getMarkdownFiles()) for (const x of arr(mc.getFileCache(f)?.frontmatter?.attachment)) { const l = /\[\[([^\]|#]+)/.exec(String(x))?.[1]; if (l && mc.getFirstLinkpathDest(l, f.path) === file) return f; }
+    return null;
   }
   // PDF-urile din Inbox și cele din Documents pe care nu le are nicio notă
   uncatalogedFiles() {
@@ -2093,7 +2127,7 @@ class SearchModal extends Modal {
     });
   }
   onClose() { this.closeSrcMenu?.(); this.zpane?.destroy?.(); if (this.after) setTimeout(() => { if (!this._submitted) this.after(null); }, 0); }
-  extra() { return this.pdf ? { pdfFile: this.pdf, after: this.after, submitted: () => { this._submitted = true; } } : {}; }
+  extra() { return this.pdf ? { pdfFile: this.pdf, after: this.after, submitted: () => { this._submitted = true; } } : this.after ? { after: this.after, stay: true, submitted: () => { this._submitted = true; } } : {}; }
   async pick(x) {
     const have = this.lib.find(x);
     if (have) { this._submitted = true; this.close(); if (this.pdf) await this.src.attachToNote(have, this.pdf); if (this.after) { this.after(have); return; } await this.app.workspace.getLeaf("tab").openFile(have); return; }

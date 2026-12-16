@@ -3,8 +3,8 @@ title: Texere
 subtitle: Research in one place
 author: George Mihai
 lang: en
-version: "0.5.37"
-date: "Version 0.5.37 · 10 December 2026"
+version: "0.5.38"
+date: "Version 0.5.38 · 16 December 2026"
 ---
 
 ## 1. Start
@@ -266,6 +266,10 @@ If the setup couldn't do a step, you do it yourself, by hand:
 ## 7. What's new
 
 Texere looks for new versions by itself. When there is one, the home page shows it, and you install it with **Update** and **Reload**. What a version brings for your vault, for example a new template, is only offered to you, with **Add** or **Not now**. Every version is on [Texere's page](https://github.com/gorgmihai92/texere-plugin/blob/main/CHANGELOG.md).
+
+**0.5.38** · 16 December 2026
+- **Import as a note, a reference, or both:** the import window asks what each document becomes. With both, the note links to its reference.
+- **Add as reference** from the Texere menu of a PDF or of a note imported from a document. If there already is one: **Open the reference**.
 
 **0.5.37** · 10 December 2026
 - **A line with only tags** (for example `#test`) right under your note is part of it.

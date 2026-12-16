@@ -71,7 +71,7 @@ class Importer {
   // din vault: nota lângă fișier, cu același nume
   async importVaultFiles(files) {
     const T = (a, b) => this.T(a, b), ad = this.app.vault.adapter, jobs = [];
-    for (const f of files) jobs.push({ name: f.name, base: f.basename, ext: f.extension.toLowerCase(), folder: f.parent?.path || "", read: () => this.app.vault.readBinary(f), abs: ad.getFullPath ? ad.getFullPath(f.path) : null, original: f.name });
+    for (const f of files) jobs.push({ name: f.name, base: f.basename, ext: f.extension.toLowerCase(), folder: f.parent?.path || "", read: () => this.app.vault.readBinary(f), abs: ad.getFullPath ? ad.getFullPath(f.path) : null, original: f.name, vaultPath: f.path, asNote: true });
     await this.run(jobs);
   }
   // din calculator: fișiere (mai multe deodată) sau un folder întreg, cu subfolderele lui
@@ -83,38 +83,64 @@ class Importer {
   }
   askTarget(files, folder) {
     const T = (a, b) => this.T(a, b), m = new Modal(this.app), c = this.conf, at = p => existingPrefix(this.app, p) || p;   // „02. Notes/…” când folderul e „2. Notes”
-    let target = at(c.folder || "02. Notes/Imported"), keep = !!c.keep;
+    const src = this.S.host?.src?.sources || null;   // Referințele (dacă modulul e pornit)
+    let target = at(c.folder || "02. Notes/Imported"), keep = !!c.keep, asNote = c.asNote !== false, asRef = !!(src && c.asRef);
     m.titleEl.setText(T(`Importă ${files.length} ${files.length === 1 ? "document" : "documente"}`, `Import ${files.length} ${files.length === 1 ? "document" : "documents"}`));
-    m.contentEl.createDiv({ cls: "setting-item-description", text: T("Fiecare document devine o notă cu titlurile, bold/italic, listele, tabelele și notele de subsol lui. Originalele rămân neatinse.", "Each document becomes a note with its headings, bold/italic, lists, tables and footnotes. The originals stay untouched.") });
-    new Setting(m.contentEl).setName(T("Folderul din seif", "Folder in the vault")).setDesc(folder ? T("Subfolderele se păstrează.", "Subfolders are kept.") : "").addText(t => { t.setValue(target).onChange(v => { target = v; }); try { this.S.folderSuggest?.(t.inputEl); } catch (e) {} });
-    new Setting(m.contentEl).setName(T("Păstrează și originalul în seif", "Keep the original in the vault too")).setDesc(T("Lângă notă (ex. ca să deschizi PDF-ul la pagină).", "Next to the note (e.g. to open the PDF at a page).")).addToggle(t => t.setValue(keep).onChange(v => { keep = v; }));
+    m.contentEl.createDiv({ cls: "setting-item-description", text: T("Originalele din calculator rămân neatinse.", "The originals on your computer stay untouched.") });
+    // ce devine fiecare document: o notă cu textul lui, o referință, sau amândouă (nota primește atunci legătura spre referință)
+    const go = () => bc.querySelector(".mod-cta")?.toggleAttribute("disabled", !asNote && !asRef);
+    const show = () => { for (const st of noteOnly) st.settingEl.toggle(asNote); go(); };
+    new Setting(m.contentEl).setName(T("Notă cu textul", "A note with its text")).setDesc(T("Cu titlurile, bold/italic, listele, tabelele și notele de subsol.", "With its headings, bold/italic, lists, tables and footnotes.")).addToggle(t => t.setValue(asNote).onChange(v => { asNote = v; show(); }));
+    if (src) new Setting(m.contentEl).setName(T("Referință", "A reference")).setDesc(T("Datele bibliografice, găsite după DOI, ISBN sau titlu, cu PDF-ul atașat. Confirmi fiecare referință.", "The bibliographic data, found by DOI, ISBN or title, with the PDF attached. You confirm each reference.")).addToggle(t => t.setValue(asRef).onChange(v => { asRef = v; go(); }));
+    const noteOnly = [
+      new Setting(m.contentEl).setName(T("Folderul notelor", "Folder for the notes")).setDesc(folder ? T("Subfolderele se păstrează.", "Subfolders are kept.") : "").addText(t => { t.setValue(target).onChange(v => { target = v; }); try { this.S.folderSuggest?.(t.inputEl); } catch (e) {} }),
+      new Setting(m.contentEl).setName(T("Păstrează și originalul în seif", "Keep the original in the vault too")).setDesc(T("Lângă notă (ex. ca să deschizi PDF-ul la pagină).", "Next to the note (e.g. to open the PDF at a page).")).addToggle(t => t.setValue(keep).onChange(v => { keep = v; })),
+    ];
     const bc = m.contentEl.createDiv("modal-button-container");
     bc.createEl("button", { text: T("Renunță", "Cancel") }).addEventListener("click", () => m.close());
     bc.createEl("button", { cls: "mod-cta", text: T("Importă", "Import") }).addEventListener("click", async () => {
-      m.close(); c.folder = normalizePath(target || at("02. Notes/Imported")); c.keep = keep; await this.S.save();
+      if (!asNote && !asRef) return;
+      m.close(); c.folder = normalizePath(target || at("02. Notes/Imported")); c.keep = keep; c.asNote = asNote; c.asRef = asRef; await this.S.save();
       const jobs = files.map(f => { const rel = (folder && f.webkitRelativePath ? f.webkitRelativePath.split("/").slice(1, -1).join("/") : ""); const base = f.name.replace(/\.[^.]+$/, "");
-        return { name: f.name, base, ext: (/\.(\w+)$/.exec(f.name)?.[1] || "").toLowerCase(), folder: normalizePath(c.folder + (rel ? "/" + rel : "")), read: async () => new Uint8Array(await f.arrayBuffer()), abs: f.path || null, keep }; });
+        return { name: f.name, base, ext: (/\.(\w+)$/.exec(f.name)?.[1] || "").toLowerCase(), folder: normalizePath(c.folder + (rel ? "/" + rel : "")), read: async () => new Uint8Array(await f.arrayBuffer()), abs: f.path || null, keep: asNote && keep, asNote, asRef }; });
       await this.run(jobs);
     });
-    m.open();
+    show(); m.open();
   }
   // pe rând, cu progresul într-un mesaj; la final: câte au intrat, ce n-a mers
   async run(jobs) {
-    const T = (a, b) => this.T(a, b), made = [], failed = [];
+    const T = (a, b) => this.T(a, b), made = [], failed = [], refs = [];
     const note = require("../shared/wait").waitNotice(T("Se importă…", "Importing…"));
     for (let i = 0; i < jobs.length; i++) {
       const j = jobs[i]; note.setMessage(T(`Import ${i + 1} din ${jobs.length}: ${j.name}`, `Importing ${i + 1} of ${jobs.length}: ${j.name}`), i, jobs.length);
-      try { made.push(await this.one(j)); } catch (e) { console.error("Texere: importul", j.name, e); failed.push(`${j.name} (${e.message || e})`); }
+      try { const r = await this.one(j); if (r.note) made.push(r.note); if (j.asRef) refs.push(r); } catch (e) { console.error("Texere: importul", j.name, e); failed.push(`${j.name} (${e.message || e})`); }
     }
     note.hide();
+    // referințele: pe rând, fiecare cu fereastra ei (datele găsite, de confirmat); nota importată primește legătura spre referință
+    const src = this.S.host?.src?.sources;
+    if (refs.length && src?.refFor) {
+      let added = 0;
+      for (const r of refs) { const lit = await src.refFor(r.doc, r.title); if (lit) { added++; await src.linkImported?.(r.note, lit, r.doc); } }
+      if (!made.length) { new Notice(T(`Referințe adăugate: ${added} din ${refs.length}.`, `References added: ${added} of ${refs.length}.`) + (failed.length ? " " + T("Nu au mers: ", "Couldn't import: ") + failed.slice(0, 4).join("; ") : ""), 6000); return made; }
+    }
     const parts = [];
     if (made.length) parts.push(made.length === 1 ? T(`Am importat „${made[0].basename}”.`, `Imported “${made[0].basename}”.`) : T(`Am importat ${made.length} documente.`, `Imported ${made.length} documents.`));
     if (failed.length) parts.push(T("Nu au mers: ", "Couldn't import: ") + failed.slice(0, 4).join("; ") + (failed.length > 4 ? "…" : ""));
-    new Notice(parts.join(" "), failed.length ? 12000 : 6000);
+    if (parts.length) new Notice(parts.join(" "), failed.length ? 12000 : 6000);
     if (made.length === 1) this.app.workspace.getLeaf(false).openFile(made[0]);
     return made;
   }
   async one(j) {
+    const src = this.S.host?.src?.sources, refable = /^(pdf|epub)$/i.test(j.ext);
+    // doar referință: un PDF/EPUB intră în Inbox (catalogarea îl mută apoi lângă celelalte); un Word nu se atașează, se caută după titlu
+    if (!j.asNote) {
+      if (!refable || !src) return { note: null, doc: null, title: j.base };
+      const dir = src.inboxDir(); await this.S.ensureFolder(dir);
+      const p = await this.free(dir, safeName(j.base), "." + j.ext); const doc = await this.app.vault.createBinary(p, await j.read());
+      return { note: null, doc, title: j.base };
+    }
+    // notă și referință: originalul PDF trebuie să fie în seif, ca să se atașeze referinței
+    if (j.asRef && refable && !j.keep && !j.original) j = { ...j, keep: true };
     const C = this.C; let data = await j.read(), ext = j.ext, md, title = null, images = [];
     if (["doc", "odt", "rtf"].includes(ext)) { data = await this.toDocx(j, data); ext = "docx"; }
     if (ext === "docx") { const r = C.docxToMarkdown(Buffer.from(data), { imagePrefix: safeName(j.base) }); md = r.md; title = r.title; images = r.images; }
@@ -130,7 +156,9 @@ class Importer {
       let p = null; try { p = await this.app.fileManager.getAvailablePathForAttachment(im.name, path); } catch (e) { p = await this.free(j.folder, im.name.replace(/\.\w+$/, ""), /\.\w+$/.exec(im.name)[0]); }
       await this.S.ensureFolder(p.split("/").slice(0, -1).join("/")); await this.app.vault.createBinary(p, im.data); md = md.split(`![[${im.name}]]`).join(`![[${p.split("/").pop()}]]`);
     }
-    return this.app.vault.create(path, C.noteFor(md, { title: j.base, source: j.name, date: today(), original: j.keep || j.original ? original : null }));
+    const note = await this.app.vault.create(path, C.noteFor(md, { title: j.base, source: j.name, date: today(), original: j.keep || j.original ? original : null }));
+    const docPath = j.keep ? normalizePath((j.folder ? j.folder + "/" : "") + original) : j.vaultPath || null, doc = docPath ? this.app.vault.getAbstractFileByPath(docPath) : null;
+    return { note, doc: doc instanceof TFile && refable ? doc : null, title: title || j.base };
   }
   async free(folder, base, ext) { let p = normalizePath((folder ? folder + "/" : "") + base + ext), k = 2; while (this.app.vault.getAbstractFileByPath(p)) p = normalizePath((folder ? folder + "/" : "") + `${base} (${k++})` + ext); return p; }
   // .doc, .odt, .rtf → .docx: cu unealta din macOS (textutil) sau cu LibreOffice, dacă e instalat

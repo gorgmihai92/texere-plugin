@@ -2,6 +2,11 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.38 (16 December 2026)
+
+- **Import as a note, a reference, or both.** The import window (+ → Import documents… / Import a folder…) asks what each document becomes: **A note with its text**, **A reference** (the bibliographic data, found by DOI, ISBN or title, with the PDF attached; you confirm each one), or both. With both, the note gets a `reference` property linking to the reference.
+- **Add as reference, from the Texere menu.** On a PDF or EPUB without a reference, and on a note you imported from a document. When there already is one, the menu says **Open the reference**.
+
 ## 0.5.37 (10 December 2026)
 
 - **A line with only tags** (for example `#test`) right under your note is part of it, in the bracket and in the maps.
