@@ -983,13 +983,17 @@ module.exports = class Texere extends Plugin {
   // (+): o notă nouă, o sursă, documente de pe calculator (doar ce e pornit) · deasupra butonului, în limbajul meniului Texere din modul Editare
   newMenu(leaf, ev) {
     const T = (a, b) => this.T(a, b), src = this.mod("sources")?.sources, X = this.mod("export"), btn = ev?.currentTarget || ev?.target?.closest?.(".txh-new");
+    // în grupuri: ce scrii, ce aduci în seif, și feedback-ul la final
     const items = [
-      { label: T("Notă nouă", "New note"), onClick: () => this.newNote(leaf) },
-      src && { label: T("Adaugă o referință", "Add a reference"), onClick: () => this.goPage(leaf, "sources") },   // pagina Referințe, în tab-ul acesta
-      this.mod("insights") && { label: T("Începe o dezbatere", "Start a debate"), onClick: () => { const I = this.mod("insights"); I._insTab = "ideas"; this.goPage(leaf, "insights"); } },   // Insights → Idei: alegi conceptul, apoi harta
-      typeof X?.importFiles === "function" && { label: T("Importă documente…", "Import documents…"), onClick: () => X.importFiles() },
-      typeof X?.importFolder === "function" && { label: T("Importă un folder…", "Import a folder…"), onClick: () => X.importFolder() },
-      { label: T("Trimite-ți feedback-ul", "Send your feedback"), onClick: () => this.feedback() },   // o problemă sau o îmbunătățire (core/feedback.js)
+      { section: T("Scrie", "Write") },
+      { icon: "file-plus", label: T("Notă nouă", "New note"), onClick: () => this.newNote(leaf) },
+      this.mod("insights") && { icon: "messages-square", label: T("Începe o dezbatere", "Start a debate"), onClick: () => { const I = this.mod("insights"); I._insTab = "ideas"; this.goPage(leaf, "insights"); } },   // Insights → Ideile tale
+      { section: T("Adaugă", "Add") },
+      src && { icon: "library", label: T("Adaugă o referință", "Add a reference"), onClick: () => this.goPage(leaf, "sources") },   // pagina Referințe, în tab-ul acesta
+      typeof X?.importFiles === "function" && { icon: "file-input", label: T("Importă documente…", "Import documents…"), onClick: () => X.importFiles() },
+      typeof X?.importFolder === "function" && { icon: "folder-input", label: T("Importă un folder…", "Import a folder…"), onClick: () => X.importFolder() },
+      { section: "Texere" },
+      { icon: "message-square-heart", label: T("Trimite-ți feedback-ul", "Send your feedback"), onClick: () => this.feedback() },   // o problemă sau o îmbunătățire (core/feedback.js)
     ];
     if (!btn) { this.newNote(leaf); return; }
     if (btn.ownerDocument.querySelector(".tx-menu")) { btn.ownerDocument.querySelectorAll(".tx-menu").forEach(m => m._close?.()); return; }   // al doilea clic pe (+) îl închide

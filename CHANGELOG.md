@@ -2,6 +2,11 @@
 
 Version numbers: a big new feature raises the middle number (0.4 → 0.5), a change that alters how Texere works raises the first (0.x → 1.0), fixes raise the last (0.4.0 → 0.4.1). Earlier versions were renumbered: 4.0.0 is now 0.4.0, 3.x is 0.3.x, 2.x is 0.2.x, 1.x is 0.1.x.
 
+## 0.5.41 (16 December 2026)
+
+- **The (+) menu in groups, with icons.** **Write** (New note, Start a debate), **Add** (Add a reference, Import documents…, Import a folder…) and, at the end, **Send your feedback**.
+- **Import without the extra option.** “Also put the file next to the note” is gone: the file goes into your vault only with the reference, attached to it.
+
 ## 0.5.40 (16 December 2026)
 
 - **Import: the reference comes first.** The window asks “What do you want to do with the document?”: **Add to your references** (checked by default) and **Copy the text into a note** (only if you check it), each saying plainly what happens. The folder and **Also put the file next to the note** show up only with the note.

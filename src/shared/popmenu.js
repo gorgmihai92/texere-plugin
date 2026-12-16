@@ -9,10 +9,15 @@ function popMenu(anchor, { title, hint, items, width = 280 }) {
     const t = doc.createElement("span"); t.textContent = title; h.appendChild(t);
     if (hint) { const s = doc.createElement("span"); s.className = "tx-edit-lab-hint"; s.textContent = hint; h.appendChild(s); }
   }
-  const rows = items.filter(Boolean).map(it => {
-    const r = doc.createElement("button"); r.className = "tx-edit-lab-row"; r.setAttribute("role", "menuitem"); r.textContent = it.label; box.appendChild(r);
+  // un rând: { label, onClick, icon? }; un titlu de grup: { section: "…" } (apare doar dacă urmează rânduri sub el)
+  const list = items.filter(Boolean), rows = [];
+  list.forEach((it, i) => {
+    if (it.section) { if (list[i + 1] && !list[i + 1].section) { const h = doc.createElement("div"); h.className = "tx-menu-sec"; h.textContent = it.section; box.appendChild(h); } return; }
+    const r = doc.createElement("button"); r.className = "tx-edit-lab-row"; r.setAttribute("role", "menuitem"); box.appendChild(r);
+    if (it.icon) { const ic = doc.createElement("span"); ic.className = "tx-menu-ic"; r.appendChild(ic); try { require("obsidian").setIcon(ic, it.icon); } catch (e) {} r.classList.add("has-ic"); }
+    const t = doc.createElement("span"); t.textContent = it.label; r.appendChild(t);
     r.addEventListener("click", () => { close(); try { it.onClick(); } catch (e) { console.error("Texere: meniu", e); } });
-    return r;
+    rows.push(r);
   });
   const outside = e => { if (!box.contains(e.target) && !anchor.contains(e.target)) close(); };
   const keys = e => {

@@ -5,7 +5,7 @@ const L = require("./cdp.js"), fs = require("fs");
   await c.send("Emulation.setDeviceMetricsOverride", { width: 1400, height: 900, deviceScaleFactor: 1, mobile: false });
   await c.ev(async () => { await app.plugins.disablePlugin("texere"); await app.plugins.enablePlugin("texere"); return 1; });
   await c.wait(3000);
-  await c.ev(async () => { document.querySelectorAll(".modal-close-button").forEach(b => b.click()); const cmd = Object.keys(app.commands.commands).find(k => /^texere:.*home/i.test(k)); if (cmd) app.commands.executeCommandById(cmd); return cmd; });
+  await c.ev(async () => { document.querySelectorAll(".modal-close-button").forEach(b => b.click()); const cmd = Object.keys(app.commands.commands).find(k => /^texere:(.*home|open)$/i.test(k)); if (cmd) app.commands.executeCommandById(cmd); return cmd; });
   await c.wait(2500);
   if (pre) { console.log(await c.ev(pre)); await c.wait(2500); }
   await c.shot(name); c.done(); })();
