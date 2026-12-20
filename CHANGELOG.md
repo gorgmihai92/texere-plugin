@@ -2,6 +2,12 @@
 
 [Română](CHANGELOG.ro.md)
 
+**0.5.48** · 20 December 2026
+- **PDF++, installed with your click:** the setup and the home page open PDF++'s page in Obsidian. Click **Install**, then **Enable**, and Texere sets it up by itself.
+- **Export with links to the PDF works again:** with “keep links to the PDF” on, export stopped before writing the file.
+- **If you decline the agreement,** the window shows the steps to accept it later.
+- **Ready for Obsidian's plugin list:** Texere passes Obsidian's official code checks.
+
 **0.5.47** · 20 December 2026
 - **README and Help, completed:** what happens if you don't accept the agreement and how to accept it later, plus **Tick all** for mentions. Help search has a new question about the agreement.
 

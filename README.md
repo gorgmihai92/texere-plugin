@@ -199,7 +199,7 @@ Besides the debate map, Insights helps you in three more ways:
 
 ## More details
 
-- **The setup**: choose your language and click **Next** until the end. Texere prepares the folders, the bibliography and citation styles, the discipline maps you choose, the templates, the writing guides and PDF++, the plugin for annotations. You can run it again at any time from **Settings → Texere → General**.
+- **The setup**: choose your language and click **Next** until the end. Texere prepares the folders, the bibliography and citation styles, the discipline maps you choose, the templates and the writing guides. For PDF++, the plugin for annotations, Texere opens its page in Obsidian: click **Install**, then **Enable**, and Texere sets it up by itself. You can run it again at any time from **Settings → Texere → General**.
 - **Catalogs**: if a catalog says you've reached its daily limit, add a free key in **Settings → Texere → References → Catalogs**. A PDF you already have also becomes a reference with **Ctrl/Cmd + P** and **Texere: Add this PDF as a reference**, and a note you imported from a document gets its reference with a right-click, **Texere** and **Add as reference**.
 - **Undo delete**: when you delete a note, a file or a folder, **Undo** shows at the top right for 10 seconds and puts it back. You turn it off in **Settings → Texere → General → Undo delete**.
 - **Link suggestions**: when you type `[[`, Obsidian's suggestions show only the name of each note, without its folder.

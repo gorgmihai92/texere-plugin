@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md)
 
+**0.5.48** · 20 decembrie 2026
+- **PDF++, instalat de tine, cu un clic:** configurarea și pagina de pornire îți deschid pagina lui PDF++ din Obsidian. Apeși **Install**, apoi **Enable**, iar Texere îi pune singur setările.
+- **Exportul cu legături spre PDF merge din nou:** cu „păstrează legăturile spre PDF” pornit, exportul se oprea înainte să scrie fișierul.
+- **Dacă refuzi acordul,** fereastra îți arată pașii prin care îl accepți mai târziu.
+- **Pregătit pentru lista de pluginuri Obsidian:** Texere trece verificările oficiale ale codului.
+
 **0.5.47** · 20 decembrie 2026
 - **README și Ajutorul, completate:** ce se întâmplă dacă nu accepți acordul și cum îl accepți mai târziu, plus **Bifează tot** la menționări. În căutarea din Ajutor e o întrebare nouă despre acord.
 

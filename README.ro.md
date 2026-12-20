@@ -199,7 +199,7 @@ Pe lângă harta dezbaterii, Insights te mai ajută în trei feluri:
 
 ## Mai multe detalii
 
-- **Configurarea**: alegi limba și apeși **Înainte** până la final. Texere pregătește folderele, bibliografia și stilurile de citare, hărțile disciplinelor pe care le alegi, șabloanele, ghidurile de scris și PDF++, pluginul pentru adnotări. O poți rula oricând din nou, din **Settings → Texere → General**.
+- **Configurarea**: alegi limba și apeși **Înainte** până la final. Texere pregătește folderele, bibliografia și stilurile de citare, hărțile disciplinelor pe care le alegi, șabloanele și ghidurile de scris. Pentru PDF++, pluginul pentru adnotări, Texere îți deschide pagina lui din Obsidian: apeși **Install**, apoi **Enable**, iar Texere îi pune singur setările. O poți rula oricând din nou, din **Settings → Texere → General**.
 - **Cataloagele**: dacă un catalog îți spune că ai atins limita pe zi, adaugi o cheie gratuită în **Settings → Texere → Referințe → Cataloage**. Un PDF pe care îl ai deja devine referință și cu **Ctrl/Cmd + P** și **Texere: Adaugă acest PDF ca referință**, iar o notă importată dintr-un document își primește referința cu clic dreapta, **Texere** și **Adaugă ca referință**.
 - **Anulează ștergerea**: când ștergi o notă, un fișier sau un folder, 10 secunde apare în dreapta sus **Anulează**, care îl pune la loc. Opțiunea o oprești din **Settings → Texere → General → Anulează ștergerea**.
 - **Sugestiile de linkuri**: când scrii `[[`, sugestiile Obsidian arată doar numele fiecărei note, fără folderul ei.
