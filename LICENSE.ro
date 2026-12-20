@@ -1,0 +1,256 @@
+ACORD DE LICENȚĂ PENTRU UTILIZATORUL FINAL TEXERE (EULA)
+Versiunea 1.0 · în vigoare de la 20 decembrie 2026
+
+Copyright (c) 2026 George Emil Mihai. Toate drepturile rezervate.
+
+IMPORTANT: CITEȘTE CU ATENȚIE ACEST ACORD ÎNAINTE SĂ FOLOSEȘTI TEXERE. Este un
+acord juridic între tine și Autor (definit mai jos) privind folosirea Texere.
+Dacă bifezi căsuța prin care spui că accepți acest Acord și apeși „Accept”,
+ori dacă instalezi, copiezi sau folosești Software-ul, ești de acord să
+respecți acest Acord. Dacă nu ești de acord, nu instala și nu folosi
+Software-ul. Acordul intră în vigoare în momentul în care îl accepți.
+
+Acordul este redactat în română și în engleză. Ambele versiuni sunt
+autentice. Dacă diferă, prevalează versiunea în limba română.
+
+1. DEFINIȚII
+   „Autorul” înseamnă George Emil Mihai, creatorul și titularul
+   Software-ului, care îți acordă această licență.
+   „Tu” înseamnă persoana care instalează sau folosește Software-ul.
+   „Software-ul” înseamnă pluginul Texere pentru Obsidian, versiunea 0.5.45 și
+   toate versiunile de după, în orice formă (cod compilat sau cod sursă),
+   inclusiv actualizările, interfața, textele, pictogramele și documentația
+   care îl însoțește, cu excepția Conținutului deschis și a Componentelor
+   terților.
+   „Conținutul deschis” înseamnă ghidul de ajutor, ghidurile și șabloanele
+   pentru note și hărțile disciplinelor (Filosofie, Teologie, Artă,
+   Antropologie) care vin cu Software-ul.
+   „Componentele terților” înseamnă bibliotecile open-source și datele incluse
+   în Software (de exemplu citeproc-js, docx, markdown-it, Paged.js și stilurile
+   și fișierele de limbă Citation Style Language), enumerate în
+   THIRD-PARTY-NOTICES.txt.
+   „Serviciile terților” înseamnă serviciile online pe care Software-ul le
+   folosește la cererea ta, de exemplu cataloagele de lucrări (OpenAlex,
+   Crossref, Open Library, Google Books), sursele de PDF-uri cu acces liber,
+   Zotero, GitHub sau formularul de feedback.
+   „Conținutul tău” înseamnă notele, referințele, bibliografia, fișierele,
+   PDF-urile, adnotările și setările tale.
+
+2. ACORDAREA LICENȚEI
+   În condițiile acestui Acord, Autorul îți acordă o licență personală,
+   neexclusivă, netransmisibilă, fără drept de sublicențiere și revocabilă, de
+   a instala și folosi Software-ul în Obsidian, pe dispozitive pe care le deții
+   sau le controlezi, pentru studiul, cercetarea, predarea sau munca ta. Poți
+   face copii de siguranță ale Software-ului pentru uzul tău, cu condiția să
+   păstreze toate mențiunile privind drepturile de autor și licența.
+
+3. PROPRIETATEA
+   Software-ul îți este licențiat, nu vândut. Software-ul este protejat de
+   legea dreptului de autor și de tratatele internaționale. Autorul deține și
+   păstrează toate drepturile asupra Software-ului, inclusiv asupra codului,
+   structurii, organizării, interfeței și textelor lui, precum și asupra
+   selecției și aranjării conținutului său. Toate drepturile care nu îți sunt
+   acordate expres prin acest Acord sunt rezervate Autorului. Nicio licență nu
+   se acordă implicit sau în alt mod.
+
+4. RESTRICȚII
+   Cu excepția a ceea ce permite expres acest Acord sau legea în mod
+   imperativ, nu ai voie, și nu ai voie să permiți altcuiva:
+   a) să copiezi Software-ul, în întregime sau în parte, altfel decât pentru a-l
+      instala, folosi și salva ca la secțiunea 2;
+   b) să modifici, traduci, adaptezi, aranjezi sau transformi în alt fel
+      Software-ul ori să creezi opere derivate din el;
+   c) să publici, distribui, vinzi, revinzi, închiriezi, dai în leasing,
+      împrumuți, sublicențiezi, găzduiești sau să pui în alt fel la dispoziția
+      altora Software-ul sau vreo parte a lui;
+   d) să extragi părți ale Software-ului ca să le folosești separat sau în alt
+      program;
+   e) să refaci codul sursă, să decompilezi, să dezasamblezi sau să faci
+      inginerie inversă asupra Software-ului;
+   f) să elimini, modifici sau ascunzi mențiunile privind drepturile de autor,
+      mărcile, licența sau atribuirea din Software;
+   g) să folosești Software-ul, vreo parte a lui sau cunoștințele obținute
+      examinându-l pentru a construi, antrena sau îmbunătăți un produs ori un
+      serviciu care îi face concurență;
+   h) să folosești Software-ul încălcând legea sau drepturile altora.
+
+5. DREPTURI DATE DE LEGE
+   Nimic din acest Acord nu limitează drepturile pe care ți le dă legea și care
+   nu pot fi excluse prin contract, inclusiv drepturile prevăzute la articolele
+   5 și 6 din Directiva 2009/24/CE privind protecția juridică a programelor
+   pentru calculator și în Legea nr. 8/1996 privind dreptul de autor și
+   drepturile conexe (de exemplu de a face o copie de siguranță sau, în condiții
+   stricte, de a obține informațiile necesare pentru interoperabilitate).
+
+6. MĂRCI
+   „Texere”, sigla și pictogramele lui sunt numele și semnele Autorului.
+   Acest Acord nu îți dă niciun drept să le folosești, altfel decât pentru a te
+   referi corect la Software. Nu ai voie să le folosești pentru alt produs,
+   inclusiv pentru unul făcut din versiunile mai vechi ale Texere.
+
+7. CONȚINUTUL TĂU ȘI MATERIALELE PE CARE LE ADUCI
+   a) Conținutul tău rămâne al tău. Acest Acord nu îi dă Autorului niciun drept
+      asupra lui. Software-ul lucrează cu fișiere de pe dispozitivele tale și nu
+      trimite Conținutul tău Autorului.
+   b) Ești responsabil pentru materialele pe care le aduci în Software (de
+      exemplu PDF-uri, cărți, articole sau texte importate) și pentru folosirea
+      lor potrivit legii dreptului de autor și licențelor lor. Software-ul nu
+      verifică drepturile asupra acestor materiale.
+   c) Ești responsabil pentru copiile de siguranță ale Conținutului tău.
+
+8. EXACTITATEA ȘI INTEGRITATEA ACADEMICĂ
+   Software-ul te ajută să găsești lucrări, să adaugi referințe, să citezi, să
+   faci bibliografii, să exporți lucrări și îți arată sugestii și tipare din
+   notele tale. Datele despre lucrări vin din Serviciile terților și pot fi
+   incomplete sau greșite, iar formatarea citărilor urmează stilurile Citation
+   Style Language alese de tine. Sugestiile, statisticile și tiparele sunt doar
+   ajutoare. Rămâi responsabil să verifici referințele, citările și textele tale
+   și să respecți regulile instituției tale și integritatea academică.
+   Software-ul nu îți înlocuiește judecata.
+
+9. CONEXIUNEA LA INTERNET ȘI SERVICIILE TERȚILOR
+   a) Unele funcții au nevoie de internet și folosesc Serviciile terților, de
+      exemplu căutarea lucrărilor, descărcarea unui PDF cu acces liber, un stil
+      de citare, importul din Zotero, verificarea versiunilor noi sau trimiterea
+      feedback-ului. Software-ul le trimite doar ce e necesar pentru cererea ta
+      (de exemplu termenii căutării, un DOI, un ISBN, adresa ta de e-mail sau
+      cheile tale, dacă le-ai pus în setări) și nu le trimite notele tale.
+      Lista completă și ce primește fiecare serviciu sunt descrise în secțiunea
+      despre confidențialitate din documentația Software-ului.
+   b) Serviciile terților sunt oferite de alții, după condițiile lor. Autorul
+      nu le controlează și nu răspunde de disponibilitatea, conținutul sau
+      exactitatea lor. Costurile conexiunii la internet sunt ale tale.
+
+10. FEEDBACK
+   Dacă îi trimiți Autorului idei, sugestii sau semnalări despre Software
+   („Feedback”), prin formularul din Software sau altfel, Autorul le poate
+   folosi liber, fără nicio obligație față de tine. Formularul trimite doar ce
+   scrii în el, tipul mesajului, numele și adresa de e-mail dacă le dai și
+   date tehnice (versiunile Texere și Obsidian, sistemul de operare, limba
+   interfeței și modulele pornite). Feedback-ul
+   nu îți dă niciun drept asupra Software-ului.
+
+11. COMPONENTELE TERȚILOR ȘI PROGRAMELE SEPARATE
+   a) Componentele terților sunt licențiate sub licențele lor proprii, ale
+      căror texte întregi vin cu Software-ul în THIRD-PARTY-NOTICES.txt și
+      apar în Settings > Texere > Despre > Licențe. Acele licențe guvernează
+      Componentele terților și au prioritate față de acest Acord pentru ele,
+      iar nimic din acest Acord nu limitează drepturile pe care ți le dau.
+      citeproc-js este inclus nemodificat, sub Common Public Attribution
+      License 1.0. Codul lui sursă se află la
+      https://github.com/Juris-M/citeproc-js.
+   b) Obsidian (al Dynalist Inc.), celelalte pluginuri Obsidian care
+      funcționează împreună cu Software-ul (de exemplu PDF++) și Zotero sunt
+      programe separate, nu fac parte din Software și sunt guvernate de
+      licențele și condițiile lor. Le instalezi și le folosești după condițiile
+      lor. Setările și șabloanele pe care Software-ul le scrie în ele fac parte
+      din Software.
+
+12. CONȚINUTUL DESCHIS ȘI VERSIUNILE ANTERIOARE
+   a) Conținutul deschis este licențiat sub licența Creative Commons
+      Atribuire 4.0 Internațional (CC BY 4.0):
+      https://creativecommons.org/licenses/by/4.0/legalcode.ro
+   b) Versiunile Texere până la 0.5.44 inclusiv au fost publicate sub licența
+      MIT. Copiile acelor versiuni rămân sub licența MIT. Acest Acord nu le
+      schimbă, iar licența MIT nu se aplică Software-ului. Secțiunea 6 se
+      aplică tuturor versiunilor.
+   c) Materialele din seiful de început Texere (textele din domeniul public,
+      imaginile și celelalte fișiere) au licențele descrise în fișierul LICENSE
+      al seifului.
+
+13. ACTUALIZĂRI, ASISTENȚĂ ȘI MODIFICAREA ACORDULUI
+   a) Software-ul verifică dacă există versiuni noi și ți le arată, dar le
+      instalează doar când alegi tu. Autorul poate publica oricând actualizări,
+      poate schimba sau elimina funcții ori poate înceta să dezvolte
+      Software-ul. Versiunile vechi pot să nu mai funcționeze cu versiunile noi
+      ale Obsidian sau ale Serviciilor terților.
+   b) Autorul poate oferi asistență, dar nu este obligat. Pentru funcții sau
+      servicii noi pot exista condiții suplimentare, pe care ți le va arăta
+      înainte să le folosești.
+   c) O actualizare poate veni cu o versiune nouă a acestui Acord. În acest
+      caz, Software-ul îți va cere s-o accepți, iar versiunea nouă se aplică
+      acelei actualizări și celor de după. Dacă nu o accepți, poți folosi în
+      continuare versiunea pe care o ai, în condițiile Acordului pe care l-ai
+      acceptat pentru ea.
+
+14. DURATA ȘI ÎNCETAREA
+   Acest Acord se aplică din momentul în care îl accepți sau folosești prima
+   dată Software-ul, până la încetarea lui. Încetează automat, fără notificare,
+   dacă încalci oricare dintre prevederile lui. Îl poți încheia oricând
+   dezinstalând Software-ul și ștergând toate copiile. La încetare, trebuie să
+   nu mai folosești Software-ul și să ștergi toate copiile lui. Încetarea nu
+   afectează Conținutul tău. Secțiunile 3, 4, 6, 7, 10, 14, 15, 16, 17, 19, 22
+   și 23 se aplică și după încetare.
+
+15. FĂRĂ GARANȚII
+   În măsura maximă permisă de lege, Software-ul este oferit „ca atare” și
+   „așa cum este disponibil”, fără garanții de niciun fel, exprese sau
+   implicite, inclusiv garanții de vandabilitate, de potrivire pentru un anumit
+   scop, de exactitate, de neîncălcare a drepturilor altora sau de funcționare
+   neîntreruptă și fără erori. Riscul privind calitatea și funcționarea
+   Software-ului îți aparține.
+
+16. LIMITAREA RĂSPUNDERII
+   În măsura maximă permisă de lege:
+   a) Autorul nu răspunde pentru prejudicii indirecte, accidentale, speciale
+      sau de consecință ori pentru pierderea de date, profit, venituri sau
+      muncă, rezultate din folosirea sau imposibilitatea folosirii
+      Software-ului ori a Serviciilor terților, chiar dacă Autorul a fost
+      informat că ele sunt posibile;
+   b) răspunderea totală a Autorului pentru orice pretenție legată de Software
+      este limitată la suma pe care ai plătit-o pentru Software în cele 12 luni
+      dinaintea pretenției sau la 50 de euro, dacă nu ai plătit nimic.
+   Nimic din acest Acord nu limitează răspunderea pentru intenție sau culpă
+   gravă, pentru deces sau vătămare corporală ori orice altă răspundere care nu
+   poate fi limitată sau exclusă potrivit legii.
+
+17. DESPĂGUBIREA
+   În măsura permisă de lege, îl vei despăgubi pe Autor pentru pretențiile
+   altora care decurg din încălcarea de către tine a acestui Acord sau a
+   drepturilor altora prin folosirea Software-ului (de exemplu prin
+   materialele pe care le aduci în el). Această secțiune nu se aplică în măsura
+   în care legile de protecție a consumatorilor o interzic.
+
+18. CONSUMATORII
+   Dacă folosești Software-ul în calitate de consumator, nimic din acest Acord
+   nu limitează drepturile pe care ți le dau legile imperative de protecție a
+   consumatorilor din locul în care locuiești.
+
+19. ÎNCĂLCAREA ACORDULUI ȘI REMEDII
+   Copierea, modificarea sau distribuirea neautorizată a Software-ului încalcă
+   drepturile de autor ale Autorului și poate produce prejudicii pe care banii
+   singuri nu le pot repara. Pe lângă orice alt remediu, Autorul poate cere
+   instanței competente măsuri urgente, inclusiv încetarea încălcării, și poate
+   cere despăgubiri potrivit legii.
+
+20. CESIUNEA
+   Nu poți ceda sau transfera acest Acord ori drepturile tale din el fără
+   acordul scris al Autorului. Autorul poate ceda acest Acord, de exemplu unei
+   societăți care preia Software-ul, anunțându-te prin Software sau publicând
+   schimbarea.
+
+21. COMUNICĂRI
+   Autorul îți poate transmite comunicări despre Software și despre acest Acord
+   prin Software, pe pagina Software-ului sau pe adresa de e-mail pe care i-ai
+   dat-o. Îi poți scrie Autorului la adresa de la secțiunea 24.
+
+22. DISPOZIȚII GENERALE
+   a) Acordul integral: acest Acord, împreună cu licențele numite la
+      secțiunile 11 și 12, reprezintă întregul acord dintre tine și Autor
+      privind Software-ul și înlocuiește orice înțelegere anterioară.
+   b) Separabilitatea: dacă o parte a acestui Acord este considerată nulă sau
+      inaplicabilă, ea se limitează la minimul necesar, iar restul Acordului
+      rămâne în vigoare.
+   c) Lipsa renunțării: dacă Autorul nu își exercită un drept la un moment dat,
+      asta nu înseamnă că renunță la el.
+   d) Titlurile secțiunilor servesc doar la orientare și nu schimbă înțelesul
+      prevederilor.
+
+23. LEGEA APLICABILĂ ȘI INSTANȚELE
+   Acest Acord este guvernat de legea română. Orice litigiu se soluționează de
+   instanțele competente din București, România. Dacă ești consumator, poți
+   sesiza și instanțele din locul în care locuiești, iar regulile imperative de
+   protecție a consumatorilor din acel loc se aplică în continuare.
+
+24. CONTACT
+   George Emil Mihai · hi@georgemihai.com · https://www.georgemihai.com/?utm_source=texere&utm_medium=texere_plugin&utm_campaign=texere&utm_content=license_ro

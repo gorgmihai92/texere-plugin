@@ -1,0 +1,250 @@
+TEXERE END USER LICENSE AGREEMENT (EULA)
+Version 1.0 · effective 20 December 2026
+
+Copyright (c) 2026 George Emil Mihai. All rights reserved.
+
+IMPORTANT: PLEASE READ THIS AGREEMENT CAREFULLY BEFORE YOU USE TEXERE. It is a
+legal agreement between you and the Author (defined below) about the use of
+Texere. By ticking the box that says you accept this Agreement and clicking
+"Accept", or by installing, copying or using the Software, you agree to be
+bound by this Agreement. If you do not agree, do not install or use the
+Software. The Agreement takes effect when you accept it.
+
+This Agreement is made in Romanian and in English. Both versions are
+authentic. If they differ, the Romanian version prevails.
+
+1. DEFINITIONS
+   "Author" means George Emil Mihai, the creator and owner of the Software,
+   who grants you this license.
+   "You" means the person who installs or uses the Software.
+   "Software" means the Texere plugin for Obsidian, version 0.5.45 and every
+   later version, in any form (compiled or source code), including its
+   updates, interface, texts, icons and the documentation that comes with it,
+   except the Open Content and the Third-Party Components.
+   "Open Content" means the help guide, the guides and templates for notes and
+   the discipline maps (Philosophy, Theology, Art, Anthropology) that come
+   with the Software.
+   "Third-Party Components" means the open-source libraries and data included
+   in the Software (for example citeproc-js, docx, markdown-it, Paged.js and
+   the Citation Style Language styles and locales), listed in
+   THIRD-PARTY-NOTICES.txt.
+   "Third-Party Services" means the online services the Software uses at your
+   request, for example catalogs of works (OpenAlex, Crossref, Open Library,
+   Google Books), sources of open-access PDFs, Zotero, GitHub or the feedback
+   form.
+   "Your Content" means your notes, references, bibliography, files, PDFs,
+   annotations and settings.
+
+2. LICENSE GRANT
+   Subject to this Agreement, the Author grants you a personal, non-exclusive,
+   non-transferable, non-sublicensable and revocable license to install and
+   use the Software in Obsidian, on devices you own or control, for your own
+   study, research, teaching or work. You may make backup copies of the
+   Software for your own use, as long as they keep all copyright and license
+   notices.
+
+3. OWNERSHIP
+   The Software is licensed to you, not sold. The Software is protected by
+   copyright law and international treaties. The Author owns and keeps all
+   rights in the Software, including its code, structure, organisation,
+   interface and texts, and the selection and arrangement of its content. All
+   rights not expressly granted to you in this Agreement are reserved by the
+   Author. No license is granted by implication or otherwise.
+
+4. RESTRICTIONS
+   Except as expressly permitted by this Agreement or by mandatory law, you
+   must not, and must not allow anyone else to:
+   a) copy the Software, in whole or in part, other than to install, use and
+      back it up as allowed in section 2;
+   b) modify, translate, adapt, arrange or otherwise change the Software, or
+      create works derived from it;
+   c) publish, distribute, sell, resell, rent, lease, lend, sublicense, host or
+      otherwise make the Software, or any part of it, available to others;
+   d) extract parts of the Software to use them separately or in another
+      program;
+   e) recreate the source code of, decompile, disassemble or reverse engineer
+      the Software;
+   f) remove, change or hide any copyright, trademark, license or attribution
+      notice in the Software;
+   g) use the Software, any part of it, or knowledge obtained by examining it,
+      to build, train or improve a product or service that competes with it;
+   h) use the Software in breach of the law or of the rights of others.
+
+5. RIGHTS GIVEN BY LAW
+   Nothing in this Agreement limits rights that the law gives you and that
+   cannot be excluded by contract, including the rights under Articles 5 and 6
+   of Directive 2009/24/EC on the legal protection of computer programs and
+   under Romanian Law no. 8/1996 on copyright and related rights (for example
+   to make a backup copy or, under strict conditions, to obtain information
+   needed for interoperability).
+
+6. TRADEMARKS
+   "Texere", its logo and its icons are the Author's names and signs. This
+   Agreement gives you no right to use them, other than to refer to the
+   Software truthfully. You must not use them for any other product, including
+   one built from earlier versions of Texere.
+
+7. YOUR CONTENT AND THE MATERIALS YOU BRING
+   a) Your Content stays yours. This Agreement gives the Author no rights over
+      it. The Software works with files on your devices and does not send Your
+      Content to the Author.
+   b) You are responsible for the materials you bring into the Software (for
+      example PDFs, books, articles or imported texts) and for using them in
+      line with copyright law and their licenses. The Software does not check
+      the rights in these materials.
+   c) You are responsible for backing up Your Content.
+
+8. ACCURACY AND ACADEMIC INTEGRITY
+   The Software helps you find works, add references, cite, build
+   bibliographies, export your work, and shows you suggestions and patterns
+   from your notes. Data about works comes from Third-Party Services and may
+   be incomplete or wrong, and citations are formatted according to the
+   Citation Style Language styles you choose. Suggestions, statistics and
+   patterns are only aids. You remain responsible for checking your
+   references, citations and texts and for following your institution's rules
+   and academic integrity. The Software does not replace your judgement.
+
+9. INTERNET CONNECTION AND THIRD-PARTY SERVICES
+   a) Some features need the internet and use Third-Party Services, for
+      example searching for works, downloading an open-access PDF or a
+      citation style, importing from Zotero, checking for new versions or
+      sending feedback. The Software sends them only what your request needs
+      (for example your search terms, a DOI, an ISBN, your e-mail address or
+      your keys, if you entered them in the settings) and does not send them
+      your notes. The full list, and what each service receives, is described
+      in the privacy section of the Software's documentation.
+   b) Third-Party Services are provided by others, under their own terms. The
+      Author does not control them and is not responsible for their
+      availability, content or accuracy. The cost of your internet connection
+      is yours.
+
+10. FEEDBACK
+   If you send the Author ideas, suggestions or reports about the Software
+   ("Feedback"), through the form in the Software or otherwise, the Author may
+   use them freely, without any obligation to you. The form sends only what
+   you write in it, the kind of message, your name and e-mail address if you
+   give them, and technical data (the versions of Texere and Obsidian, your
+   operating system, the interface language and the modules turned on).
+   Feedback does not give you any right over the Software.
+
+11. THIRD-PARTY COMPONENTS AND SEPARATE PROGRAMS
+   a) The Third-Party Components are licensed under their own licenses, whose
+      full texts come with the Software in THIRD-PARTY-NOTICES.txt and are
+      shown in Settings > Texere > About > Licenses. Those licenses govern the
+      Third-Party Components and take precedence over this Agreement for them,
+      and nothing in this Agreement limits the rights they give you.
+      citeproc-js is included unchanged, under the Common Public Attribution
+      License 1.0. Its source code is at
+      https://github.com/Juris-M/citeproc-js.
+   b) Obsidian (by Dynalist Inc.), the other Obsidian plugins that work with
+      the Software (for example PDF++) and Zotero are separate programs, not
+      part of the Software, and are governed by their own licenses and terms.
+      You install and use them under their terms. Settings and templates that
+      the Software writes into them are part of the Software.
+
+12. OPEN CONTENT AND EARLIER VERSIONS
+   a) The Open Content is licensed under the Creative Commons Attribution 4.0
+      International License (CC BY 4.0):
+      https://creativecommons.org/licenses/by/4.0/legalcode
+   b) Texere versions up to and including 0.5.44 were published under the MIT
+      License. Copies of those versions stay under the MIT License. This
+      Agreement does not change them, and the MIT License does not apply to
+      the Software. Section 6 applies to every version.
+   c) The materials in the Texere starter vault (public-domain texts, images
+      and other files) have the licenses described in the vault's LICENSE
+      file.
+
+13. UPDATES, SUPPORT AND CHANGES TO THIS AGREEMENT
+   a) The Software checks for new versions and shows them to you, but installs
+      them only when you choose to. The Author may publish updates, change or
+      remove features or stop developing the Software at any time. Older
+      versions may stop working with new versions of Obsidian or of
+      Third-Party Services.
+   b) The Author may provide support, but is not obliged to. New features or
+      services may come with additional terms, which you will be shown before
+      you use them.
+   c) An update may come with a new version of this Agreement. If it does, the
+      Software will ask you to accept it, and the new version applies to that
+      update and to later ones. If you do not accept it, you may keep using the
+      version you already have under the Agreement you accepted for it.
+
+14. TERM AND TERMINATION
+   This Agreement applies from the moment you accept it or first use the
+   Software, until it ends. It ends automatically, without notice, if you
+   break any of its terms. You may end it at any time by uninstalling the
+   Software and deleting all copies. When it ends, you must stop using the
+   Software and delete all copies of it. Termination does not affect Your
+   Content. Sections 3, 4, 6, 7, 10, 14, 15, 16, 17, 19, 22 and 23 continue to
+   apply after it ends.
+
+15. NO WARRANTY
+   To the maximum extent permitted by law, the Software is provided "as is"
+   and "as available", without warranties of any kind, express or implied,
+   including warranties of merchantability, fitness for a particular purpose,
+   accuracy, non-infringement or uninterrupted, error-free operation. The risk
+   as to the quality and performance of the Software is yours.
+
+16. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law:
+   a) the Author is not liable for any indirect, incidental, special or
+      consequential damage, or for loss of data, profit, revenue or work,
+      arising from the use of or inability to use the Software or the
+      Third-Party Services, even if the Author was told of the possibility of
+      such damage;
+   b) the Author's total liability for any claim related to the Software is
+      limited to the amount you paid for the Software in the 12 months before
+      the claim, or 50 euros if you paid nothing.
+   Nothing in this Agreement limits liability for intent or gross negligence,
+   for death or personal injury, or any other liability that cannot be
+   limited or excluded by law.
+
+17. INDEMNITY
+   To the extent permitted by law, you will indemnify the Author against
+   claims by others arising from your breach of this Agreement or of the
+   rights of others through your use of the Software (for example through the
+   materials you bring into it). This section does not apply to the extent
+   consumer protection laws forbid it.
+
+18. CONSUMERS
+   If you use the Software as a consumer, nothing in this Agreement limits the
+   rights you have under the mandatory consumer protection laws of the place
+   where you live.
+
+19. BREACH AND REMEDIES
+   Unauthorised copying, modification or distribution of the Software
+   infringes the Author's copyright and may cause harm that money alone
+   cannot repair. In addition to any other remedy, the Author may ask a
+   competent court for urgent measures, including an order to stop the
+   infringement, and may claim damages under the law.
+
+20. ASSIGNMENT
+   You may not assign or transfer this Agreement or any of your rights under
+   it without the Author's written consent. The Author may assign this
+   Agreement, for example to a company that takes over the Software, by
+   telling you through the Software or by publishing the change.
+
+21. NOTICES
+   The Author may send you notices about the Software and this Agreement
+   through the Software, on the Software's page or to the e-mail address you
+   gave the Author. You can write to the Author at the address in section 24.
+
+22. GENERAL TERMS
+   a) Entire agreement: this Agreement, together with the licenses named in
+      sections 11 and 12, is the entire agreement between you and the Author
+      about the Software and replaces any earlier understanding.
+   b) Severability: if any part of this Agreement is found invalid or
+      unenforceable, it is limited to the minimum extent necessary, and the
+      rest of the Agreement stays in force.
+   c) No waiver: if the Author does not enforce a right at a given time, this
+      does not mean the Author gives it up.
+   d) Section headings are for orientation only and do not change the meaning
+      of the provisions.
+
+23. GOVERNING LAW AND COURTS
+   This Agreement is governed by Romanian law. Any dispute goes to the
+   competent courts of Bucharest, Romania. If you are a consumer, you may also
+   bring a claim before the courts of the place where you live, and mandatory
+   consumer protection rules of that place still apply.
+
+24. CONTACT
+   George Emil Mihai · hi@georgemihai.com · https://www.georgemihai.com/?utm_source=texere&utm_medium=texere_plugin&utm_campaign=texere&utm_content=license
